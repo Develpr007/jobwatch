@@ -1,7 +1,11 @@
 {
- "when": "2026-11-30 02:04 IST",
+ "when": "2026-11-30 13:59 IST",
  "sources_ok": 508,
  "sources_failed": [
+  [
+   "Northern Trust",
+   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
+  ],
   [
    "PwC India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
@@ -11,12 +15,16 @@
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
-   "Alvarez & Marsal India",
-   "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
+   "Expedia Group",
+   "RuntimeError: html 403 for https://careers.expediagroup.com/jobs/?location=India"
   ],
   [
    "Salesforce",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
+  ],
+  [
+   "MetLife",
+   "ConnectTimeout: HTTPSConnectionPool(host='jobs.metlife.com', port=443): Max retries exceeded with url: /search/?q=&locationsearch=India&startrow=0&sortColumn=referencedate&sort"
   ],
   [
    "Ameriprise Financial India",
@@ -27,20 +35,12 @@
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.firstcry.com/careers\", waiting until \"commit\"\n"
   ],
   [
-   "IndusInd Bank",
-   "RuntimeError: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.indusind.bank.in/careers.html\nCall log:\n  - navigating to \"https://www.indusind.bank.in/careers.html\", wai"
-  ],
-  [
    "SBI Card",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://sbicards.thetalentpool.co.in/web/#/home/open-positions/list\nCall log:\n  - navigating to \"https://sbicards.theta"
   ],
   [
    "Yes Bank",
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.yes.bank.in/about-us/careers\", waiting until \"commit\"\n"
-  ],
-  [
-   "Motilal Oswal",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.motilaloswalgroup.com/careers\", waiting until \"commit\"\n"
   ],
   [
    "NSDL",
@@ -84,20 +84,21 @@
   "Fitch Group",
   "Bank of America",
   "BNP Paribas",
-  "NatWest Group",
   "LatentView Analytics",
   "KPMG India",
   "Myntra",
   "Zomato / Blinkit / Hyperpure / District (Eternal)",
-  "Nykaa",
   "Zepto",
-  "Flipkart",
+  "Nykaa",
   "Swiggy",
+  "Flipkart",
   "Zerodha",
   "Navi",
   "Ola",
   "Cars24",
+  "Delhivery",
   "Tata 1mg",
+  "PhysicsWallah",
   "Nestle India",
   "Bajaj Finserv",
   "Grant Thornton Bharat",
@@ -108,49 +109,57 @@
   "Accordion (Merilytics)",
   "Crayon Data",
   "Infosys",
-  "Hexaware",
   "Reliance Industries",
   "Tata Motors",
   "Marico",
-  "Dabur",
   "TVS Motor",
+  "Dabur",
   "Emami",
   "Britannia",
   "Schneider Electric India",
-  "Levi Strauss India",
   "Credit Agricole CIB",
+  "Levi Strauss India",
+  "Allianz India",
   "FactSet",
   "ICICI Bank",
-  "Pine Labs",
+  "Acuity Analytics (Acuity Knowledge Partners)",
   "Setu",
+  "Pine Labs",
   "Slice",
   "Angel One",
-  "Acko",
   "INDmoney",
+  "Acko",
+  "Go Digit Insurance",
   "Pepperfry",
   "Porter",
-  "Ecom Express",
+  "Rapido",
+  "BigBasket",
   "ixigo",
-  "XpressBees",
+  "Ecom Express",
   "Games24x7",
+  "XpressBees",
   "MPL",
   "Dailyhunt (VerSe)",
   "Practo",
+  "PharmEasy",
+  "HealthifyMe",
   "Moglix",
-  "Infra.Market",
   "OfBusiness",
+  "Infra.Market",
   "Ather Energy",
+  "Unacademy",
   "AU Small Finance Bank",
+  "IndusInd Bank",
   "L&T Finance",
-  "Poonawalla Fincorp",
   "Cholamandalam Investment & Finance",
+  "Poonawalla Fincorp",
   "ICICI Prudential Life",
   "HDFC Life",
   "SBI Life",
   "Tata AIA Life",
   "Bajaj Allianz (Bajaj General / Bajaj Life)",
-  "HDFC ERGO",
   "ICICI Lombard",
+  "HDFC ERGO",
   "Axis Max Life Insurance",
   "Niva Bupa",
   "Care Health Insurance",
@@ -162,38 +171,45 @@
   "ICICI Prudential AMC",
   "Kotak Mahindra AMC",
   "Mirae Asset India",
+  "IIFL Finance",
   "ICICI Securities",
   "BSE",
   "CDSL",
+  "BharatPe",
+  "NPCI",
   "smallcase",
   "Dhan (Raise Securities)",
   "Uni Cards",
   "Kissht",
+  "Money View",
   "IDfy",
-  "CleverTap",
-  "WebEngage",
   "Darwinbox",
+  "CleverTap",
+  "LeadSquared",
   "Unicommerce",
   "Zluri",
-  "Capillary Technologies",
   "Rocketlane",
+  "Capillary Technologies",
   "Atlan",
+  "Spinny",
+  "CarDekho (GirnarSoft)",
   "CarTrade Tech",
   "Info Edge (Naukri/99acres)",
   "Square Yards",
   "Nazara Technologies",
-  "OLX India",
   "Zoomcar",
+  "OLX India",
   "Euler Motors",
-  "Ultraviolette",
   "Yulu",
+  "Ultraviolette",
   "Simple Energy",
   "ChargeZone",
-  "Log9 Materials",
-  "Battery Smart",
   "Jumbotail",
+  "Battery Smart",
+  "Log9 Materials",
   "Ninjacart",
   "Shadowfax",
+  "Locus",
   "Fleetx",
   "Pando",
   "FarEye",
@@ -210,8 +226,8 @@
   "Mercedes-Benz Research & Development India",
   "Affine",
   "Mordor Intelligence",
-  "MarketsandMarkets",
   "GEP Worldwide",
+  "MarketsandMarkets",
   "GlobalData India",
   "TresVista",
   "HGS (Hinduja Global Solutions)",
@@ -220,59 +236,580 @@
   "Nexdigm",
   "Lumenore",
   "Cognitio Analytics",
+  "Landmark Group India (Lifestyle/Max)",
   "Decathlon India",
   "The Souled Store",
-  "Pernod Ricard India",
   "Wakefit",
+  "Pernod Ricard India",
   "Haldiram's",
   "Jubilant FoodWorks",
   "Zydus Wellness",
   "Voltas",
   "LG Electronics India",
-  "Escorts Kubota",
+  "MG Motor India",
   "Godrej & Boyce (Godrej Enterprises)",
+  "Escorts Kubota",
+  "Ashok Leyland",
   "Vedanta",
-  "JSW Group",
-  "TCI (Transport Corporation of India)"
+  "TCI (Transport Corporation of India)",
+  "Allcargo",
+  "JSW Group"
  ],
- "relevant_open": 779,
+ "relevant_open": 732,
  "new": [
   {
-   "company": "Honeywell India",
-   "title": "Intern Bachelors Hardware Eng (ECE)",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161643",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-11-29",
+   "company": "American Express",
+   "title": "Apprentice",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017162",
+   "location": "Gurugram, HR, India",
+   "posted": "2026-11-30",
    "source": "oracle",
    "extra": {
-    "id": "161643",
-    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "id": "26017162",
+    "category": "Banks & FS",
     "found": "2026-11-30",
-    "posted": "2026-11-29",
+    "posted": "2026-11-30",
     "verdict": "fresher-friendly"
    },
-   "key": "77cf5cc65a4d95d5"
+   "key": "87d2882864627b4e"
+  },
+  {
+   "company": "KPMG Delivery Network (KDN)",
+   "title": "Associate Consultant - KDNI Capital Projects pool (MUM)",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/30058671",
+   "location": "Mumbai, Maharashtra, India",
+   "posted": "2026-11-30",
+   "source": "oracle",
+   "extra": {
+    "id": "30058671",
+    "category": "Consulting & Analytics",
+    "found": "2026-11-30",
+    "posted": "2026-11-30",
+    "verdict": "no experience stated"
+   },
+   "key": "30ad056191630283"
+  },
+  {
+   "company": "EY India",
+   "title": "Reporting and Analytics Supervising Associate",
+   "url": "https://careers.ey.com/ey/job/Kochi-Reporting-and-Analytics-Supervising-Associate-KL-682313/1461640433/",
+   "location": "Kochi, KL, IN, 682313",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "512cc16e0bde15ff"
+  },
+  {
+   "company": "EY India",
+   "title": "Reporting and Analytics Supervising Associate",
+   "url": "https://careers.ey.com/ey/job/Kochi-Reporting-and-Analytics-Supervising-Associate-KL-682313/1461640433/",
+   "location": "Kochi, KL, IN, 682313",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "512cc16e0bde15ff"
+  },
+  {
+   "company": "Oracle",
+   "title": "ERP Fusion Finance/PPM/Risk/ AHCS Consultant",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351808",
+   "location": "India",
+   "posted": "2026-11-30",
+   "source": "oracle",
+   "extra": {
+    "id": "351808",
+    "category": "Global Tech & FMCG",
+    "found": "2026-11-30",
+    "posted": "2026-11-30",
+    "verdict": "no experience stated"
+   },
+   "key": "2d210a6f0385e55a"
+  },
+  {
+   "company": "Oracle",
+   "title": "ERP Fusion Finance/PPM/Risk/ AHCS Consultant",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351809",
+   "location": "India",
+   "posted": "2026-11-30",
+   "source": "oracle",
+   "extra": {
+    "id": "351809",
+    "category": "Global Tech & FMCG",
+    "found": "2026-11-30",
+    "posted": "2026-11-30",
+    "verdict": "no experience stated"
+   },
+   "key": "8180d9ff6af4555f"
+  },
+  {
+   "company": "NielsenIQ India",
+   "title": "Data Operations Analyst (Non-Technical)",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164221549",
+   "location": "Gurgaon, HR, in",
+   "posted": "2026-11-30T04:07:13.041Z",
+   "source": "smartrecruiters",
+   "extra": {
+    "id": "744000164221549",
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2026-11-30",
+    "posted": "2026-11-30",
+    "verdict": "no experience stated"
+   },
+   "key": "07fea2a818cb6505"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Reporting and Analytics Supervising Associate",
+   "url": "https://careers.ey.com/ey/job/Kochi-Reporting-and-Analytics-Supervising-Associate-KL-682313/1461640433/",
+   "location": "Kochi, KL, IN, 682313",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "512cc16e0bde15ff"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Reporting and Analytics Supervising Associate",
+   "url": "https://careers.ey.com/ey/job/Kochi-Reporting-and-Analytics-Supervising-Associate-KL-682313/1461640433/",
+   "location": "Kochi, KL, IN, 682313",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "512cc16e0bde15ff"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Goa-Apprentice-GA-403004/54473080/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "7807ac0cc14c7263"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Goa-Apprentice-GA-403004/54473080/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "7807ac0cc14c7263"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Goa-Apprentice-GA-403004/54473080/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "7807ac0cc14c7263"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Goa-Apprentice-GA-403004/54473180/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "c23fe61dae11772d"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Goa-Apprentice-GA-403004/54473180/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "c23fe61dae11772d"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Goa-Apprentice-GA-403004/54473180/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "c23fe61dae11772d"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Bangalore-Apprentice-KA-560025/54473380/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "7ba6a660b6e8245c"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Bangalore-Apprentice-KA-560025/54473380/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "7ba6a660b6e8245c"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Bangalore-Apprentice-KA-560025/54473380/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "7ba6a660b6e8245c"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Lucknow-Apprentice-UP-226010/54474580/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "9d9e9c08dd0d49e7"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Lucknow-Apprentice-UP-226010/54474580/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "9d9e9c08dd0d49e7"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Lucknow-Apprentice-UP-226010/54474580/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "9d9e9c08dd0d49e7"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Finance Associate",
+   "url": "https://careers.ihcltata.com/IHCL/job/Gongne-ka-Gurha-Finance-Associate-KA-574165/54474680/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "6f2a9afedd252cae"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Finance Associate",
+   "url": "https://careers.ihcltata.com/IHCL/job/Gongne-ka-Gurha-Finance-Associate-KA-574165/54474680/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "6f2a9afedd252cae"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Finance Associate",
+   "url": "https://careers.ihcltata.com/IHCL/job/Gongne-ka-Gurha-Finance-Associate-KA-574165/54474680/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "6f2a9afedd252cae"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54475580/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "ab846bdd633472f7"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54475580/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "ab846bdd633472f7"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54475580/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "ab846bdd633472f7"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400005/54475680/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "2a95796436b244f1"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400005/54475680/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "2a95796436b244f1"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400005/54475680/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "2a95796436b244f1"
   },
   {
    "company": "Honeywell India",
-   "title": "Intern Bachelors Hardware Eng (ECE)",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161644",
-   "location": "Hyderabad, Telangana, India",
-   "posted": "2026-11-29",
+   "title": "Intern Bachelors AI",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159831",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-11-30",
    "source": "oracle",
    "extra": {
-    "id": "161644",
+    "id": "159831",
     "category": "Corporates, FMCG, Pharma & Global Tech",
     "found": "2026-11-30",
-    "posted": "2026-11-29",
+    "posted": "2026-11-30",
     "verdict": "fresher-friendly"
    },
-   "key": "d41a6b23d3190e7c"
+   "key": "58221fc0293dee7a"
+  },
+  {
+   "company": "Honeywell India",
+   "title": "Intern Bachelors AI",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161771",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-11-30",
+   "source": "oracle",
+   "extra": {
+    "id": "161771",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "2026-11-30",
+    "verdict": "fresher-friendly"
+   },
+   "key": "93bf22ab12447eb2"
+  },
+  {
+   "company": "Honeywell India",
+   "title": "Intern Bachelors User Exp Dsgn",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162363",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-11-30",
+   "source": "oracle",
+   "extra": {
+    "id": "162363",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-11-30",
+    "posted": "2026-11-30",
+    "verdict": "fresher-friendly"
+   },
+   "key": "9ecad06968e459b0"
+  },
+  {
+   "company": "eClerx",
+   "title": "Analyst",
+   "url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/85960",
+   "location": "Chandigarh, India",
+   "posted": "2026-11-30",
+   "source": "oracle",
+   "extra": {
+    "id": "85960",
+    "category": "Finance, Insurance & Research",
+    "found": "2026-11-30",
+    "posted": "2026-11-30",
+    "verdict": "no experience stated"
+   },
+   "key": "0cf721afd7c5cf96"
+  },
+  {
+   "company": "ZS Associates",
+   "title": "Decision Analytics Associate (RWD/RWE/HEOR)",
+   "url": "https://jobs.zs.com/jobs/90357?lang=en-us",
+   "location": "Location Bengaluru, Karnataka\nIndia",
+   "posted": "",
+   "source": "browser",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "description not readable (unverified)"
+   },
+   "key": "7a82e6cddb019742"
+  },
+  {
+   "company": "ZS Associates",
+   "title": "Decision Analytics Associate (RWD/RWE/HEOR)",
+   "url": "https://jobs.zs.com/jobs/90357?lang=en-us",
+   "location": "Location Bengaluru, Karnataka\nIndia",
+   "posted": "",
+   "source": "browser",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2026-11-30",
+    "posted": "",
+    "verdict": "description not readable (unverified)"
+   },
+   "key": "7a82e6cddb019742"
   },
   {
    "company": "LinkedIn India",
    "title": "Sales Operations Analyst - Sales Development",
-   "url": "https://in.linkedin.com/jobs/view/sales-operations-analyst-sales-development-at-linkedin-4495255127?position=43&pageNum=0&refId=zIeqmTHy0NudH8meLrNa%2Bg%3D%3D&trackingId=Et2o6VP4dq0KawEQLcjNJw%3D%3D",
+   "url": "https://in.linkedin.com/jobs/view/sales-operations-analyst-sales-development-at-linkedin-4495255127?position=44&pageNum=0&refId=71Pzpk%2B8CHxe%2BxrPBakK0w%3D%3D&trackingId=5EWPl%2FN2SWaki2U2lKel3w%3D%3D",
    "location": "Bengaluru, Karnataka, India",
    "posted": "",
    "source": "browser",
@@ -282,12 +819,12 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "1779ae606c9b37f4"
+   "key": "f4e1446fdd8e185b"
   },
   {
    "company": "LinkedIn India",
    "title": "Project Consultant: Multilingual Audio AI Trainer (India), 20/hour",
-   "url": "https://in.linkedin.com/jobs/view/project-consultant-multilingual-audio-ai-trainer-india-20-hour-at-linkedin-4494728472?position=45&pageNum=0&refId=zIeqmTHy0NudH8meLrNa%2Bg%3D%3D&trackingId=qoGNeG%2Be%2Bm837jrCgnypaQ%3D%3D",
+   "url": "https://in.linkedin.com/jobs/view/project-consultant-multilingual-audio-ai-trainer-india-20-hour-at-linkedin-4494728472?position=46&pageNum=0&refId=71Pzpk%2B8CHxe%2BxrPBakK0w%3D%3D&trackingId=2JaxvWuFCHi41KJGE5pCKQ%3D%3D",
    "location": "India",
    "posted": "",
    "source": "browser",
@@ -295,13 +832,86 @@
     "category": "Corporates, FMCG, Pharma & Global Tech",
     "found": "2026-11-30",
     "posted": "",
-    "verdict": "no experience stated"
+    "verdict": "fresher-friendly"
    },
-   "key": "43d9b7517e285fbe"
+   "key": "5ddd7961459e5eb8"
   }
  ],
- "dropped_after_reading": [],
+ "dropped_after_reading": [
+  {
+   "company": "American Express",
+   "title": "Financial Analyst",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016602",
+   "why": "asks 3+ years"
+  },
+  {
+   "company": "KPMG Global Services (KGS)",
+   "title": "KGS-DN-ApplicationPackaging-Bangalore-Consultant",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052071",
+   "why": "asks 4+ years"
+  },
+  {
+   "company": "KPMG Delivery Network (KDN)",
+   "title": "GRSE-BPL-Consultant-KDNI",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/30051313",
+   "why": "asks 3+ years"
+  },
+  {
+   "company": "Paytm",
+   "title": "Growth Management - CVM",
+   "url": "https://jobs.lever.co/paytm/0df36bd7-bf94-4ab3-9457-2f937604066d",
+   "why": "asks 5+ years"
+  },
+  {
+   "company": "Paytm",
+   "title": "Product Management -  UPI Growth",
+   "url": "https://jobs.lever.co/paytm/364ccee8-163f-4950-8ff5-3181a9345809",
+   "why": "asks 3+ years"
+  },
+  {
+   "company": "NielsenIQ India",
+   "title": "Analyst, Employee Experience",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164225019",
+   "why": "asks 4+ years"
+  },
+  {
+   "company": "NielsenIQ India",
+   "title": "Research Analyst",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164192784",
+   "why": "requires POST GRADUATE"
+  },
+  {
+   "company": "Optum / UnitedHealth Group India",
+   "title": "Resiliency Consultant - Incidence / Crisis Management 2390465 | Gurgaon, Haryana",
+   "url": "https://careers.unitedhealthgroup.com/job/gurgaon/resiliency-consultant-incidence-crisis-management/34088/103973035184",
+   "why": "asks 2+ years"
+  },
+  {
+   "company": "Optum / UnitedHealth Group India",
+   "title": "Resiliency Consultant - Incidence / Crisis Management 2390667 | Gurgaon, Haryana",
+   "url": "https://careers.unitedhealthgroup.com/job/gurgaon/resiliency-consultant-incidence-crisis-management/34088/103973034976",
+   "why": "asks 2+ years"
+  }
+ ],
  "rejected_sample": [
+  {
+   "company": "HSBC",
+   "title": "SSIS, ETL, Dynamics CRM, Kingswaysoft, ADF/Consultant Specialist",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "HSBC",
+   "title": "Assistant Vice President - Global Markets",
+   "location": "Bangalore, Karnataka, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "HSBC",
+   "title": "Manager - Business Analyst Tax",
+   "location": "Bangalore, Karnataka, India",
+   "why": "manager-level"
+  },
   {
    "company": "HSBC",
    "title": "Head Credit Cards and Retail Lending",
@@ -310,8 +920,26 @@
   },
   {
    "company": "HSBC",
+   "title": "Senior Consultant Specialist",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "HSBC",
    "title": "Avaloq / Senior Consultant Specialist",
    "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "HSBC",
+   "title": "Mainframe Testing/Senior Consultant Specialist",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "HSBC",
+   "title": "VP-REGULATORY COMPLIANCE, Global Banking Front Office",
+   "location": "Bangalore, Karnataka, India",
    "why": "excluded keyword"
   },
   {
@@ -325,1098 +953,6 @@
    "title": "Senior Corporate Banking Director",
    "location": "Mumbai, Maharashtra, India",
    "why": "excluded keyword"
-  },
-  {
-   "company": "HSBC",
-   "title": "Assistant Vice President, Finance Operations",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "HSBC",
-   "title": "AVP Premier Relationship Manager",
-   "location": "Cochin, Kerala, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "HSBC",
-   "title": "Universal Banker",
-   "location": "Kolkata, West Bengal, India",
-   "why": "no role phrase"
-  },
-  {
-   "company": "HSBC",
-   "title": "AVP Operations",
-   "location": "Mumbai, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "HSBC",
-   "title": "AVP Operations",
-   "location": "Mumbai, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Operations Analyst",
-   "location": "Monaco, Monaco",
-   "why": "location 'Monaco, Monaco' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "IBK Client Transitions AVP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Speech Analyst",
-   "location": "Northampton, United Kingdom; Knutsford, United Kingdom",
-   "why": "location 'Northampton, United Kingdom; Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Business Analysts",
-   "location": "Pune, India",
-   "why": "no role phrase"
-  },
-  {
-   "company": "Barclays",
-   "title": "Lending Application Support Analyst",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "DB2 Systems Programmer",
-   "location": "Chennai, India",
-   "why": "no role phrase"
-  },
-  {
-   "company": "Barclays",
-   "title": "Client Service Advisor",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Customer Service Advisor",
-   "location": "Douglas, Isle of Man",
-   "why": "location 'Douglas, Isle of Man' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Customer Service Advisor",
-   "location": "Douglas, Isle of Man",
-   "why": "location 'Douglas, Isle of Man' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Head of PBWM Testing Practice",
-   "location": "Glasgow, United Kingdom; Knutsford, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom; Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Project Manager – Risk Technology",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Financial Crime Business Analyst",
-   "location": "Northampton, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom",
-   "why": "location 'Northampton, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "BPL CIO - Architect",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Risk & Fraud Platform Technology SME - Barclaycard Payments - BPL",
-   "location": "London, United Kingdom; Northampton, United Kingdom",
-   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Risk Decisioning Engineering Lead - Barclaycard Payments - BPL",
-   "location": "London, United Kingdom; Northampton, United Kingdom",
-   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Fraud & Financial Crime  Engineering Lead - Barclaycard Payments - BPL",
-   "location": "London, United Kingdom; Northampton, United Kingdom",
-   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Release Train Engineer",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Performance & Insight Analyst",
-   "location": "Northampton, United Kingdom",
-   "why": "location 'Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Executive Assistant - Global Markets",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Equity Research Analyst/AVP",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Automation QA Engineer",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Automation QA Engineer",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "VP - Head of Synthetic, ETF & D1 Middle Office",
-   "location": "Hong Kong, Hong Kong China",
-   "why": "location 'Hong Kong, Hong Kong China' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Avaloq Test Automation Expert",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Liquid Financing Senior IT Analyst",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP- Continuous Improvement",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer – AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Customer Service Advisor - Tesco Bank",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP - Financial Controller",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Advanced Product Security Senior Tester",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP IB Finance",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Legal Executive Assistant",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Data Protection Officer",
-   "location": "Monaco, Monaco",
-   "why": "location 'Monaco, Monaco' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Product Owner",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Specialist Customer Care - Mortgages CME",
-   "location": "Liverpool, United Kingdom",
-   "why": "location 'Liverpool, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "International Corporate Banking Relationship Manager - Europe",
-   "location": "Luxembourg, Luxembourg",
-   "why": "location 'Luxembourg, Luxembourg' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "VP - Financial Crime Advisory",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Financial Crime Business Analyst - AVP",
-   "location": "Glasgow, United Kingdom; London, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom; London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Network Engineering CORE",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Caching SRE",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Customer Service - Personal Banker",
-   "location": "Sheffield, United Kingdom",
-   "why": "location 'Sheffield, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Equity Research Biopharmaceuticals VP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Financial Institutions - Cash Sales Manager",
-   "location": "Frankfurt am Main, Germany",
-   "why": "location 'Frankfurt am Main, Germany' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Payments Product Manager – FIG Solutions",
-   "location": "Frankfurt am Main, Germany",
-   "why": "location 'Frankfurt am Main, Germany' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Equity Research Software, AVP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Private Bank International Financial Crime Risk Manager",
-   "location": "Geneva, Switzerland",
-   "why": "location 'Geneva, Switzerland' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Knutsford, United Kingdom; Greater Manchester, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom; Greater Manchester, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "eDiscovery Information Governance Technology Lead - VP",
-   "location": "Glasgow, United Kingdom; Greater Manchester, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom; Greater Manchester, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Data Risk Manager",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Head of Healthcare and MTL Mid Corporate",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Relationship Director Mid Corporate",
-   "location": "Norwich, United Kingdom; Cambridge, United Kingdom",
-   "why": "location 'Norwich, United Kingdom; Cambridge, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Site Support Coordinator",
-   "location": "Northampton, United Kingdom",
-   "why": "location 'Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "QA BA4",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "QA BA4",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Barclays UK Product and Proposition Commercial Manager",
-   "location": "Gurugram, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
-   "title": "Barclays UK Product and Proposition Commercial Manager",
-   "location": "Gurugram, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Operations Analyst - Legal Supplier Management",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Legal EA Team Leader",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Barclays UK Product and Proposition Commercial Manager",
-   "location": "Gurugram, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
-   "title": "Cloud & DevOps Infrastructure Engineer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Developer",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Java Developer",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Developer",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Release Train Engineer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Assistant Manager - Data & Risk Management",
-   "location": "Noida, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
-   "title": "Business Oversight Compliance Specialist",
-   "location": "Mumbai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "FCS People Leader",
-   "location": "Gurugram, India",
-   "why": "no role phrase"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Wealth Planner - Wealth Management",
-   "location": "Cambridge, United Kingdom",
-   "why": "location 'Cambridge, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "IT Services Support Lead - Barclaycard Payments, BPL",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "IT Support Services Lead - Barclaycard Payments, BPL",
-   "location": "Northampton, United Kingdom",
-   "why": "location 'Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Lead Product Manager Colleague Platforms - Barclaycard Payments, BPL",
-   "location": "Northampton, United Kingdom; London, United Kingdom",
-   "why": "location 'Northampton, United Kingdom; London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "IT Services Support Specialist - Barclaycard Payments, BPL",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Customer Lifecycle Marketing Manager",
-   "location": "London, United Kingdom; Northampton, United Kingdom",
-   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Dubai",
-   "location": "United Arab Emirates",
-   "why": "location 'United Arab Emirates' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Financial Institution Cash Sales Manager",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Vice President - Global Markets",
-   "location": "Tokyo, Japan",
-   "why": "location 'Tokyo, Japan' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Engineering Director – Marketing Technology",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Banking Off Cycle Internship Programme 2027 Milan",
-   "location": "Milan, Italy",
-   "why": "location 'Milan, Italy' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Technical Product Owner",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "US Collections VP",
-   "location": "Noida, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "ISDA Negotiator - AVP",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Full Stack Developer",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Windows Server Engineering Lead",
-   "location": "Knutsford, United Kingdom; Glasgow, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Product Engineer - M365 Unified Collaboration & Gen AI",
-   "location": "Knutsford, United Kingdom; Northampton, United Kingdom; Glasgow, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom; Northampton, United Kingdom; Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Application Trading Support Engineer-VP",
-   "location": "Hong Kong, Hong Kong China",
-   "why": "location 'Hong Kong, Hong Kong China' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Tech Delivery Lead",
-   "location": "Northampton, United Kingdom",
-   "why": "location 'Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Java Developer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior SRE Networks Engineer",
-   "location": "London, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom",
-   "why": "location 'London, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "PBWM GTSM APAC Lead",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Planner - Wealth Management",
-   "location": "Greater Manchester, United Kingdom",
-   "why": "location 'Greater Manchester, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Cryptography Operations Engineer",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Planner - Wealth Management",
-   "location": "Southampton, United Kingdom",
-   "why": "location 'Southampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Planner - Wealth Management",
-   "location": "Reading, United Kingdom",
-   "why": "location 'Reading, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Wealth Planner - Wealth Management",
-   "location": "Reading, United Kingdom",
-   "why": "location 'Reading, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Wealth Planner - Wealth Management",
-   "location": "Leeds, United Kingdom",
-   "why": "location 'Leeds, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Planner - Wealth Management",
-   "location": "Maidstone, United Kingdom",
-   "why": "location 'Maidstone, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Planner - Wealth Management",
-   "location": "Birmingham, United Kingdom",
-   "why": "location 'Birmingham, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Planner - Wealth Management",
-   "location": "Bristol, United Kingdom",
-   "why": "location 'Bristol, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Planner - Wealth Management",
-   "location": "Cambridge, United Kingdom",
-   "why": "location 'Cambridge, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Manager - Wealth Management",
-   "location": "Ipswich, United Kingdom",
-   "why": "location 'Ipswich, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Wealth Planner - Wealth Management",
-   "location": "Ipswich, United Kingdom",
-   "why": "location 'Ipswich, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Manager - Wealth Management",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Wealth Planner - Wealth Management",
-   "location": "Maidstone, United Kingdom",
-   "why": "location 'Maidstone, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Wealth Planner - Wealth Management",
-   "location": "Bristol, United Kingdom",
-   "why": "location 'Bristol, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Head of Client Service Incident Response",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Vice President, Risk & Margin Product",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Customer Specialist Care",
-   "location": "Henderson, United States; Wilmington, United States",
-   "why": "location 'Henderson, United States; Wilmington, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Client Support Specialist - Part time 20h/Week",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "SAP Basis Developer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Process Advisor",
-   "location": "Gurugram, India",
-   "why": "no role phrase"
-  },
-  {
-   "company": "Barclays",
-   "title": ".Net Developer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Sr. Developer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": ".Net Developer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Sr. Developer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Credit Manager - AVP",
-   "location": "Mumbai, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Technology Strategy & Transformation Manager",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Controls Assurance",
-   "location": "Bengaluru, India",
-   "why": "no role phrase"
-  },
-  {
-   "company": "Barclays",
-   "title": "Specialist Customer Care",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP- BPL Accounts Payable Lead",
-   "location": "Gurugram, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Bid Manager - Barclaycard Payments,  BPL",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Controls Assurance",
-   "location": "Bengaluru, India",
-   "why": "no role phrase"
-  },
-  {
-   "company": "Barclays",
-   "title": "Vice President - Software Engineer",
-   "location": "Tokyo, Japan",
-   "why": "location 'Tokyo, Japan' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Abinitio + Big data Dev",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP - Tax",
-   "location": "Mumbai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Turkey Technology Support",
-   "location": "Istanbul, Turkey",
-   "why": "location 'Istanbul, Turkey' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Associate Director - Investment Banking",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Payments Regulatory Lawyer - VP",
-   "location": "Northampton, United Kingdom; Greater Manchester, United Kingdom; Birmingham, Uni",
-   "why": "location 'Northampton, United Kingdom; Greater Manchester, United Kingdom; Birmingham, Uni' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Financial Crime Monitoring & Investigations Lead - VP- Barclaycard Payments, BPL",
-   "location": "Northampton, United Kingdom; London, United Kingdom",
-   "why": "location 'Northampton, United Kingdom; London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Vice President TM Detection Solution Design Owner",
-   "location": "London, United Kingdom; Glasgow, United Kingdom",
-   "why": "location 'London, United Kingdom; Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "MI Engineering Lead",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Container & Artifact Platform Engineer",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AVP",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Equity Research Aerospace & Defense/Defense Tech, AVP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Recon Developer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Lead Engineering",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Personal Banker",
-   "location": "Stafford, United Kingdom",
-   "why": "location 'Stafford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Customer Specialist Credit Analyst",
-   "location": "Wilmington, United States",
-   "why": "location 'Wilmington, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Customer Specialist Credit Analyst",
-   "location": "Henderson, United States",
-   "why": "location 'Henderson, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Cash Sales Manager Financial Institutions - 12 months contract",
-   "location": "Dublin, Ireland",
-   "why": "location 'Dublin, Ireland' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Director - Portfolio Management Americas",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Scrum Master - SAFe",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Business Selection Officer",
-   "location": "Singapore, Singapore",
-   "why": "location 'Singapore, Singapore' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "IT Services Support Specialist - Barclaycard Payments, BPL",
-   "location": "Northampton, United Kingdom",
-   "why": "location 'Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Consumer Risk Data Engineer VP",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Axiom Developer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Equity AVP - Restaurants",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Product Engineer - M365 Unified Collaboration & Gen AI",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Product and Proposition Manager",
-   "location": "London, United Kingdom; Northampton, United Kingdom",
-   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Markets Compliance Officer (Assistant Vice President) for Barclays Europe",
-   "location": "Frankfurt am Main, Germany",
-   "why": "location 'Frankfurt am Main, Germany' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Caching SRE Lead",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Resilience Programme Manager",
-   "location": "Glasgow, United Kingdom; Knutsford, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom; Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Equity Research Biotech, AVP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Java Engineer – Artifact & Container Platform",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Onboarding Business Partner",
-   "location": "Geneva, Switzerland",
-   "why": "location 'Geneva, Switzerland' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Prime Services Negotiator Vice President",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Principal Engineer - Wealth Management",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Release Train Engineer - VP",
-   "location": "Wilmington, United States",
-   "why": "location 'Wilmington, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "VP, Data Privacy and AI Governance",
-   "location": "New York, United States; Whippany, United States",
-   "why": "location 'New York, United States; Whippany, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Mortgage Research VP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Lead Network Engineer",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior .NET Software Engineer",
-   "location": "Prague, Czechia",
-   "why": "location 'Prague, Czechia' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Securitized Products Trading Floor Support Lead",
-   "location": "Whippany, United States",
-   "why": "location 'Whippany, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Lead Platform Engineer",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Engineering Lead -VP",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "2027 Operations Analyst AI & Data Science Graduate Apprenticeship Programme Glasgow",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "IB Change Delivery Director",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
   },
   {
    "company": "Citi",
@@ -1816,12 +1352,6 @@
   },
   {
    "company": "Citi",
-   "title": "Cross-disciplinary Controls Lead Analyst - C13 - TAGUIG",
-   "location": "City of Taguig, Metro Manila, Philippines",
-   "why": "location 'City of Taguig, Metro Manila, Philippines' not India"
-  },
-  {
-   "company": "Citi",
    "title": "KYC Operations Analyst",
    "location": "Dubai, Dubai, United Arab Emirates",
    "why": "location 'Dubai, Dubai, United Arab Emirates' not India"
@@ -1846,12 +1376,6 @@
   },
   {
    "company": "Citi",
-   "title": "Emerging Market Trader, Equities",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
    "title": "Audit Manager - Culture and Behavioral Risk",
    "location": "Singapore, Singapore, Singapore",
    "why": "location 'Singapore, Singapore, Singapore' not India"
@@ -1864,12 +1388,6 @@
   },
   {
    "company": "Citi",
-   "title": "Applications Support Senior Analyst - Assistant Vice President",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
    "title": "Full Stack Angular UI Developer",
    "location": "Multiple Locations",
    "why": "location 'Multiple Locations' not India"
@@ -1879,12 +1397,6 @@
    "title": "Corporate Banking, Full Time Analyst, Dubai",
    "location": "Dubai, Dubai, United Arab Emirates",
    "why": "location 'Dubai, Dubai, United Arab Emirates' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Application Developer Programmer Analyst",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Citi",
@@ -2023,12 +1535,6 @@
    "title": "Investment Banking Senior Analyst - Stockholm",
    "location": "Stockholm, Stockholm County, Sweden",
    "why": "location 'Stockholm, Stockholm County, Sweden' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Client Onboard Intmd Analyst  - BOGOTA",
-   "location": "Bogotá, Bogota D.C., Colombia",
-   "why": "location 'Bogotá, Bogota D.C., Colombia' not India"
   },
   {
    "company": "Citi",
@@ -2320,12 +1826,6 @@
   },
   {
    "company": "Citi",
-   "title": "Ops Support Specialist",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
    "title": "Counterparty Credit Risk Python Developer, Assistant Vice President",
    "location": "London, England, United Kingdom",
    "why": "location 'London, England, United Kingdom' not India"
@@ -2470,12 +1970,6 @@
   },
   {
    "company": "Citi",
-   "title": ".NET Full Stack Developer - Assistant Vice President",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
    "title": "Credit Analyst Jr - CIUDAD DE MEXICO",
    "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
    "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
@@ -2577,6 +2071,1170 @@
    "why": "location 'Multiple Locations' not India"
   },
   {
+   "company": "Citi",
+   "title": "Senior Cyber Defense Analyst - Digital Assets & Blockchain Security, VP",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Data Governance Analyst, Wholesale Loans",
+   "location": "Getzville, New York, United States",
+   "why": "location 'Getzville, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Java and Big Data Engineering Lead Markets Technology VP",
+   "location": "Rutherford, New Jersey, United States",
+   "why": "location 'Rutherford, New Jersey, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Full Stack Java/React Developer - Vice President",
+   "location": "Tampa, Florida, United States",
+   "why": "location 'Tampa, Florida, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Application Security Engineer (Java), VP",
+   "location": "Irving, Texas, United States",
+   "why": "location 'Irving, Texas, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Career Insights: Meet the Business- Wealth, U.S. Consumer Cards & Services (NAM Session)",
+   "location": "New York, New York, United States",
+   "why": "location 'New York, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Service Process Coordinator",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Operations Analyst",
+   "location": "Monaco, Monaco",
+   "why": "location 'Monaco, Monaco' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "IBK Client Transitions AVP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Speech Analyst",
+   "location": "Northampton, United Kingdom; Knutsford, United Kingdom",
+   "why": "location 'Northampton, United Kingdom; Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Business Analysts",
+   "location": "Pune, India",
+   "why": "no role phrase"
+  },
+  {
+   "company": "Barclays",
+   "title": "Lending Application Support Analyst",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "DB2 Systems Programmer",
+   "location": "Chennai, India",
+   "why": "no role phrase"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Customer Service Advisor",
+   "location": "Douglas, Isle of Man",
+   "why": "location 'Douglas, Isle of Man' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Customer Service Advisor",
+   "location": "Douglas, Isle of Man",
+   "why": "location 'Douglas, Isle of Man' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Head of PBWM Testing Practice",
+   "location": "Glasgow, United Kingdom; Knutsford, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom; Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Project Manager – Risk Technology",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Financial Crime Business Analyst",
+   "location": "Northampton, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'Northampton, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "BPL CIO - Architect",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Risk & Fraud Platform Technology SME - Barclaycard Payments - BPL",
+   "location": "London, United Kingdom; Northampton, United Kingdom",
+   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Risk Decisioning Engineering Lead - Barclaycard Payments - BPL",
+   "location": "London, United Kingdom; Northampton, United Kingdom",
+   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Fraud & Financial Crime  Engineering Lead - Barclaycard Payments - BPL",
+   "location": "London, United Kingdom; Northampton, United Kingdom",
+   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Release Train Engineer",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Performance & Insight Analyst",
+   "location": "Northampton, United Kingdom",
+   "why": "location 'Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Executive Assistant - Global Markets",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Equity Research Analyst/AVP",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Automation QA Engineer",
+   "location": "Chennai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Automation QA Engineer",
+   "location": "Chennai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "VP - Head of Synthetic, ETF & D1 Middle Office",
+   "location": "Hong Kong, Hong Kong China",
+   "why": "location 'Hong Kong, Hong Kong China' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Avaloq Test Automation Expert",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Liquid Financing Senior IT Analyst",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "AVP- Continuous Improvement",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer – AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Customer Service Advisor - Tesco Bank",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "AVP IB Finance",
+   "location": "Chennai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Legal Executive Assistant",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Data Protection Officer",
+   "location": "Monaco, Monaco",
+   "why": "location 'Monaco, Monaco' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Product Owner",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Specialist Customer Care - Mortgages CME",
+   "location": "Liverpool, United Kingdom",
+   "why": "location 'Liverpool, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "International Corporate Banking Relationship Manager - Europe",
+   "location": "Luxembourg, Luxembourg",
+   "why": "location 'Luxembourg, Luxembourg' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "VP - Financial Crime Advisory",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Financial Crime Business Analyst - AVP",
+   "location": "Glasgow, United Kingdom; London, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom; London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Network Engineering CORE",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Caching SRE",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Customer Service - Personal Banker",
+   "location": "Sheffield, United Kingdom",
+   "why": "location 'Sheffield, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Equity Research Biopharmaceuticals VP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Financial Institutions - Cash Sales Manager",
+   "location": "Frankfurt am Main, Germany",
+   "why": "location 'Frankfurt am Main, Germany' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Payments Product Manager – FIG Solutions",
+   "location": "Frankfurt am Main, Germany",
+   "why": "location 'Frankfurt am Main, Germany' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Equity Research Software, AVP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Private Bank International Financial Crime Risk Manager",
+   "location": "Geneva, Switzerland",
+   "why": "location 'Geneva, Switzerland' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Knutsford, United Kingdom; Greater Manchester, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom; Greater Manchester, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "eDiscovery Information Governance Technology Lead - VP",
+   "location": "Glasgow, United Kingdom; Greater Manchester, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom; Greater Manchester, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Data Risk Manager",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Head of Healthcare and MTL Mid Corporate",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Relationship Director Mid Corporate",
+   "location": "Norwich, United Kingdom; Cambridge, United Kingdom",
+   "why": "location 'Norwich, United Kingdom; Cambridge, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Site Support Coordinator",
+   "location": "Northampton, United Kingdom",
+   "why": "location 'Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "QA BA4",
+   "location": "Chennai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "QA BA4",
+   "location": "Chennai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Barclays UK Product and Proposition Commercial Manager",
+   "location": "Gurugram, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "Barclays UK Product and Proposition Commercial Manager",
+   "location": "Gurugram, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Operations Analyst - Legal Supplier Management",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Legal EA Team Leader",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Barclays UK Product and Proposition Commercial Manager",
+   "location": "Gurugram, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "Cloud & DevOps Infrastructure Engineer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Developer",
+   "location": "Chennai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Java Developer",
+   "location": "Chennai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Developer",
+   "location": "Chennai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Release Train Engineer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Assistant Manager - Data & Risk Management",
+   "location": "Noida, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "Business Oversight Compliance Specialist",
+   "location": "Mumbai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Wealth Planner - Wealth Management",
+   "location": "Cambridge, United Kingdom",
+   "why": "location 'Cambridge, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "IT Services Support Lead - Barclaycard Payments, BPL",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "IT Support Services Lead - Barclaycard Payments, BPL",
+   "location": "Northampton, United Kingdom",
+   "why": "location 'Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Lead Product Manager Colleague Platforms - Barclaycard Payments, BPL",
+   "location": "Northampton, United Kingdom; London, United Kingdom",
+   "why": "location 'Northampton, United Kingdom; London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "IT Services Support Specialist - Barclaycard Payments, BPL",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Customer Lifecycle Marketing Manager",
+   "location": "London, United Kingdom; Northampton, United Kingdom",
+   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Dubai",
+   "location": "United Arab Emirates",
+   "why": "location 'United Arab Emirates' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Financial Institution Cash Sales Manager",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Vice President - Global Markets",
+   "location": "Tokyo, Japan",
+   "why": "location 'Tokyo, Japan' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Engineering Director – Marketing Technology",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Banking Off Cycle Internship Programme 2027 Milan",
+   "location": "Milan, Italy",
+   "why": "location 'Milan, Italy' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Technical Product Owner",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "US Collections VP",
+   "location": "Noida, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "ISDA Negotiator - AVP",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Full Stack Developer",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Windows Server Engineering Lead",
+   "location": "Knutsford, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Product Engineer - M365 Unified Collaboration & Gen AI",
+   "location": "Knutsford, United Kingdom; Northampton, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom; Northampton, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Application Trading Support Engineer-VP",
+   "location": "Hong Kong, Hong Kong China",
+   "why": "location 'Hong Kong, Hong Kong China' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Tech Delivery Lead",
+   "location": "Northampton, United Kingdom",
+   "why": "location 'Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Java Developer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior SRE Networks Engineer",
+   "location": "London, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'London, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "PBWM GTSM APAC Lead",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Planner - Wealth Management",
+   "location": "Greater Manchester, United Kingdom",
+   "why": "location 'Greater Manchester, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Cryptography Operations Engineer",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Planner - Wealth Management",
+   "location": "Southampton, United Kingdom",
+   "why": "location 'Southampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Planner - Wealth Management",
+   "location": "Reading, United Kingdom",
+   "why": "location 'Reading, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Wealth Planner - Wealth Management",
+   "location": "Reading, United Kingdom",
+   "why": "location 'Reading, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Wealth Planner - Wealth Management",
+   "location": "Leeds, United Kingdom",
+   "why": "location 'Leeds, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Planner - Wealth Management",
+   "location": "Maidstone, United Kingdom",
+   "why": "location 'Maidstone, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Planner - Wealth Management",
+   "location": "Birmingham, United Kingdom",
+   "why": "location 'Birmingham, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Planner - Wealth Management",
+   "location": "Bristol, United Kingdom",
+   "why": "location 'Bristol, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Planner - Wealth Management",
+   "location": "Cambridge, United Kingdom",
+   "why": "location 'Cambridge, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Manager - Wealth Management",
+   "location": "Ipswich, United Kingdom",
+   "why": "location 'Ipswich, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Wealth Planner - Wealth Management",
+   "location": "Ipswich, United Kingdom",
+   "why": "location 'Ipswich, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Manager - Wealth Management",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Wealth Planner - Wealth Management",
+   "location": "Maidstone, United Kingdom",
+   "why": "location 'Maidstone, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Wealth Planner - Wealth Management",
+   "location": "Bristol, United Kingdom",
+   "why": "location 'Bristol, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Head of Client Service Incident Response",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Vice President, Risk & Margin Product",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Customer Specialist Care",
+   "location": "Henderson, United States; Wilmington, United States",
+   "why": "location 'Henderson, United States; Wilmington, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Client Support Specialist - Part time 20h/Week",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "SAP Basis Developer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Process Advisor",
+   "location": "Gurugram, India",
+   "why": "no role phrase"
+  },
+  {
+   "company": "Barclays",
+   "title": ".Net Developer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Sr. Developer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": ".Net Developer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Sr. Developer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Credit Manager - AVP",
+   "location": "Mumbai, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Technology Strategy & Transformation Manager",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Controls Assurance",
+   "location": "Bengaluru, India",
+   "why": "no role phrase"
+  },
+  {
+   "company": "Barclays",
+   "title": "Specialist Customer Care",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Bid Manager - Barclaycard Payments,  BPL",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Controls Assurance",
+   "location": "Bengaluru, India",
+   "why": "no role phrase"
+  },
+  {
+   "company": "Barclays",
+   "title": "Vice President - Software Engineer",
+   "location": "Tokyo, Japan",
+   "why": "location 'Tokyo, Japan' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Abinitio + Big data Dev",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "AVP - Tax",
+   "location": "Mumbai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Turkey Technology Support",
+   "location": "Istanbul, Turkey",
+   "why": "location 'Istanbul, Turkey' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Payments Regulatory Lawyer - VP",
+   "location": "Northampton, United Kingdom; Greater Manchester, United Kingdom; Birmingham, Uni",
+   "why": "location 'Northampton, United Kingdom; Greater Manchester, United Kingdom; Birmingham, Uni' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Financial Crime Monitoring & Investigations Lead - VP- Barclaycard Payments, BPL",
+   "location": "Northampton, United Kingdom; London, United Kingdom",
+   "why": "location 'Northampton, United Kingdom; London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Vice President TM Detection Solution Design Owner",
+   "location": "London, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'London, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "MI Engineering Lead",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Container & Artifact Platform Engineer",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AVP",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Equity Research Aerospace & Defense/Defense Tech, AVP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Recon Developer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Lead Engineering",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Personal Banker",
+   "location": "Stafford, United Kingdom",
+   "why": "location 'Stafford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Customer Specialist Credit Analyst",
+   "location": "Wilmington, United States",
+   "why": "location 'Wilmington, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Customer Specialist Credit Analyst",
+   "location": "Henderson, United States",
+   "why": "location 'Henderson, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Cash Sales Manager Financial Institutions - 12 months contract",
+   "location": "Dublin, Ireland",
+   "why": "location 'Dublin, Ireland' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Director - Portfolio Management Americas",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Scrum Master - SAFe",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Business Selection Officer",
+   "location": "Singapore, Singapore",
+   "why": "location 'Singapore, Singapore' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "IT Services Support Specialist - Barclaycard Payments, BPL",
+   "location": "Northampton, United Kingdom",
+   "why": "location 'Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Consumer Risk Data Engineer VP",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Axiom Developer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Equity AVP - Restaurants",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Product Engineer - M365 Unified Collaboration & Gen AI",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Product and Proposition Manager",
+   "location": "London, United Kingdom; Northampton, United Kingdom",
+   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Markets Compliance Officer (Assistant Vice President) for Barclays Europe",
+   "location": "Frankfurt am Main, Germany",
+   "why": "location 'Frankfurt am Main, Germany' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Caching SRE Lead",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Resilience Programme Manager",
+   "location": "Glasgow, United Kingdom; Knutsford, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom; Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Equity Research Biotech, AVP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Java Engineer – Artifact & Container Platform",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Onboarding Business Partner",
+   "location": "Geneva, Switzerland",
+   "why": "location 'Geneva, Switzerland' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Prime Services Negotiator Vice President",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Principal Engineer - Wealth Management",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Release Train Engineer - VP",
+   "location": "Wilmington, United States",
+   "why": "location 'Wilmington, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "VP, Data Privacy and AI Governance",
+   "location": "New York, United States; Whippany, United States",
+   "why": "location 'New York, United States; Whippany, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Mortgage Research VP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Lead Network Engineer",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior .NET Software Engineer",
+   "location": "Prague, Czechia",
+   "why": "location 'Prague, Czechia' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Securitized Products Trading Floor Support Lead",
+   "location": "Whippany, United States",
+   "why": "location 'Whippany, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Lead Platform Engineer",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Engineering Lead -VP",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "2027 Operations Analyst AI & Data Science Graduate Apprenticeship Programme Glasgow",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "IB Change Delivery Director",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Markets Quantitative Analyst Summer Internship Program 2028 New York",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Public Finance Analyst Summer Internship Program 2028 New York",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Equity Research Analyst Summer Internship Program 2028 New York",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Credit Research Analyst Summer Internship Program 2028 New York",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Sales, Trading and Structuring Analyst Summer Internship Program 2028 New York",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Banking Analyst Summer Internship Program 2028 San Francisco",
+   "location": "San Francisco, United States",
+   "why": "location 'San Francisco, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Banking Analyst (Capital Markets) Summer Internship Program 2028 New York City",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Banking Analyst Summer Internship Program 2028 Chicago",
+   "location": "Chicago, United States",
+   "why": "location 'Chicago, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Banking Analyst (Coverage/M&A) Summer Internship Program 2028 New York City",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Banking Analyst Summer Internship Program 2028 Toronto",
+   "location": "Toronto, Canada",
+   "why": "location 'Toronto, Canada' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Hiring Event - Part Time Associate Banker Long Beach (30 Hours)",
+   "location": "Long Beach, CA, United States",
+   "why": "location 'Long Beach, CA, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Hiring Event - Part Time (30 Hours) Associate Banker Brooklyn West Area",
+   "location": "Brooklyn, NY, United States",
+   "why": "location 'Brooklyn, NY, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Digital Account Opening - Product, Senior Associate",
+   "location": "Columbus, OH, United States",
+   "why": "location 'Columbus, OH, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Principal Technical Program Manager",
+   "location": "Jersey City, NJ, United States",
+   "why": "location 'Jersey City, NJ, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Lead Technical Program Manager",
+   "location": "Jersey City, NJ, United States",
+   "why": "location 'Jersey City, NJ, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Home Lending Data Product Associate Senior",
+   "location": "Plano, TX, United States",
+   "why": "location 'Plano, TX, United States' not India"
+  },
+  {
    "company": "JPMorgan Chase",
    "title": "Relationship Banker- Basking Ridge, NJ, Middlesex Somerset Market",
    "location": "Basking Ridge, NJ, United States",
@@ -2632,75 +3290,9 @@
   },
   {
    "company": "JPMorgan Chase",
-   "title": "Associate Banker, 30 Hours, North Tarrant County, TX - Multiple Locations",
-   "location": "Fort Worth, TX, United States",
-   "why": "location 'Fort Worth, TX, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
    "title": "Associate Banker, 30 Hours, Bronx East Area - Multiple locations",
    "location": "Bronx, NY, United States",
    "why": "location 'Bronx, NY, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Associate Banker, 30 Hours, Monmouth Ocean Market  Area - Multiple locations",
-   "location": "Jackson, NJ, United States",
-   "why": "location 'Jackson, NJ, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Associate Banker, 30 Hours, Connecticut South  Area - Multiple locations",
-   "location": "Greenwich, CT, United States",
-   "why": "location 'Greenwich, CT, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Senior Product Delivery Associate- Loan IQ",
-   "location": "Newark, DE, United States",
-   "why": "location 'Newark, DE, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "J.P. Morgan Wealth Management - Executive Director, Wealth Client Specialist",
-   "location": "San Francisco, CA, United States",
-   "why": "location 'San Francisco, CA, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Lead Software Engineer - Full Stack",
-   "location": "Jersey City, NJ, United States",
-   "why": "location 'Jersey City, NJ, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Business Analyst – Real-Time Payments",
-   "location": "Tampa, FL, United States",
-   "why": "location 'Tampa, FL, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Branch Operations Lead - Rohrerstown Rd (New Build) - Lancaster, PA",
-   "location": "Lancaster, PA, United States",
-   "why": "location 'Lancaster, PA, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Finance & Business Management - Vice President",
-   "location": "New York, NY, United States",
-   "why": "location 'New York, NY, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "J.P. Morgan Advisors -Senior Client Associate- Houston, TX",
-   "location": "Houston, TX, United States",
-   "why": "location 'Houston, TX, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "J.P. Morgan Wealth Management - Private Client Investment Associate -  Huntington, NY",
-   "location": "Huntington, NY, United States",
-   "why": "location 'Huntington, NY, United States' not India"
   }
  ]
 }
