@@ -1,13 +1,17 @@
 {
- "when": "2026-12-07 02:05 IST",
- "sources_ok": 506,
+ "when": "2026-12-07 13:49 IST",
+ "sources_ok": 509,
  "sources_failed": [
+  [
+   "Northern Trust",
+   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
+  ],
   [
    "Accenture India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
-   "Northern Trust",
+   "PwC India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
@@ -15,16 +19,12 @@
    "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
   ],
   [
-   "PwC India",
-   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
+   "Expedia Group",
+   "RuntimeError: html 403 for https://careers.expediagroup.com/jobs/?location=India"
   ],
   [
    "Ameriprise Financial India",
    "SSLError: HTTPSConnectionPool(host='careers.ameriprise.com', port=443): Max retries exceeded with url: /search-jobs/India (Caused by SSLError(SSLCertVerificationError(1, "
-  ],
-  [
-   "FirstCry",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.firstcry.com/careers\", waiting until \"commit\"\n"
   ],
   [
    "SBI Card",
@@ -33,14 +33,6 @@
   [
    "Yes Bank",
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.yes.bank.in/about-us/careers\", waiting until \"commit\"\n"
-  ],
-  [
-   "Nippon Life India Asset Management",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://mf.nipponindiaim.com/about-us/careers\", waiting until \"commit\"\n"
-  ],
-  [
-   "Motilal Oswal",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.motilaloswalgroup.com/careers\", waiting until \"commit\"\n"
   ],
   [
    "NSDL",
@@ -79,10 +71,6 @@
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.bata.com/\nCall log:\n  - navigating to \"https://careers.bata.com/\", waiting until \"commit\"\n"
   ],
   [
-   "United Breweries (Heineken)",
-   "RuntimeError: Page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at https://careers.theheinekencompany.com/Job-Listing\nCall log:\n  - navigating to \"https://careers.theheineke"
-  ],
-  [
    "Havells",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.havells.com/\nCall log:\n  - navigating to \"https://careers.havells.com/\", waiting until \"commit\"\n"
   ]
@@ -92,6 +80,7 @@
   "Fitch Group",
   "Bank of America",
   "BNP Paribas",
+  "NatWest Group",
   "LatentView Analytics",
   "KPMG India",
   "Myntra",
@@ -105,6 +94,7 @@
   "Ola",
   "Cars24",
   "Delhivery",
+  "PhysicsWallah",
   "Tata 1mg",
   "Nestle India",
   "Bajaj Finserv",
@@ -116,7 +106,6 @@
   "Accordion (Merilytics)",
   "Crayon Data",
   "Infosys",
-  "Hexaware",
   "Reliance Industries",
   "Tata Motors",
   "Marico",
@@ -124,20 +113,23 @@
   "Dabur",
   "Emami",
   "Britannia",
+  "Dr. Reddy's",
   "Schneider Electric India",
   "Levi Strauss India",
   "Credit Agricole CIB",
   "FactSet",
-  "Acuity Analytics (Acuity Knowledge Partners)",
   "ICICI Bank",
+  "Acuity Analytics (Acuity Knowledge Partners)",
   "Pine Labs",
   "Setu",
   "Slice",
   "INDmoney",
   "Acko",
+  "Go Digit Insurance",
   "Pepperfry",
   "BigBasket",
   "Porter",
+  "Rapido",
   "Ecom Express",
   "ixigo",
   "XpressBees",
@@ -146,17 +138,18 @@
   "Dailyhunt (VerSe)",
   "Practo",
   "PharmEasy",
+  "HealthifyMe",
   "Moglix",
   "Infra.Market",
   "OfBusiness",
+  "Unacademy",
   "Ather Energy",
-  "AU Small Finance Bank",
   "IndusInd Bank",
+  "AU Small Finance Bank",
   "L&T Finance",
   "Cholamandalam Investment & Finance",
-  "Poonawalla Fincorp",
-  "ICICI Prudential Life",
   "HDFC Life",
+  "ICICI Prudential Life",
   "SBI Life",
   "Tata AIA Life",
   "Bajaj Allianz (Bajaj General / Bajaj Life)",
@@ -165,28 +158,36 @@
   "Axis Max Life Insurance",
   "Niva Bupa",
   "Care Health Insurance",
+  "Star Health",
   "Tata Asset Management",
   "HDFC AMC",
-  "Star Health",
   "SBI Funds Management",
+  "Nippon Life India Asset Management",
   "ICICI Prudential AMC",
   "Kotak Mahindra AMC",
   "Mirae Asset India",
+  "IIFL Finance",
   "ICICI Securities",
   "BSE",
   "CDSL",
-  "smallcase",
+  "BharatPe",
   "Dhan (Raise Securities)",
+  "smallcase",
+  "Lendingkart",
   "Uni Cards",
   "Kissht",
+  "Money View",
   "IDfy",
   "CleverTap",
-  "WebEngage",
+  "Darwinbox",
+  "LeadSquared",
   "Unicommerce",
   "Zluri",
   "Capillary Technologies",
   "Rocketlane",
   "Atlan",
+  "Spinny",
+  "CarDekho (GirnarSoft)",
   "CarTrade Tech",
   "Info Edge (Naukri/99acres)",
   "Square Yards",
@@ -195,15 +196,17 @@
   "Zoomcar",
   "Euler Motors",
   "Yulu",
-  "Simple Energy",
   "ChargeZone",
-  "Jumbotail",
-  "Log9 Materials",
+  "Simple Energy",
   "Battery Smart",
+  "Log9 Materials",
+  "Jumbotail",
+  "Ninjacart",
   "Shadowfax",
-  "Pando",
   "Fleetx",
+  "Locus",
   "FarEye",
+  "Pando",
   "Loadshare",
   "Snapdeal",
   "DeHaat",
@@ -212,13 +215,13 @@
   "Eruditus",
   "Simplilearn",
   "Bread Financial India",
-  "Maersk India (GSC)",
   "Daimler Truck Innovation Center India",
   "Mercedes-Benz Research & Development India",
   "Affine",
+  "Mordor Intelligence",
   "MarketsandMarkets",
-  "GlobalData India",
   "GEP Worldwide",
+  "GlobalData India",
   "TresVista",
   "HGS (Hinduja Global Solutions)",
   "Infogain",
@@ -227,374 +230,543 @@
   "Lumenore",
   "Cognitio Analytics",
   "Decathlon India",
-  "The Souled Store",
-  "Wakefit",
-  "Pernod Ricard India",
-  "Jubilant FoodWorks",
+  "Landmark Group India (Lifestyle/Max)",
   "Haldiram's",
+  "The Souled Store",
+  "Pernod Ricard India",
+  "Wakefit",
+  "Jubilant FoodWorks",
   "Zydus Wellness",
   "Voltas",
   "LG Electronics India",
   "Godrej & Boyce (Godrej Enterprises)",
+  "MG Motor India",
   "Escorts Kubota",
+  "Ashok Leyland",
   "Vedanta",
+  "TCI (Transport Corporation of India)",
   "JSW Group",
-  "TCI (Transport Corporation of India)"
+  "Allcargo"
  ],
- "relevant_open": 832,
+ "relevant_open": 782,
  "new": [
   {
-   "company": "KPMG Global Services (KGS)",
-   "title": "Analyst - FTS",
-   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052532",
-   "location": "Bangalore, Karnataka, India",
-   "posted": "2026-12-06",
+   "company": "American Express",
+   "title": "Analyst-Risk Management",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017627",
+   "location": "Gurugram, HR, India",
+   "posted": "2026-12-07",
    "source": "oracle",
    "extra": {
-    "id": "30052532",
-    "category": "Consulting & Analytics",
+    "id": "26017627",
+    "category": "Banks & FS",
     "found": "2026-12-07",
-    "posted": "2026-12-06",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6d8ae94ff561902c"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522280/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9595ab13fa902f48"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522280/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9595ab13fa902f48"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522280/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9595ab13fa902f48"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522480/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7049ba64e71e5cfd"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522480/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7049ba64e71e5cfd"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522480/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7049ba64e71e5cfd"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522580/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "10219a10f3ff9f53"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522580/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "10219a10f3ff9f53"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522580/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "10219a10f3ff9f53"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522380/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f91d9cf1fd1cd4c3"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522380/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f91d9cf1fd1cd4c3"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522380/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f91d9cf1fd1cd4c3"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522680/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "22372e52548c07b3"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522680/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "22372e52548c07b3"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522680/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "22372e52548c07b3"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522780/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ab9f7a13ba1fbef0"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522780/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ab9f7a13ba1fbef0"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-MH-400001/54522780/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-07",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ab9f7a13ba1fbef0"
-  },
-  {
-   "company": "Clarivate India",
-   "title": "Associate Data Governance Analyst",
-   "url": "https://clarivate.wd3.myworkdayjobs.com/en-US/Clarivate_Careers/job/IND---Bangalore-DRG/Associate-Data-Governance-Analyst_JREQ136403",
-   "location": "IND - Bangalore (DRG)",
-   "posted": "Posted 4 Days Ago",
-   "source": "workday",
-   "extra": {
-    "externalPath": "/job/IND---Bangalore-DRG/Associate-Data-Governance-Analyst_JREQ136403",
-    "category": "Analytics, Research & KPO",
-    "found": "2026-12-07",
-    "posted": "2026-12-03",
+    "posted": "2026-12-07",
     "verdict": ""
    },
-   "key": "daec359a5968aabb"
+   "key": "4d82eb9938347b00"
   },
   {
-   "company": "Clarivate India",
-   "title": "Technology Operations Analyst",
-   "url": "https://clarivate.wd3.myworkdayjobs.com/en-US/Clarivate_Careers/job/R131-Bangalore/Technology-Operations-Analyst_JREQ137125-1",
-   "location": "R131-Bangalore",
-   "posted": "Posted 9 Days Ago",
-   "source": "workday",
+   "company": "Deloitte India",
+   "title": "Analyst | UI / UX | Bengaluru | Marketing & Commerce",
+   "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-UI-UX-Bengaluru-Marketing-&-Commerce/62132644/",
+   "location": "Bengaluru, IN",
+   "posted": "",
+   "source": "html",
    "extra": {
-    "externalPath": "/job/R131-Bangalore/Technology-Operations-Analyst_JREQ137125-1",
-    "category": "Analytics, Research & KPO",
+    "category": "Consulting & Analytics",
     "found": "2026-12-07",
-    "posted": "2026-11-28",
-    "verdict": "description not readable (unverified)"
-   },
-   "key": "35c0c398c1372075"
-  },
-  {
-   "company": "Clarivate India",
-   "title": "Associate Content Analyst",
-   "url": "https://clarivate.wd3.myworkdayjobs.com/en-US/Clarivate_Careers/job/India---Chennai/Associate-Content-Analyst_JREQ136399",
-   "location": "India - Chennai",
-   "posted": "Posted 10 Days Ago",
-   "source": "workday",
-   "extra": {
-    "externalPath": "/job/India---Chennai/Associate-Content-Analyst_JREQ136399",
-    "category": "Analytics, Research & KPO",
-    "found": "2026-12-07",
-    "posted": "2026-11-27",
+    "posted": "",
     "verdict": "no experience stated"
    },
-   "key": "8db00a06c37fb364"
+   "key": "162c91c133429fab"
   },
   {
-   "company": "NatWest Group",
-   "title": "Client Operations Collateral Management Analyst Bangalore, India NatWest Group Treasury R-00288677 Posted 6 days ago",
-   "url": "https://jobs.natwestgroup.com/jobs/18525221-client-operations-collateral-management-analyst",
-   "location": "Bangalore, India",
+   "company": "Deloitte India",
+   "title": "Analyst | UI/Visual Design | Bengaluru | Marketing & Commerce",
+   "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Analyst-UIVisual-Design-Bengaluru-Marketing-&-Commerce/62132544/",
+   "location": "Bengaluru, IN",
+   "posted": "",
+   "source": "html",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "d46f14a81111320c"
+  },
+  {
+   "company": "KPMG Global Services (KGS)",
+   "title": "Associate Consultant",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052596",
+   "location": "Bangalore, Karnataka, India",
+   "posted": "2026-12-07",
+   "source": "oracle",
+   "extra": {
+    "id": "30052596",
+    "category": "Consulting & Analytics",
+    "found": "2026-12-07",
+    "posted": "2026-12-07",
+    "verdict": "no experience stated"
+   },
+   "key": "8aa79ba28f9ada67"
+  },
+  {
+   "company": "EY India",
+   "title": "Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida",
+   "url": "https://careers.ey.com/ey/job/Noida-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1426115233/",
+   "location": "Noida, UP, IN, 201304",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "6272394491ac2c2c"
+  },
+  {
+   "company": "EY India",
+   "title": "Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida",
+   "url": "https://careers.ey.com/ey/job/Noida-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1426115233/",
+   "location": "Noida, UP, IN, 201304",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "6272394491ac2c2c"
+  },
+  {
+   "company": "EY India",
+   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida",
+   "url": "https://careers.ey.com/ey/job/Noida-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1415528033/",
+   "location": "Noida, UP, IN, 201304",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "2e289dc776a5b3d9"
+  },
+  {
+   "company": "EY India",
+   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida",
+   "url": "https://careers.ey.com/ey/job/Noida-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1415528033/",
+   "location": "Noida, UP, IN, 201304",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "2e289dc776a5b3d9"
+  },
+  {
+   "company": "EY India",
+   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1415506333/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "702194c99e814295"
+  },
+  {
+   "company": "EY India",
+   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1415506333/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "702194c99e814295"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida",
+   "url": "https://careers.ey.com/ey/job/Noida-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1426115233/",
+   "location": "Noida, UP, IN, 201304",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "6272394491ac2c2c"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida",
+   "url": "https://careers.ey.com/ey/job/Noida-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1426115233/",
+   "location": "Noida, UP, IN, 201304",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "6272394491ac2c2c"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida",
+   "url": "https://careers.ey.com/ey/job/Noida-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1415528033/",
+   "location": "Noida, UP, IN, 201304",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "2e289dc776a5b3d9"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida",
+   "url": "https://careers.ey.com/ey/job/Noida-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1415528033/",
+   "location": "Noida, UP, IN, 201304",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "2e289dc776a5b3d9"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1415506333/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "702194c99e814295"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1415506333/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "702194c99e814295"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Bekal-Apprentice-KL-671319/54036880/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "d16c0f0cc1665dc4"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Bekal-Apprentice-KL-671319/54036880/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "d16c0f0cc1665dc4"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Bekal-Apprentice-KL-671319/54036880/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "d16c0f0cc1665dc4"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Pune-Apprentice-MH-411057/53750780/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "1b149bb7a73b7ef9"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Pune-Apprentice-MH-411057/53750780/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "1b149bb7a73b7ef9"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice",
+   "url": "https://careers.ihcltata.com/IHCL/job/Pune-Apprentice-MH-411057/53750780/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "1b149bb7a73b7ef9"
+  },
+  {
+   "company": "Honeywell India",
+   "title": "Intern (Bachelor's)",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163541",
+   "location": "Gurugram, Haryana, India",
+   "posted": "2026-12-07",
+   "source": "oracle",
+   "extra": {
+    "id": "163541",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-07",
+    "posted": "2026-12-07",
+    "verdict": "fresher-friendly"
+   },
+   "key": "6546111f15ef64cf"
+  },
+  {
+   "company": "ExxonMobil India",
+   "title": "SC Business Intelligence Analyst",
+   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Business-Intelligence-Analyst-KA-560066/1456268800/",
+   "location": "Bangalore, KA, IN, 560066",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Global Capability Centres",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "90e9315b38a37c0c"
+  },
+  {
+   "company": "ExxonMobil India",
+   "title": "SC Business Intelligence Analyst",
+   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Business-Intelligence-Analyst-KA-560066/1456268800/",
+   "location": "Bangalore, KA, IN, 560066",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Global Capability Centres",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "90e9315b38a37c0c"
+  },
+  {
+   "company": "Volvo Group India",
+   "title": "Graduate Apprentice trainee",
+   "url": "https://jobs.volvogroup.com/job/Bangalore-Graduate-Apprentice-trainee-560058/1379893955/",
+   "location": "Bangalore, IN, 560058",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Global Capability Centres",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "24789782a08f27c1"
+  },
+  {
+   "company": "Volvo Group India",
+   "title": "Graduate Apprentice trainee",
+   "url": "https://jobs.volvogroup.com/job/Bangalore-Graduate-Apprentice-trainee-560058/1379893955/",
+   "location": "Bangalore, IN, 560058",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Global Capability Centres",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "24789782a08f27c1"
+  },
+  {
+   "company": "Aditya Birla Group",
+   "title": "Support DMT Mbr APM",
+   "url": "https://careers.adityabirla.com/job-search/job-details/ABG112867",
+   "location": "",
    "posted": "",
    "source": "browser",
    "extra": {
-    "category": "Banks & FS",
+    "category": "Global Tech & FMCG",
     "found": "2026-12-07",
     "posted": "",
     "verdict": "no experience stated"
    },
-   "key": "6435e3fc85a86399"
+   "key": "8b0a4c47aab6d338"
+  },
+  {
+   "company": "LinkedIn India",
+   "title": "Sales Operations Analyst - Sales Development",
+   "url": "https://in.linkedin.com/jobs/view/sales-operations-analyst-sales-development-at-linkedin-4495255127?position=41&pageNum=0&refId=qhADQS7pSp3woW8f6z66AA%3D%3D&trackingId=7SJuL1RWsdkx9v39nbjADw%3D%3D",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "",
+   "source": "browser",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "6c2fb8598eed0894"
+  },
+  {
+   "company": "LinkedIn India",
+   "title": "Project Consultant: Multilingual Audio AI Trainer (India), 20/hour",
+   "url": "https://in.linkedin.com/jobs/view/project-consultant-multilingual-audio-ai-trainer-india-20-hour-at-linkedin-4494728472?position=44&pageNum=0&refId=qhADQS7pSp3woW8f6z66AA%3D%3D&trackingId=k5LpFqLnY5oe3rzz0cmoXw%3D%3D",
+   "location": "India",
+   "posted": "",
+   "source": "browser",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-07",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "c679e75501756f90"
   }
  ],
- "dropped_after_reading": [],
+ "dropped_after_reading": [
+  {
+   "company": "HSBC",
+   "title": "Research Associate",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612739950",
+   "why": "requires MBA"
+  },
+  {
+   "company": "KPMG Global Services (KGS)",
+   "title": "Firewall Management - Consultant",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30049161",
+   "why": "asks 4+ years"
+  },
+  {
+   "company": "KPMG Global Services (KGS)",
+   "title": "Consultant - Portfolio Valuations (Equity Valuation)",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050221",
+   "why": "requires MBA"
+  },
+  {
+   "company": "KPMG Global Services (KGS)",
+   "title": "KGS-DN-ApplicationPackaging-Bangalore-Consultant",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051943",
+   "why": "asks 4+ years"
+  },
+  {
+   "company": "KPMG Global Services (KGS)",
+   "title": "Consultant - Business Valuation",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052548",
+   "why": "requires MBA"
+  },
+  {
+   "company": "KPMG Global Services (KGS)",
+   "title": "Consultant -Finance Transformation Bangalore",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052655",
+   "why": "requires MBA"
+  },
+  {
+   "company": "KPMG Delivery Network (KDN)",
+   "title": "GRSE-Consultant-KDNI",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/30051311",
+   "why": "asks 2+ years"
+  },
+  {
+   "company": "Genpact",
+   "title": "Analyst, Domain Analytics, F&A 5B",
+   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Analyst--Domain-Analytics--F-A-5B_JR10039636-1",
+   "why": "requires CMA"
+  },
+  {
+   "company": "Swiss Re",
+   "title": "Technical Business Analyst I,\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tBangalore (KA, IN)",
+   "url": "https://www.swissre.com/careers/job/Technical-Business-Analyst-I/1454640933",
+   "why": "requires ACTUAR"
+  }
+ ],
  "rejected_sample": [
+  {
+   "company": "HSBC",
+   "title": "Senior Vice President - Asset Liability Capital Management",
+   "location": "Mumbai, Maharashtra, India",
+   "why": "excluded keyword"
+  },
   {
    "company": "HSBC",
    "title": "Vice President India Management Cyber Security",
@@ -606,12 +778,6 @@
    "title": "Company Secretary Assistant",
    "location": "Bangalore, Karnataka, India",
    "why": "no role phrase"
-  },
-  {
-   "company": "HSBC",
-   "title": "Vice President - Business Development",
-   "location": "Mumbai, Maharashtra, India",
-   "why": "excluded keyword"
   },
   {
    "company": "HSBC",
@@ -650,10 +816,34 @@
    "why": "excluded keyword"
   },
   {
-   "company": "HSBC",
-   "title": "Assistant Vice President Framework Implementation",
-   "location": "Mumbai, Maharashtra, India",
-   "why": "excluded keyword"
+   "company": "Citi",
+   "title": "Banamex PM - Transformación de Canal Digital",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Part- Time Universal Banker, San Jose Camden Branch",
+   "location": "San Jose, California, United States",
+   "why": "location 'San Jose, California, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Personal Banker SAFE Act, Elmhurst Branch",
+   "location": "New York, New York, United States",
+   "why": "location 'New York, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex Volante Jr Distrito Aeropuerto",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Part-Time Universal Banker (20 Hours), Forest Hills Branch",
+   "location": "New York, New York, United States",
+   "why": "location 'New York, New York, United States' not India"
   },
   {
    "company": "Citi",
@@ -1065,12 +1255,6 @@
   },
   {
    "company": "Citi",
-   "title": "Applications Support Senior Analyst",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
    "title": "Low Latency Trading Infrastructure Engineer",
    "location": "Irving, Texas, United States",
    "why": "location 'Irving, Texas, United States' not India"
@@ -1119,18 +1303,6 @@
   },
   {
    "company": "Citi",
-   "title": "Lead Software Engineer (Backend-Heavy, Java/Distributed Systems",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Java, Spring Boot and Apache Kafka Engineer",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
    "title": "Applications Development Manager - Payment Modernisation (SVP)",
    "location": "London, England, United Kingdom",
    "why": "location 'London, England, United Kingdom' not India"
@@ -1140,12 +1312,6 @@
    "title": "Prime Finance Trader",
    "location": "Multiple Locations",
    "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Java, Spring Boot and Apache Kafka Engineer",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Citi",
@@ -1182,12 +1348,6 @@
    "title": "SDET - Assistant Vice President",
    "location": "Pune, Maharashtra, India",
    "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Repo’s Clearing Technology Business Analyst (VP)",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
   },
   {
    "company": "Citi",
@@ -1305,18 +1465,6 @@
   },
   {
    "company": "Citi",
-   "title": "IT Project Manager",
-   "location": "Pune, Maharashtra, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Citi",
-   "title": "Testing Analyst",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
    "title": "Senior Java and React Developer - Assistant Vice President",
    "location": "Chennai, Tamil Nadu, India",
    "why": "excluded keyword"
@@ -1386,24 +1534,6 @@
    "title": "Banamex - Banquero de relación CIB - CDMX, GDL, MTY",
    "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
    "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Apps Dev Intmd Programmer Analyst - C11 - TAMPA",
-   "location": "Tampa, Florida, United States",
-   "why": "location 'Tampa, Florida, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Apps Dev Intmd Programmer Analyst - C11 - TAMPA",
-   "location": "Tampa, Florida, United States",
-   "why": "location 'Tampa, Florida, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Apps Dev Tech Lead Analyst - Vice President",
-   "location": "Tampa, Florida, United States",
-   "why": "location 'Tampa, Florida, United States' not India"
   },
   {
    "company": "Citi",
@@ -1713,12 +1843,6 @@
   },
   {
    "company": "Citi",
-   "title": "Applications Development Senior Programmer Analyst - Assistant Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
    "title": "日本株式（円株）決済オペレーション担当者（沖縄勤務）",
    "location": "Naha, Okinawa, Japan",
    "why": "location 'Naha, Okinawa, Japan' not India"
@@ -1826,6 +1950,48 @@
    "why": "excluded keyword"
   },
   {
+   "company": "Citi",
+   "title": "Data Governance Foundation Lead Analyst , Vice President",
+   "location": "Mumbai, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Audit Manager I - Cyber/ Information Security",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Reference Data Services Analyst",
+   "location": "Olsztyn, Warmia-Masuria, Poland",
+   "why": "location 'Olsztyn, Warmia-Masuria, Poland' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Cash and Collateral Management Senior Manager - Vice President",
+   "location": "Mumbai, Maharashtra, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Citi",
+   "title": "Advisory Head",
+   "location": "Kowloon, Kowloon City, Hong Kong SAR",
+   "why": "location 'Kowloon, Kowloon City, Hong Kong SAR' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Citiphone Customer Service Team Leader",
+   "location": "Kowloon, Kowloon City, Hong Kong SAR",
+   "why": "location 'Kowloon, Kowloon City, Hong Kong SAR' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Audit Manager I - Cyber/ Information Security",
+   "location": "Irving, Texas, United States",
+   "why": "location 'Irving, Texas, United States' not India"
+  },
+  {
    "company": "Barclays",
    "title": "Funds Lawyer - VP",
    "location": "Greater Manchester, United Kingdom; Glasgow, United Kingdom",
@@ -1884,12 +2050,6 @@
    "title": "Senior SRE Networks Engineer",
    "location": "London, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom",
    "why": "location 'London, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Data Risk Management – AVP",
-   "location": "Noida, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -2097,12 +2257,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Product Owner",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
    "title": "Senior Product Owner Onboarding",
    "location": "London, United Kingdom; Northampton, United Kingdom",
    "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
@@ -2118,12 +2272,6 @@
    "title": "Investment Bank Healthcare VP",
    "location": "New York, United States",
    "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Fincrime Screening Data Scientist - AVP",
-   "location": "Noida, India; Gurugram, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -2499,12 +2647,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Assistant Vice President - Product control Valuations",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
    "title": "Programme Director-Unified Data Platforms Lead",
    "location": "London, United Kingdom",
    "why": "location 'London, United Kingdom' not India"
@@ -2532,12 +2674,6 @@
    "title": "Data Privacy Operations Manager",
    "location": "Pune, India",
    "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
-   "title": "Customer Service Advisor",
-   "location": "Sunderland, United Kingdom",
-   "why": "location 'Sunderland, United Kingdom' not India"
   },
   {
    "company": "Barclays",
@@ -2679,24 +2815,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Senior Software Engineer (Go / Golang)",
-   "location": "Knutsford, United Kingdom; Glasgow, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Data Engineer - B4",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Lead Endpoint Security Engineer",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
    "title": "Java Full Stack Developer  - Vice President",
    "location": "Pune, India",
    "why": "excluded keyword"
@@ -2742,12 +2860,6 @@
    "title": "Onboarding Business Partner BA4",
    "location": "Zurich, Switzerland",
    "why": "location 'Zurich, Switzerland' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "VP - Post Trade Technology BA/PM",
-   "location": "Pune, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -2984,16 +3096,70 @@
    "why": "excluded keyword"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "Vice President, AI Product Manager",
-   "location": "New York, NY, United States",
-   "why": "location 'New York, NY, United States' not India"
+   "company": "Barclays",
+   "title": "Liquid Financing Senior IT Analyst",
+   "location": "Pune, India",
+   "why": "excluded keyword"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "Transaction Specialist I",
-   "location": "Chicago, IL, United States",
-   "why": "location 'Chicago, IL, United States' not India"
+   "company": "Barclays",
+   "title": "Legal Executive Assistant",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Data Protection Officer",
+   "location": "Monaco, Monaco",
+   "why": "location 'Monaco, Monaco' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "International Corporate Banking Relationship Manager - Europe",
+   "location": "Luxembourg, Luxembourg",
+   "why": "location 'Luxembourg, Luxembourg' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Equity Research Biopharmaceuticals VP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Financial Institutions - Cash Sales Manager",
+   "location": "Frankfurt am Main, Germany",
+   "why": "location 'Frankfurt am Main, Germany' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Head of Healthcare and MTL Mid Corporate",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Barclays UK Product and Proposition Commercial Manager",
+   "location": "Gurugram, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "Operations Analyst - Legal Supplier Management",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Barclays UK Product and Proposition Commercial Manager",
+   "location": "Gurugram, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Wealth Planner - Wealth Management",
+   "location": "Cambridge, United Kingdom",
+   "why": "location 'Cambridge, United Kingdom' not India"
   }
  ]
 }
