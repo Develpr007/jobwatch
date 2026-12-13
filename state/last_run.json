@@ -1,11 +1,7 @@
 {
- "when": "2026-12-13 10:00 IST",
- "sources_ok": 508,
+ "when": "2026-12-14 03:12 IST",
+ "sources_ok": 509,
  "sources_failed": [
-  [
-   "Northern Trust",
-   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
-  ],
   [
    "PwC India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
@@ -23,16 +19,16 @@
    "SSLError: HTTPSConnectionPool(host='careers.ameriprise.com', port=443): Max retries exceeded with url: /search-jobs/India (Caused by SSLError(SSLCertVerificationError(1, "
   ],
   [
+   "FirstCry",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.firstcry.com/careers\", waiting until \"commit\"\n"
+  ],
+  [
    "SBI Card",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://sbicards.thetalentpool.co.in/web/#/home/open-positions/list\nCall log:\n  - navigating to \"https://sbicards.theta"
   ],
   [
    "Yes Bank",
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.yes.bank.in/about-us/careers\", waiting until \"commit\"\n"
-  ],
-  [
-   "Motilal Oswal",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.motilaloswalgroup.com/careers\", waiting until \"commit\"\n"
   ],
   [
    "NSDL",
@@ -80,23 +76,22 @@
   ]
  ],
  "sources_zero": [
+  "Target India",
   "Fitch Group",
   "Bank of America",
   "BNP Paribas",
-  "NatWest Group",
   "KPMG India",
   "LatentView Analytics",
   "Myntra",
-  "Zomato / Blinkit / Hyperpure / District (Eternal)",
   "Zepto",
-  "Nykaa",
+  "Zomato / Blinkit / Hyperpure / District (Eternal)",
   "Flipkart",
+  "Nykaa",
   "Swiggy",
   "Zerodha",
   "Navi",
   "Ola",
   "Cars24",
-  "Delhivery",
   "Tata 1mg",
   "PhysicsWallah",
   "Nestle India",
@@ -104,14 +99,12 @@
   "Bajaj Finserv",
   "Sattva Consulting",
   "Arthur D. Little India",
-  "Everest Group",
   "Frost & Sullivan India",
   "Cartesian Consulting",
   "Accordion (Merilytics)",
   "Crayon Data",
   "Infosys",
   "Hexaware",
-  "Adani Group",
   "Reliance Industries",
   "Tata Motors",
   "Marico",
@@ -120,9 +113,7 @@
   "Dabur",
   "Emami",
   "Britannia",
-  "Dr. Reddy's",
   "Schneider Electric India",
-  "Dell Technologies India",
   "Levi Strauss India",
   "Credit Agricole CIB",
   "FactSet",
@@ -130,27 +121,27 @@
   "Pine Labs",
   "Setu",
   "Slice",
-  "Acko",
-  "Go Digit Insurance",
   "INDmoney",
+  "Acko",
   "Pepperfry",
-  "BigBasket",
+  "Rapido",
   "Porter",
   "Ecom Express",
-  "Games24x7",
-  "XpressBees",
   "ixigo",
+  "XpressBees",
+  "Games24x7",
   "MPL",
   "Dailyhunt (VerSe)",
   "Practo",
   "PharmEasy",
   "Housing.com",
+  "HealthifyMe",
   "Moglix",
-  "Infra.Market",
   "OfBusiness",
+  "Infra.Market",
   "Ather Energy",
-  "AU Small Finance Bank",
   "IndusInd Bank",
+  "AU Small Finance Bank",
   "L&T Finance",
   "Cholamandalam Investment & Finance",
   "Poonawalla Fincorp",
@@ -159,8 +150,8 @@
   "SBI Life",
   "Tata AIA Life",
   "Bajaj Allianz (Bajaj General / Bajaj Life)",
-  "ICICI Lombard",
   "HDFC ERGO",
+  "ICICI Lombard",
   "Axis Max Life Insurance",
   "Niva Bupa",
   "Care Health Insurance",
@@ -170,44 +161,42 @@
   "SBI Funds Management",
   "Nippon Life India Asset Management",
   "ICICI Prudential AMC",
-  "Kotak Mahindra AMC",
   "Mirae Asset India",
+  "Kotak Mahindra AMC",
+  "ICICI Securities",
   "BSE",
   "CDSL",
+  "BharatPe",
   "smallcase",
   "Dhan (Raise Securities)",
   "Uni Cards",
   "Kissht",
   "M2P Fintech",
   "IDfy",
-  "CleverTap",
   "WebEngage",
-  "LeadSquared",
+  "CleverTap",
   "Unicommerce",
-  "Capillary Technologies",
   "Zluri",
+  "Capillary Technologies",
   "Rocketlane",
   "Atlan",
-  "Spinny",
   "CarTrade Tech",
-  "CarDekho (GirnarSoft)",
   "Info Edge (Naukri/99acres)",
+  "CarDekho (GirnarSoft)",
   "Square Yards",
-  "OLX India",
   "Nazara Technologies",
-  "Euler Motors",
+  "OLX India",
   "Yulu",
+  "Euler Motors",
   "Simple Energy",
   "ChargeZone",
+  "Jumbotail",
   "Battery Smart",
   "Log9 Materials",
-  "Jumbotail",
   "Shadowfax",
-  "Ninjacart",
-  "Locus",
-  "Pando",
-  "FarEye",
   "Fleetx",
+  "FarEye",
+  "Pando",
   "Loadshare",
   "Snapdeal",
   "DeHaat",
@@ -220,2276 +209,912 @@
   "Mercedes-Benz Research & Development India",
   "Affine",
   "Mordor Intelligence",
-  "GlobalData India",
-  "MarketsandMarkets",
   "GEP Worldwide",
+  "MarketsandMarkets",
+  "GlobalData India",
   "TresVista",
   "HGS (Hinduja Global Solutions)",
   "Infogain",
   "Kroll India",
-  "Nexdigm",
   "Lumenore",
+  "Nexdigm",
   "Cognitio Analytics",
   "Decathlon India",
-  "The Souled Store",
   "Haldiram's",
-  "Wakefit",
+  "The Souled Store",
   "Pernod Ricard India",
+  "Wakefit",
   "Jubilant FoodWorks",
   "Zydus Wellness",
   "Voltas",
-  "LG Electronics India",
   "Godrej & Boyce (Godrej Enterprises)",
-  "MG Motor India",
+  "LG Electronics India",
   "Escorts Kubota",
+  "MG Motor India",
   "Vedanta",
   "JSW Group",
-  "TCI (Transport Corporation of India)",
-  "Allcargo",
-  "ICICI Securities"
+  "TCI (Transport Corporation of India)"
  ],
- "relevant_open": 737,
+ "relevant_open": 834,
  "new": [
   {
    "company": "Deloitte India",
-   "title": "Analyst | OFSAA EPM | Mumbai | Oracle",
-   "url": "https://southasiacareers.deloitte.com/job/Mumbai-Analyst-OFSAA-EPM-Mumbai-Oracle/60769744/",
-   "location": "Mumbai, IN",
+   "title": "T&T | Customer | S&S | Analyst | SFDC - Einstein Analytics | Delhi",
+   "url": "https://southasiacareers.deloitte.com/job/Delhi-CEC-T&T-Customer-S&S-Analyst-SFDC-Einstein-Analytics-Delhi/62314244/",
+   "location": "Delhi CEC, IN",
    "posted": "",
    "source": "html",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": ""
    },
-   "key": "b2f0e00f9e62841d"
-  },
-  {
-   "company": "Deloitte India",
-   "title": "Analyst | OFSAA EPM | Mumbai | Oracle",
-   "url": "https://southasiacareers.deloitte.com/job/Mumbai-Analyst-OFSAA-EPM-Mumbai-Oracle/60741844/",
-   "location": "Mumbai, IN",
-   "posted": "",
-   "source": "html",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": ""
-   },
-   "key": "d6adc81e7cfbd45a"
-  },
-  {
-   "company": "Deloitte India",
-   "title": "Consultant | D365 F&O - Functional Finance | Bengaluru | Emerging ERP Solutions",
-   "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-D365-F&O-Functional-Finance-Bengaluru-Emerging-ERP-Solutions/60754844/",
-   "location": "Bengaluru, IN",
-   "posted": "",
-   "source": "html",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "no experience stated"
-   },
-   "key": "c80db0014cf5a0a7"
+   "key": "a3111300ed234bae"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Mumbai-MH-400028/1448445233/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "4a48ad999ded6484"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Mumbai-MH-400028/1448445233/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "4a48ad999ded6484"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Mumbai-MH-400028/1448447233/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0d2f586e6587c444"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Mumbai-MH-400028/1448447233/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0d2f586e6587c444"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Mumbai-MH-400028/1448450933/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7e0788902b7fc552"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Mumbai-MH-400028/1448450933/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7e0788902b7fc552"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1438182033/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "13f18b78a905c0a8"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1438182033/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "13f18b78a905c0a8"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Gurgaon-HR-122003/1448313033/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465698333/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "f0ee807b61491c36"
+   "key": "812c92325f54408a"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Gurgaon-HR-122003/1448313033/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465698333/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "f0ee807b61491c36"
+   "key": "812c92325f54408a"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1438174733/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7805ad5c051ef34c"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1438174733/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7805ad5c051ef34c"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1437953733/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b6db64dbbffcca55"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1437953733/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b6db64dbbffcca55"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Discovery - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Forensics-National-ASU-Forensics-Discovery-Bangalore-KA-560001/1448660733/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "1cef5f2a4650c6be"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Discovery - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Forensics-National-ASU-Forensics-Discovery-Bangalore-KA-560001/1448660733/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "1cef5f2a4650c6be"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1448663133/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ae1306853cbc7413"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1448663133/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ae1306853cbc7413"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - FS - CNS - Risk - Actuarial - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Actuarial-Gurgaon-HR-122003/1417274333/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465698533/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "7e61ce692d5ac556"
+   "key": "185fd12cb0ebbf76"
   },
   {
    "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - FS - CNS - Risk - Actuarial - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Actuarial-Gurgaon-HR-122003/1417274333/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465698533/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "7e61ce692d5ac556"
+   "key": "185fd12cb0ebbf76"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Business Consulting PI - FS - CNS - BC - TRANSFORMATION DELIVERY - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-PI-FS-CNS-BC-TRANSFORMATION-DELIVERY-Mumbai-MH-400028/1437832933/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "54f85a0d5d8af2ca"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Business Consulting PI - FS - CNS - BC - TRANSFORMATION DELIVERY - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-PI-FS-CNS-BC-TRANSFORMATION-DELIVERY-Mumbai-MH-400028/1437832933/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "54f85a0d5d8af2ca"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1437800433/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "876620344c07881f"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1437800433/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "876620344c07881f"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1427796833/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "a3e5605250a9f727"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1427796833/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "a3e5605250a9f727"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694033/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699633/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "6a64a6849eaa78bf"
+   "key": "117023dcfb77a70a"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694033/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699633/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "6a64a6849eaa78bf"
+   "key": "117023dcfb77a70a"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694433/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699733/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "6e83710828974888"
+   "key": "ad41dce7982e0899"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694433/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699733/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "6e83710828974888"
+   "key": "ad41dce7982e0899"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694233/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699033/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "a96ed069e339f92d"
+   "key": "01ce79592667f4b5"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694233/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699033/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "a96ed069e339f92d"
+   "key": "01ce79592667f4b5"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694733/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699133/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "ac647e9ddb71260e"
+   "key": "81b3bda1aced0f7e"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694733/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699133/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "ac647e9ddb71260e"
+   "key": "81b3bda1aced0f7e"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694633/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699333/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "3053c6e0fb90b2d9"
+   "key": "b505a64553cfc001"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694633/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699333/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "3053c6e0fb90b2d9"
+   "key": "b505a64553cfc001"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694833/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699433/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "8601239967414460"
+   "key": "bf1fd4c372777e9e"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694833/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699433/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "8601239967414460"
+   "key": "bf1fd4c372777e9e"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695433/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465698933/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "f5fcf2b492328152"
+   "key": "32575825a88a7d28"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695433/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465698933/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "f5fcf2b492328152"
+   "key": "32575825a88a7d28"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695233/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699233/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "71a7834208746e69"
+   "key": "ae6bd83683417133"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695233/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699233/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "71a7834208746e69"
+   "key": "ae6bd83683417133"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695733/",
-   "location": "Gurugram, HR, IN, 122003",
+   "title": "ACR - FMS PTP RF - Advanced Analyst",
+   "url": "https://careers.ey.com/ey/job/Bengaluru-ACR-FMS-PTP-RF-Advanced-Analyst-KA-560016/1465701233/",
+   "location": "Bengaluru, KA, IN, 560016",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "7a9f86829c4cef8b"
+   "key": "bd4b463720f4b74b"
   },
   {
    "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695733/",
-   "location": "Gurugram, HR, IN, 122003",
+   "title": "ACR - FMS PTP RF - Advanced Analyst",
+   "url": "https://careers.ey.com/ey/job/Bengaluru-ACR-FMS-PTP-RF-Advanced-Analyst-KA-560016/1465701233/",
+   "location": "Bengaluru, KA, IN, 560016",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting & Analytics",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "7a9f86829c4cef8b"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f41cbb362075ed59"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f41cbb362075ed59"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0407581e48eb738b"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0407581e48eb738b"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "468ba162bda7bf24"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "468ba162bda7bf24"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465696033/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "2c401a400d65d3bb"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465696033/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "2c401a400d65d3bb"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689733/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "2305fd9e1d4e05c7"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689733/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "2305fd9e1d4e05c7"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689533/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6f767a33ddc12fd0"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689533/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6f767a33ddc12fd0"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465685833/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f2bfda98fab8d670"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465685833/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f2bfda98fab8d670"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465685533/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e7d3f17d3fcb88e3"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465685533/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e7d3f17d3fcb88e3"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465685633/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "295108b99a2205a1"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465685633/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "295108b99a2205a1"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465686133/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ad40888293d99e73"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465686133/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ad40888293d99e73"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465686733/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "c011839270e23361"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465686733/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "c011839270e23361"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Gurgaon-HR-122003/1465683833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ec545ccac113bc16"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Gurgaon-HR-122003/1465683833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ec545ccac113bc16"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689433/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "441314afae73e1c6"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689433/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "441314afae73e1c6"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689833/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6d156df67179df7c"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689833/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6d156df67179df7c"
+   "key": "bd4b463720f4b74b"
   },
   {
    "company": "Amazon",
-   "title": "Business Analyst Support, IES Titan",
-   "url": "https://www.amazon.jobs/en/jobs/10626666/business-analyst-support-ies-titan",
+   "title": "ICQA Research Analyst, ICQA",
+   "url": "https://www.amazon.jobs/en/jobs/10627519/icqa-research-analyst-icqa",
    "location": "Bengaluru, Karnataka, IND",
-   "posted": "December 12, 2026",
+   "posted": "December 13, 2026",
    "source": "amazon",
    "extra": {
     "category": "Global Tech & FMCG",
-    "found": "2026-12-13",
-    "posted": "2026-12-12",
+    "found": "2026-12-14",
+    "posted": "2026-12-13",
     "verdict": ""
    },
-   "key": "87a4eab955f30754"
+   "key": "dc15f48ac3e2e063"
   },
   {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Mumbai-MH-400028/1448445233/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Northern Trust",
+   "title": "Associate Consultant",
+   "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Bangalore-India/Associate-Consultant_R164587",
+   "location": "Bangalore, India",
+   "posted": "Posted 2 Days Ago",
+   "source": "workday",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
+    "externalPath": "/job/Bangalore-India/Associate-Consultant_R164587",
+    "category": "Banks & FS",
+    "found": "2026-12-14",
+    "posted": "2026-12-12",
     "verdict": "fresher-friendly"
    },
-   "key": "4a48ad999ded6484"
+   "key": "fa75c787bddaa0d3"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Mumbai-MH-400028/1448445233/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "4a48ad999ded6484"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Mumbai-MH-400028/1448447233/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0d2f586e6587c444"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Mumbai-MH-400028/1448447233/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0d2f586e6587c444"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Mumbai-MH-400028/1448450933/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7e0788902b7fc552"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Mumbai-MH-400028/1448450933/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7e0788902b7fc552"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1438182033/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "13f18b78a905c0a8"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1438182033/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "13f18b78a905c0a8"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Gurgaon-HR-122003/1448313033/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465698333/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "f0ee807b61491c36"
+   "key": "812c92325f54408a"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Gurgaon-HR-122003/1448313033/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465698333/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "f0ee807b61491c36"
+   "key": "812c92325f54408a"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1438174733/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7805ad5c051ef34c"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1438174733/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7805ad5c051ef34c"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1437953733/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b6db64dbbffcca55"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1437953733/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b6db64dbbffcca55"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Discovery - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Forensics-National-ASU-Forensics-Discovery-Bangalore-KA-560001/1448660733/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "1cef5f2a4650c6be"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Discovery - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Forensics-National-ASU-Forensics-Discovery-Bangalore-KA-560001/1448660733/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "1cef5f2a4650c6be"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1448663133/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ae1306853cbc7413"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1448663133/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ae1306853cbc7413"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - FS - CNS - Risk - Actuarial - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Actuarial-Gurgaon-HR-122003/1417274333/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465698533/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "7e61ce692d5ac556"
+   "key": "185fd12cb0ebbf76"
   },
   {
    "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - FS - CNS - Risk - Actuarial - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Actuarial-Gurgaon-HR-122003/1417274333/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465698533/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "7e61ce692d5ac556"
+   "key": "185fd12cb0ebbf76"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting PI - FS - CNS - BC - TRANSFORMATION DELIVERY - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-PI-FS-CNS-BC-TRANSFORMATION-DELIVERY-Mumbai-MH-400028/1437832933/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "54f85a0d5d8af2ca"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting PI - FS - CNS - BC - TRANSFORMATION DELIVERY - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-PI-FS-CNS-BC-TRANSFORMATION-DELIVERY-Mumbai-MH-400028/1437832933/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "54f85a0d5d8af2ca"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1437800433/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "876620344c07881f"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1437800433/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "876620344c07881f"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1427796833/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "a3e5605250a9f727"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1427796833/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "a3e5605250a9f727"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694033/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699633/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "6a64a6849eaa78bf"
+   "key": "117023dcfb77a70a"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694033/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699633/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "6a64a6849eaa78bf"
+   "key": "117023dcfb77a70a"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694433/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699733/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "6e83710828974888"
+   "key": "ad41dce7982e0899"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694433/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699733/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "6e83710828974888"
+   "key": "ad41dce7982e0899"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694233/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699033/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "a96ed069e339f92d"
+   "key": "01ce79592667f4b5"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694233/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699033/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "a96ed069e339f92d"
+   "key": "01ce79592667f4b5"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694733/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699133/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "ac647e9ddb71260e"
+   "key": "81b3bda1aced0f7e"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694733/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699133/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "ac647e9ddb71260e"
+   "key": "81b3bda1aced0f7e"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694633/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699333/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "3053c6e0fb90b2d9"
+   "key": "b505a64553cfc001"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694633/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699333/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "3053c6e0fb90b2d9"
+   "key": "b505a64553cfc001"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694833/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699433/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "8601239967414460"
+   "key": "bf1fd4c372777e9e"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465694833/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699433/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "8601239967414460"
+   "key": "bf1fd4c372777e9e"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695433/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465698933/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "f5fcf2b492328152"
+   "key": "32575825a88a7d28"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695433/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465698933/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "f5fcf2b492328152"
+   "key": "32575825a88a7d28"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695233/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699233/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "71a7834208746e69"
+   "key": "ae6bd83683417133"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695233/",
+   "title": "Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465699233/",
    "location": "Gurugram, HR, IN, 122003",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "71a7834208746e69"
+   "key": "ae6bd83683417133"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695733/",
-   "location": "Gurugram, HR, IN, 122003",
+   "title": "ACR - FMS PTP RF - Advanced Analyst",
+   "url": "https://careers.ey.com/ey/job/Bengaluru-ACR-FMS-PTP-RF-Advanced-Analyst-KA-560016/1465701233/",
+   "location": "Bengaluru, KA, IN, 560016",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "7a9f86829c4cef8b"
+   "key": "bd4b463720f4b74b"
   },
   {
    "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695733/",
-   "location": "Gurugram, HR, IN, 122003",
+   "title": "ACR - FMS PTP RF - Advanced Analyst",
+   "url": "https://careers.ey.com/ey/job/Bengaluru-ACR-FMS-PTP-RF-Advanced-Analyst-KA-560016/1465701233/",
+   "location": "Bengaluru, KA, IN, 560016",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "7a9f86829c4cef8b"
+   "key": "bd4b463720f4b74b"
   },
   {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Mondelez India",
+   "title": "Data Analyst",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Mumbai-India/Data-Analyst_R-182949",
+   "location": "Mumbai, India",
+   "posted": "Posted 10 Days Ago",
+   "source": "workday",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "externalPath": "/job/Mumbai-India/Data-Analyst_R-182949",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-14",
+    "posted": "2026-12-04",
+    "verdict": "no experience stated"
    },
-   "key": "f41cbb362075ed59"
+   "key": "f27e6762adc4788e"
   },
   {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Mondelez India",
+   "title": "Data Analyst",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Mumbai-India/Data-Analyst_R-182951",
+   "location": "Mumbai, India",
+   "posted": "Posted 10 Days Ago",
+   "source": "workday",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "externalPath": "/job/Mumbai-India/Data-Analyst_R-182951",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-14",
+    "posted": "2026-12-04",
+    "verdict": "no experience stated"
    },
-   "key": "f41cbb362075ed59"
+   "key": "2491008ffe9fff6f"
   },
   {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Mondelez India",
+   "title": "Taste The Future - Technical Intern, MDS",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Mumbai-India/Taste-The-Future---Technical-Intern--MDS_R-184389",
+   "location": "Mumbai, India",
+   "posted": "Posted Today",
+   "source": "workday",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
+    "externalPath": "/job/Mumbai-India/Taste-The-Future---Technical-Intern--MDS_R-184389",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-14",
+    "posted": "2026-12-14",
     "verdict": "fresher-friendly"
    },
-   "key": "0407581e48eb738b"
+   "key": "9b5ea96f1db79094"
   },
   {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Abbott India",
+   "title": "Research Associate",
+   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/India--Mumbai--Mumbai-Development-Center---EPD/Research-Associate_31169060-1",
+   "location": "India > Mumbai : Mumbai Development Center - EPD",
+   "posted": "Posted 4 Days Ago",
+   "source": "workday",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "externalPath": "/job/India--Mumbai--Mumbai-Development-Center---EPD/Research-Associate_31169060-1",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-14",
+    "posted": "2026-12-10",
+    "verdict": "no experience stated"
    },
-   "key": "0407581e48eb738b"
+   "key": "707a8786b2ae8574"
   },
   {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
+   "company": "General Mills India",
+   "title": "Product Owner, Analytics Engine Optimization",
+   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Product-Owner--Analytics-Engine-Optimization_10132142",
+   "location": "Powai, Mumbai, MH",
+   "posted": "Posted 10 Days Ago",
+   "source": "workday",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "externalPath": "/job/Powai-Mumbai-MH/Product-Owner--Analytics-Engine-Optimization_10132142",
+    "category": "Global Capability Centres",
+    "found": "2026-12-14",
+    "posted": "2026-12-04",
+    "verdict": "no experience stated"
    },
-   "key": "468ba162bda7bf24"
+   "key": "e246c8a414eeb7a0"
   },
   {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465695933/",
-   "location": "Gurugram, HR, IN, 122003",
+   "company": "LinkedIn India",
+   "title": "Project Consultant: Multilingual Audio AI Trainer (India), 20/hour",
+   "url": "https://in.linkedin.com/jobs/view/project-consultant-multilingual-audio-ai-trainer-india-20-hour-at-linkedin-4494728472?position=50&pageNum=0&refId=wGYzeYcl0ZkNaxGuN%2F9nxQ%3D%3D&trackingId=t7203fNUob1%2BzXP967g09A%3D%3D",
+   "location": "India",
    "posted": "",
-   "source": "successfactors",
+   "source": "browser",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-14",
     "posted": "",
-    "verdict": "fresher-friendly"
+    "verdict": "no experience stated"
    },
-   "key": "468ba162bda7bf24"
+   "key": "046bcd7ee7d7e585"
   },
   {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465696033/",
-   "location": "Gurugram, HR, IN, 122003",
+   "company": "Ultraviolette",
+   "title": "Intern Sourcing",
+   "url": "https://ultraviolette.zohorecruit.in/jobs/Careers/89246000010457256/Intern-Sourcing?source=CareerSite",
+   "location": "",
    "posted": "",
-   "source": "successfactors",
+   "source": "browser",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
+    "category": "Product, Mobility & Supply-chain Tech",
+    "found": "2026-12-14",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "2c401a400d65d3bb"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465696033/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "2c401a400d65d3bb"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689733/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "2305fd9e1d4e05c7"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689733/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "2305fd9e1d4e05c7"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689533/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6f767a33ddc12fd0"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689533/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6f767a33ddc12fd0"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465685833/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f2bfda98fab8d670"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465685833/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f2bfda98fab8d670"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465685533/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e7d3f17d3fcb88e3"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465685533/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e7d3f17d3fcb88e3"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465685633/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "295108b99a2205a1"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465685633/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "295108b99a2205a1"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465686133/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ad40888293d99e73"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465686133/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ad40888293d99e73"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465686733/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "c011839270e23361"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465686733/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "c011839270e23361"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Gurgaon-HR-122003/1465683833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ec545ccac113bc16"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Gurgaon-HR-122003/1465683833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ec545ccac113bc16"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689433/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "441314afae73e1c6"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689433/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "441314afae73e1c6"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689833/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6d156df67179df7c"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689833/",
-   "location": "Noida, UP, IN, 201304",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-13",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6d156df67179df7c"
+   "key": "4464097f2f067446"
   }
  ],
  "dropped_after_reading": [
   {
    "company": "Deloitte India",
-   "title": "Consultant | OFSAA | Mumbai | Oracle",
-   "url": "https://southasiacareers.deloitte.com/job/Mumbai-Consultant-OFSAA-Mumbai-Oracle/60741744/",
+   "title": "T&T | Customer | S&S | Consultant | Salesforce | Delhi",
+   "url": "https://southasiacareers.deloitte.com/job/Delhi-CEC-T&T-Customer-S&S-Consultant-Salesforce-Delhi/62314044/",
    "why": "asks 3+ years"
   },
   {
    "company": "Deloitte India",
-   "title": "Consultant | OFSAA | Mumbai | Oracle",
-   "url": "https://southasiacareers.deloitte.com/job/Mumbai-Consultant-OFSAA-Mumbai-Oracle/60742144/",
+   "title": "T&T | Customer | S&S | Consultant | SFDC Functional | Delhi",
+   "url": "https://southasiacareers.deloitte.com/job/Delhi-CEC-T&T-Customer-S&S-Consultant-SFDC-Functional-Delhi/62314144/",
    "why": "asks 3+ years"
+  },
+  {
+   "company": "Northern Trust",
+   "title": "Consultant",
+   "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Bangalore-India/Consultant_R165110-2",
+   "why": "asks 2+ years"
+  },
+  {
+   "company": "Mondelez India",
+   "title": "Finance Analyst, Analytics",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Mumbai-India/Finance-Analyst--Analytics_R-180572",
+   "why": "asks 8+ years"
+  },
+  {
+   "company": "Mondelez India",
+   "title": "Analyst ISC Finance Mfg",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Mumbai-India/Analyst-ISC-Finance-Mfg_R-182231",
+   "why": "asks 2+ years"
+  },
+  {
+   "company": "Mondelez India",
+   "title": "Analyst, Finance Planning & Performance Management",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Noida-India/Analyst--Finance-Planning---Performance-Management_R-182918",
+   "why": "asks 5+ years"
+  },
+  {
+   "company": "Mondelez India",
+   "title": "RDQ & Procurement Data Modeling & Analyst, Analytics",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Mumbai-India/RDQ---Procurement-Data-Modeling---Analyst--Analytics_R-180563-1",
+   "why": "asks 5+ years"
+  },
+  {
+   "company": "Abbott India",
+   "title": "Research Associate",
+   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/India--Mumbai--Mumbai-Development-Center---EPD/Research-Associate_31169058-1",
+   "why": "requires M.SC"
+  },
+  {
+   "company": "Ultraviolette",
+   "title": "AM/DM - Strategic Sourcing - Mechanical",
+   "url": "https://ultraviolette.zohorecruit.in/jobs/Careers/89246000010457258/AM-DM-Strategic-Sourcing-Mechanical?source=CareerSite",
+   "why": "asks 10+ years"
   }
  ],
  "rejected_sample": [
   {
    "company": "HSBC",
-   "title": "Data Scientist, CIB Business Risk",
-   "location": "Bangalore, Karnataka, India",
+   "title": "HR Operations - Retirement Benefits (Apprentice - 12 Months)",
+   "location": "Mumbai, Maharashtra, India",
    "why": "excluded keyword"
   },
   {
@@ -2512,21 +1137,9 @@
   },
   {
    "company": "HSBC",
-   "title": "Assistant Vice President - Tax operations",
-   "location": "Bangalore, Karnataka, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "HSBC",
    "title": "Universal Banker",
    "location": "Bangalore, Karnataka, India",
    "why": "no role phrase"
-  },
-  {
-   "company": "HSBC",
-   "title": "Assistant Vice President - Business Management",
-   "location": "Kolkata, West Bengal, India",
-   "why": "excluded keyword"
   },
   {
    "company": "HSBC",
@@ -2544,6 +1157,18 @@
    "company": "HSBC",
    "title": "GIFT City IWPB Business Development Manager, International Corridors",
    "location": "Gandhinagar, Gujarat, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "HSBC",
+   "title": "Manager Sales and Distribution",
+   "location": "Varanasi, Uttar Pradesh, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "HSBC",
+   "title": "Vice President -Premier Plus Relationship Manager (Rajkot)",
+   "location": "Mumbai, Maharashtra, India",
    "why": "manager-level"
   },
   {
@@ -2980,18 +1605,6 @@
   },
   {
    "company": "Citi",
-   "title": "Java and Spring Boot Developer",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Big Data Engineer",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
    "title": "Senior Java Developer- Assistant Vice President",
    "location": "Pune, Maharashtra, India",
    "why": "excluded keyword"
@@ -3325,12 +1938,6 @@
    "title": "Senior Lead Counsel - Employment & HR - SVP",
    "location": "Tampa, Florida, United States",
    "why": "location 'Tampa, Florida, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Legal Support Lead Officer - VP",
-   "location": "New York, New York, United States",
-   "why": "location 'New York, New York, United States' not India"
   },
   {
    "company": "Citi",
@@ -3727,6 +2334,24 @@
    "title": "Malaysia Business Execution Lead (C15/Director)",
    "location": "Kuala Lumpur, Kuala Lumpur, Malaysia",
    "why": "location 'Kuala Lumpur, Kuala Lumpur, Malaysia' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Program Management Senior Lead",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Non-Trading Market Risk Management Lead Analyst",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Balance Sheet Mgmt Lead Analyst - Vice President",
+   "location": "Mumbai, Maharashtra, India",
+   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -4816,6 +3441,30 @@
   },
   {
    "company": "JPMorgan Chase",
+   "title": "2027 Corporate Tax Internship - Emerging Talent Program",
+   "location": "Jersey City, NJ, United States",
+   "why": "location 'Jersey City, NJ, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Vice President - Security Operations",
+   "location": "New York, NY, United States",
+   "why": "location 'New York, NY, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Security Operations Associate",
+   "location": "Seattle, WA, United States",
+   "why": "location 'Seattle, WA, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Software Engineer III - AIML",
+   "location": "Jersey City, NJ, United States",
+   "why": "location 'Jersey City, NJ, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
    "title": "Portfolio Solutions & Research Support Associate",
    "location": "Newark, DE, United States",
    "why": "location 'Newark, DE, United States' not India"
@@ -4861,30 +3510,6 @@
    "title": "Virtual Banker III - Columbus, OH",
    "location": "Columbus, OH, United States",
    "why": "location 'Columbus, OH, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Senior Lead Software Engineer - AI/ML Engineering, GPU ML Serving",
-   "location": "Seattle, WA, United States",
-   "why": "location 'Seattle, WA, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Senior Associate, Product Analyst – Rewards",
-   "location": "Wilmington, DE, United States",
-   "why": "location 'Wilmington, DE, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Trade Support Analyst",
-   "location": "New York, NY, United States",
-   "why": "location 'New York, NY, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Senior Director of Software Engineering - API Marketplace",
-   "location": "Seattle, WA, United States",
-   "why": "location 'Seattle, WA, United States' not India"
   }
  ]
 }
