@@ -1,13 +1,17 @@
 {
- "when": "2026-12-21 03:09 IST",
- "sources_ok": 500,
+ "when": "2026-12-21 11:14 IST",
+ "sources_ok": 501,
  "sources_failed": [
+  [
+   "PwC India",
+   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
+  ],
   [
    "Accenture India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
-   "PwC India",
+   "Northern Trust",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
@@ -15,8 +19,8 @@
    "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
   ],
   [
-   "Northern Trust",
-   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
+   "Expedia Group",
+   "RuntimeError: html 403 for https://careers.expediagroup.com/jobs/?location=India"
   ],
   [
    "Ameriprise Financial India",
@@ -47,20 +51,12 @@
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.spglobal.com/jobs?location=India\", waiting until \"commit\"\n"
   ],
   [
-   "FirstCry",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.firstcry.com/careers\", waiting until \"commit\"\n"
-  ],
-  [
    "SBI Card",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://sbicards.thetalentpool.co.in/web/#/home/open-positions/list\nCall log:\n  - navigating to \"https://sbicards.theta"
   ],
   [
    "Yes Bank",
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.yes.bank.in/about-us/careers\", waiting until \"commit\"\n"
-  ],
-  [
-   "Motilal Oswal",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.motilaloswalgroup.com/careers\", waiting until \"commit\"\n"
   ],
   [
    "NSDL",
@@ -123,15 +119,16 @@
   "Myntra",
   "Zepto",
   "Zomato / Blinkit / Hyperpure / District (Eternal)",
-  "Flipkart",
   "Nykaa",
-  "Swiggy",
+  "Flipkart",
   "Zerodha",
+  "Swiggy",
   "Navi",
-  "Ola",
   "Dream11 (Dream Sports)",
+  "Ola",
   "Cars24",
   "Delhivery",
+  "PhysicsWallah",
   "Nestle India",
   "Grant Thornton Bharat",
   "Bajaj Finserv",
@@ -144,32 +141,37 @@
   "Reliance Industries",
   "Tata Motors",
   "Marico",
-  "TVS Motor",
   "Godrej Consumer Products",
+  "TVS Motor",
   "Dabur",
   "Emami",
   "Britannia",
-  "Dr. Reddy's",
   "Schneider Electric India",
-  "Levi Strauss India",
   "Credit Agricole CIB",
+  "Levi Strauss India",
   "FactSet",
+  "Acuity Analytics (Acuity Knowledge Partners)",
   "ICICI Bank",
   "Setu",
   "Pine Labs",
   "Slice",
   "INDmoney",
   "Acko",
+  "Go Digit Insurance",
   "Pepperfry",
+  "Rapido",
+  "BigBasket",
   "Porter",
   "Ecom Express",
   "ixigo",
-  "XpressBees",
   "Games24x7",
+  "XpressBees",
   "MPL",
   "Dailyhunt (VerSe)",
   "Practo",
+  "PharmEasy",
   "Housing.com",
+  "HealthifyMe",
   "Moglix",
   "OfBusiness",
   "Infra.Market",
@@ -189,15 +191,15 @@
   "Axis Max Life Insurance",
   "Niva Bupa",
   "Care Health Insurance",
-  "Star Health",
   "Tata Asset Management",
+  "Star Health",
   "HDFC AMC",
   "SBI Funds Management",
   "Nippon Life India Asset Management",
   "ICICI Prudential AMC",
-  "Kotak Mahindra AMC",
   "Mirae Asset India",
-  "ICICI Securities",
+  "Kotak Mahindra AMC",
+  "IIFL Finance",
   "BSE",
   "CDSL",
   "smallcase",
@@ -207,7 +209,9 @@
   "IDfy",
   "CleverTap",
   "WebEngage",
+  "LeadSquared",
   "Unicommerce",
+  "Capillary Technologies",
   "Zluri",
   "Rocketlane",
   "Atlan",
@@ -215,42 +219,41 @@
   "CarTrade Tech",
   "Info Edge (Naukri/99acres)",
   "Square Yards",
-  "Nazara Technologies",
   "OLX India",
-  "Euler Motors",
+  "Nazara Technologies",
   "Yulu",
-  "ChargeZone",
+  "Euler Motors",
   "Simple Energy",
-  "Jumbotail",
-  "Battery Smart",
   "Log9 Materials",
+  "Battery Smart",
+  "ChargeZone",
+  "Jumbotail",
   "Shadowfax",
-  "Fleetx",
-  "Pando",
   "FarEye",
+  "Pando",
+  "Fleetx",
   "Loadshare",
   "Snapdeal",
   "DeHaat",
   "FreshToHome",
-  "Testbook",
   "Eruditus",
+  "Testbook",
   "Simplilearn",
   "Bread Financial India",
-  "Maersk India (GSC)",
   "Daimler Truck Innovation Center India",
   "Mercedes-Benz Research & Development India",
   "Affine",
   "MarketsandMarkets",
+  "Mordor Intelligence",
+  "GlobalData India",
   "TresVista",
   "HGS (Hinduja Global Solutions)",
-  "GlobalData India",
   "Infogain",
-  "Gallagher India (GCC)",
   "Kroll India",
+  "Gallagher India (GCC)",
   "Nexdigm",
   "Lumenore",
   "Cognitio Analytics",
-  "Titan Company",
   "Decathlon India",
   "Wakefit",
   "The Souled Store",
@@ -258,161 +261,145 @@
   "Pernod Ricard India",
   "Jubilant FoodWorks",
   "Zydus Wellness",
-  "Berger Paints",
   "Voltas",
+  "Berger Paints",
   "LG Electronics India",
   "Godrej & Boyce (Godrej Enterprises)",
-  "Ashok Leyland",
   "Escorts Kubota",
   "Vedanta",
+  "ICICI Securities",
   "JSW Group"
  ],
- "relevant_open": 1218,
+ "relevant_open": 1242,
  "new": [
   {
-   "company": "HSBC",
-   "title": "Client Relationship Support (Apprentice - 12 Months)",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612885650",
-   "location": "Gurugram, Haryana, India",
-   "posted": "1797622941",
-   "source": "eightfold",
+   "company": "Deloitte India",
+   "title": "Consultant | Microsoft Power Platforms | Ahmedabad | Emerging ERP Solutions",
+   "url": "https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-Microsoft-Power-Platforms-Ahmedabad-Emerging-ERP-Solutions/62522044/",
+   "location": "Ahmedabad, IN",
+   "posted": "",
+   "source": "html",
    "extra": {
-    "id": 563774612885650,
+    "category": "Consulting & Analytics",
+    "found": "2026-12-21",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "f5f387efba3e40e1"
+  },
+  {
+   "company": "Genpact",
+   "title": "Analyst, Domain Analytics, FCRM 5A",
+   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Analyst--Domain-Analytics--FCRM-5A_JR10042071",
+   "location": "1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, Gurgaon",
+   "posted": "Posted Today",
+   "source": "workday",
+   "extra": {
+    "externalPath": "/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Analyst--Domain-Analytics--FCRM-5A_JR10042071",
+    "category": "Consulting & Analytics",
+    "found": "2026-12-21",
+    "posted": "2026-12-21",
+    "verdict": "no experience stated"
+   },
+   "key": "9c7afcd73b69990b"
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "Asset & Wealth Management-Private Bank Underwriting- Analyst- Bengaluru Bengaluru · India · Analyst",
+   "url": "https://higher.gs.com/roles/189004",
+   "location": "",
+   "posted": "",
+   "source": "browser",
+   "extra": {
     "category": "Banks & FS",
     "found": "2026-12-21",
-    "posted": "2026-12-18",
+    "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "df166bfed813ce8b"
+   "key": "dce7b18354d8ce7c"
   },
   {
-   "company": "Honeywell India",
-   "title": "Intern (Master's)-Business Dev",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164291",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-12-20",
-   "source": "oracle",
+   "company": "Goldman Sachs",
+   "title": "Asset & Wealth Management - Global Data & Reporting - Analyst- Bengaluru Bengaluru · India · Analyst",
+   "url": "https://higher.gs.com/roles/191080",
+   "location": "",
+   "posted": "",
+   "source": "browser",
    "extra": {
-    "id": "164291",
-    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "category": "Banks & FS",
     "found": "2026-12-21",
-    "posted": "2026-12-20",
-    "verdict": "fresher-friendly"
+    "posted": "",
+    "verdict": "no experience stated"
    },
-   "key": "57e908af71271022"
+   "key": "22508c0c7e6d5941"
   },
   {
-   "company": "Honeywell India",
-   "title": "Intern (Master's)-Business Dev",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164220",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-12-20",
-   "source": "oracle",
+   "company": "Goldman Sachs",
+   "title": "Asset & Wealth Management – Real Estate Asset Management - Analyst - Bengaluru Bengaluru · India · Analyst",
+   "url": "https://higher.gs.com/roles/166845",
+   "location": "",
+   "posted": "",
+   "source": "browser",
    "extra": {
-    "id": "164220",
-    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "category": "Banks & FS",
     "found": "2026-12-21",
-    "posted": "2026-12-20",
-    "verdict": "fresher-friendly"
+    "posted": "",
+    "verdict": ""
    },
-   "key": "183e2197a1c17c47"
-  },
-  {
-   "company": "Honeywell India",
-   "title": "Intern (Master's)-Business Dev",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164221",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-12-20",
-   "source": "oracle",
-   "extra": {
-    "id": "164221",
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-21",
-    "posted": "2026-12-20",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ea1c83a44f8b177b"
-  },
-  {
-   "company": "Honeywell India",
-   "title": "Intern (Master's)-Business Dev",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164222",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-12-20",
-   "source": "oracle",
-   "extra": {
-    "id": "164222",
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-21",
-    "posted": "2026-12-20",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6c93b194655313ec"
-  },
-  {
-   "company": "Honeywell India",
-   "title": "Intern (Bachelor's) Strat Plan",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164224",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-12-20",
-   "source": "oracle",
-   "extra": {
-    "id": "164224",
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-21",
-    "posted": "2026-12-20",
-    "verdict": "fresher-friendly"
-   },
-   "key": "ae24dc19e24b9741"
-  },
-  {
-   "company": "Honeywell India",
-   "title": "Intern (Bachelor's) Strat Plan",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164225",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-12-20",
-   "source": "oracle",
-   "extra": {
-    "id": "164225",
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-21",
-    "posted": "2026-12-20",
-    "verdict": "fresher-friendly"
-   },
-   "key": "644d9daaa0830b8d"
-  },
-  {
-   "company": "Honeywell India",
-   "title": "Intern (Bachelor's) Strat Plan",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164227",
-   "location": "Bengaluru, Karnataka, India",
-   "posted": "2026-12-20",
-   "source": "oracle",
-   "extra": {
-    "id": "164227",
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-21",
-    "posted": "2026-12-20",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0b0dd1de49d2018e"
+   "key": "9c944b9c091f4c0e"
   }
  ],
  "dropped_after_reading": [
   {
-   "company": "Vodafone Idea",
-   "title": "GM - IT Analytics",
-   "url": "https://careers.vodafoneidea.com/job/Pune-GM-IT-Analytics-Maha/1425151933/",
-   "why": "asks 10+ years"
+   "company": "American Express",
+   "title": "Analyst-Control Management",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018076",
+   "why": "asks 4+ years"
   },
   {
-   "company": "Vodafone Idea",
-   "title": "GM - IT Analytics",
-   "url": "https://careers.vodafoneidea.com/job/Pune-GM-IT-Analytics-Maha/1425151933/",
-   "why": "asks 10+ years"
+   "company": "Amazon",
+   "title": "Marketplace Consultant, UAE 3P Marketplace",
+   "url": "https://www.amazon.jobs/en/jobs/10634033/marketplace-consultant-uae-3p-marketplace",
+   "why": "asks 2+ years"
+  },
+  {
+   "company": "ANZ",
+   "title": "Disputes Analyst",
+   "url": "https://careers.anz.com/job/Bengaluru-Disputes-Analyst/1371827966/",
+   "why": "asks 2+ years"
+  },
+  {
+   "company": "ANZ",
+   "title": "Disputes Analyst",
+   "url": "https://careers.anz.com/job/Bengaluru-Disputes-Analyst/1371827966/",
+   "why": "asks 2+ years"
+  },
+  {
+   "company": "Optum / UnitedHealth Group India",
+   "title": "Advisory Services Consultant - Java FSD, Azure or GCP, AIDLC 2396670 | Noida, Uttar Pradesh",
+   "url": "https://careers.unitedhealthgroup.com/job/noida/advisory-services-consultant-java-fsd-azure-or-gcp-aidlc/34088/104864814064",
+   "why": "asks 2+ years"
+  },
+  {
+   "company": "Optum / UnitedHealth Group India",
+   "title": "Advisory Services Consultant - .Net FSD, Azure or GCP, AI DLC 2396643 | Noida, Uttar Pradesh",
+   "url": "https://careers.unitedhealthgroup.com/job/noida/advisory-services-consultant-net-fsd-azure-or-gcp-ai-dlc/34088/104864814960",
+   "why": "asks 2+ years"
   }
  ],
  "rejected_sample": [
+  {
+   "company": "HSBC",
+   "title": "Data Scientist, CIB Business Risk",
+   "location": "Bangalore, Karnataka, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "HSBC",
+   "title": "Senior Corporate Banking Director",
+   "location": "Mumbai, Maharashtra, India",
+   "why": "excluded keyword"
+  },
   {
    "company": "HSBC",
    "title": "Principal Network Engineer",
@@ -442,18 +429,6 @@
    "title": "Manager - Employee Workplace Solutions, MSF",
    "location": "Bangalore, Karnataka, India",
    "why": "manager-level"
-  },
-  {
-   "company": "HSBC",
-   "title": "Vice President - LG Mortgage Sales Manager, MSF",
-   "location": "Hyderabad, Telangana, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "HSBC",
-   "title": "AVP Business Development ,MSF WPB",
-   "location": "Gurugram, Haryana, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -595,12 +570,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Assistant Manager Fraud Analytics",
-   "location": "Gurugram, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
    "title": "Programme Manager",
    "location": "London, United Kingdom; Glasgow, United Kingdom",
    "why": "location 'London, United Kingdom; Glasgow, United Kingdom' not India"
@@ -643,21 +612,9 @@
   },
   {
    "company": "Barclays",
-   "title": "Fraud Operations - Team Manager",
-   "location": "Pune, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
    "title": "Executive Assistant to the Global Group Head of Strategic Policy",
    "location": "Washington, United States",
    "why": "location 'Washington, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Change and Release manager + Automation and AI",
-   "location": "Pune, India",
-   "why": "manager-level"
   },
   {
    "company": "Barclays",
@@ -937,12 +894,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Product Owner",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
    "title": "Analyst - 12 Month Fixed Term Contract",
    "location": "Douglas, Isle of Man",
    "why": "location 'Douglas, Isle of Man' not India"
@@ -1093,12 +1044,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Product Owner - VP",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
    "title": "Director - Private Banker",
    "location": "Singapore, Singapore",
    "why": "location 'Singapore, Singapore' not India"
@@ -1231,12 +1176,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Assistant Vice President - Product control Valuations",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
    "title": "Senior Technical Business Analyst in Structured Products Technology",
    "location": "London, United Kingdom",
    "why": "location 'London, United Kingdom' not India"
@@ -1258,12 +1197,6 @@
    "title": "XDP Architect",
    "location": "Glasgow, United Kingdom; Knutsford, United Kingdom",
    "why": "location 'Glasgow, United Kingdom; Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Capital Engineer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -1531,20 +1464,8 @@
   },
   {
    "company": "Barclays",
-   "title": "Senior Customer Service Advisor",
-   "location": "Shrewsbury, United Kingdom",
-   "why": "location 'Shrewsbury, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
    "title": "Data Engineer - PySpark Developer",
    "location": "Bengaluru, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "CMS - Full Stack Developer",
-   "location": "Pune, India",
    "why": "excluded keyword"
   },
   {
@@ -1552,18 +1473,6 @@
    "title": "Internal Audit AVP - Treasury and Financial Risk",
    "location": "New York, United States",
    "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "AI Security Engineer",
-   "location": "Knutsford, United Kingdom; London, United Kingdom; Northampton, United Kingdom; ",
-   "why": "location 'Knutsford, United Kingdom; London, United Kingdom; Northampton, United Kingdom; ' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Financial Crime Data Analyst - AVP",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
   },
   {
    "company": "Barclays",
@@ -1576,18 +1485,6 @@
    "title": "Head of Early Careers Global Markets Recruiting - 12 Months Fixed Term Contract",
    "location": "London, United Kingdom",
    "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "VP – Data Security Regional Lead",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP - Data Security Senior Analyst",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
   },
   {
    "company": "Barclays",
@@ -1606,6 +1503,96 @@
    "title": "System Designer - Corporate MEGA",
    "location": "Northampton, United Kingdom",
    "why": "location 'Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Barclays Europe Controls Business Partner",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Investment Bank Mining, Associate",
+   "location": "Toronto, Canada",
+   "why": "location 'Toronto, Canada' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Controls Assurance",
+   "location": "Bengaluru, India",
+   "why": "no role phrase"
+  },
+  {
+   "company": "Barclays",
+   "title": "Japan Securities Middle Office, AVP",
+   "location": "Tokyo, Japan",
+   "why": "location 'Tokyo, Japan' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "End User Device Product Owner",
+   "location": "Knutsford, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Fraud Detections Analyst",
+   "location": "Henderson, United States; Wilmington, United States",
+   "why": "location 'Henderson, United States; Wilmington, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Data Engineer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Lead Full-Stack Java Engineer",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Director - Sanctions Compliance",
+   "location": "Bournemouth, United Kingdom; London, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'Bournemouth, United Kingdom; London, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Lead Data Architect – Colleague Experience & Analytics",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Head of Execution & Oversight for USCB IB Markets CISO",
+   "location": "Wilmington, United States; Whippany, United States",
+   "why": "location 'Wilmington, United States; Whippany, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Digital Product Manager",
+   "location": "London, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'London, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Customer Service - Personal Banker",
+   "location": "Witney, United Kingdom; Oxford, United Kingdom",
+   "why": "location 'Witney, United Kingdom; Oxford, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Finance Desk Technology is Lead (Java Engineer) - VP",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Java Software Engineer – FX Options Risk (VP)",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
   },
   {
    "company": "Citi",
@@ -1966,12 +1953,6 @@
    "title": "Low Latency Rust Software Engineer",
    "location": "New York, New York, United States",
    "why": "location 'New York, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Cash Management Sales Officer",
-   "location": "Budapest, Budapest, Hungary",
-   "why": "location 'Budapest, Budapest, Hungary' not India"
   },
   {
    "company": "Citi",
@@ -2467,12 +2448,6 @@
   },
   {
    "company": "Citi",
-   "title": "Leadership Development Facilitator",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
    "title": "Full Stack Java and React Software Engineer - Vice President",
    "location": "Pune, Maharashtra, India",
    "why": "excluded keyword"
@@ -2809,7 +2784,7 @@
   },
   {
    "company": "JPMorgan Chase",
-   "title": "Data Strategy - Wholesale Credit Risk - Vice President",
+   "title": "Senior Lead Software Engineer – On Prem OpenShift Platform",
    "location": "Jersey City, NJ, United States",
    "why": "location 'Jersey City, NJ, United States' not India"
   }
