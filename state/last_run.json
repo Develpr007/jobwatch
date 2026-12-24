@@ -1,6 +1,6 @@
 {
- "when": "2026-12-24 19:27 IST",
- "sources_ok": 497,
+ "when": "2026-12-25 04:28 IST",
+ "sources_ok": 499,
  "sources_failed": [
   [
    "JPMorgan Chase",
@@ -17,14 +17,6 @@
   [
    "Accenture India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
-  ],
-  [
-   "Alvarez & Marsal India",
-   "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
-  ],
-  [
-   "Expedia Group",
-   "RuntimeError: html 403 for https://careers.expediagroup.com/jobs/?location=India"
   ],
   [
    "Ameriprise Financial India",
@@ -55,8 +47,16 @@
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.spglobal.com/jobs?location=India\", waiting until \"commit\"\n"
   ],
   [
+   "ICICI Bank",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.icici.bank.in/CareerApplicant/Career/Home\", waiting until \"commit\"\n"
+  ],
+  [
    "Ecom Express",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://ecomexpress.in/career\nCall log:\n  - navigating to \"https://ecomexpress.in/career\", waiting until \"commit\"\n"
+  ],
+  [
+   "FirstCry",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.firstcry.com/careers\", waiting until \"commit\"\n"
   ],
   [
    "SBI Card",
@@ -67,20 +67,12 @@
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.yes.bank.in/about-us/careers\", waiting until \"commit\"\n"
   ],
   [
-   "Bandhan Bank",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://bandhanbank.com/careers\", waiting until \"commit\"\n"
-  ],
-  [
-   "HDFC AMC",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://zingnext.zinghr.com/portal/embed/career-website?CareerClientKey=AHJ12-BAJCV-BAHAQ\", wa"
-  ],
-  [
    "NSDL",
    "RuntimeError: Page.goto: net::ERR_CONNECTION_RESET at https://nsdl.co.in/about/careers.php\nCall log:\n  - navigating to \"https://nsdl.co.in/about/careers.php\", waiting until \""
   ],
   [
-   "HyperVerge",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hyperverge.co/careers/#jobOpenings\", waiting until \"commit\"\n"
+   "NSE (National Stock Exchange)",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.nseindia.com/careers-at-nse/jobs\", waiting until \"commit\"\n"
   ],
   [
    "Bounce",
@@ -129,16 +121,16 @@
   "Bank of America",
   "BNP Paribas",
   "NatWest Group",
-  "LatentView Analytics",
   "KPMG India",
+  "LatentView Analytics",
   "ZS Associates",
   "Myntra",
-  "Zepto",
   "Zomato / Blinkit / Hyperpure / District (Eternal)",
+  "Zepto",
   "Nykaa",
   "Flipkart",
-  "Swiggy",
   "Zerodha",
+  "Swiggy",
   "Navi",
   "Dream11 (Dream Sports)",
   "Ola",
@@ -150,17 +142,17 @@
   "Bajaj Finserv",
   "Grant Thornton Bharat",
   "Sattva Consulting",
-  "Cartesian Consulting",
-  "Everest Group",
   "Accordion (Merilytics)",
+  "Cartesian Consulting",
   "MathCo",
+  "Hexaware",
   "Infosys",
   "Reliance Industries",
   "Tata Motors",
   "Marico",
+  "Godrej Consumer Products",
   "TVS Motor",
   "Dabur",
-  "Godrej Consumer Products",
   "Emami",
   "Britannia",
   "Schneider Electric India",
@@ -168,75 +160,72 @@
   "Levi Strauss India",
   "FactSet",
   "Acuity Analytics (Acuity Knowledge Partners)",
-  "ICICI Bank",
   "Pine Labs",
   "Setu",
   "Slice",
   "INDmoney",
   "Acko",
   "Go Digit Insurance",
-  "Pepperfry",
   "BigBasket",
+  "Pepperfry",
   "Rapido",
   "Porter",
+  "XpressBees",
   "Games24x7",
   "ixigo",
-  "XpressBees",
   "MPL",
   "Dailyhunt (VerSe)",
   "Practo",
-  "PharmEasy",
-  "Housing.com",
   "HealthifyMe",
-  "Infra.Market",
+  "Housing.com",
   "Moglix",
+  "Infra.Market",
   "OfBusiness",
-  "Unacademy",
   "Ather Energy",
+  "Unacademy",
   "RBL Bank",
-  "IndusInd Bank",
   "AU Small Finance Bank",
+  "IndusInd Bank",
   "L&T Finance",
-  "Poonawalla Fincorp",
   "Cholamandalam Investment & Finance",
+  "Poonawalla Fincorp",
   "HDFC Life",
   "ICICI Prudential Life",
   "SBI Life",
   "Tata AIA Life",
   "Bajaj Allianz (Bajaj General / Bajaj Life)",
-  "ICICI Lombard",
   "HDFC ERGO",
+  "ICICI Lombard",
   "Axis Max Life Insurance",
   "Niva Bupa",
   "Care Health Insurance",
-  "Star Health",
   "Tata Asset Management",
+  "Star Health",
+  "HDFC AMC",
   "SBI Funds Management",
-  "ICICI Prudential AMC",
   "Nippon Life India Asset Management",
+  "ICICI Prudential AMC",
+  "Kotak Mahindra AMC",
   "Mirae Asset India",
   "IIFL Finance",
   "ICICI Securities",
-  "Kotak Mahindra AMC",
-  "NSE (National Stock Exchange)",
   "BSE",
   "CDSL",
   "BharatPe",
-  "smallcase",
   "Dhan (Raise Securities)",
+  "smallcase",
   "Uni Cards",
   "Money View",
   "Kissht",
-  "M2P Fintech",
   "IDfy",
+  "WebEngage",
   "CleverTap",
-  "Darwinbox",
   "Unicommerce",
-  "LeadSquared",
-  "Zluri",
   "Capillary Technologies",
-  "Atlan",
+  "Zluri",
+  "Hasura",
   "Rocketlane",
+  "Atlan",
   "Haptik",
   "Spinny",
   "CarDekho (GirnarSoft)",
@@ -251,22 +240,23 @@
   "ChargeZone",
   "Jumbotail",
   "Battery Smart",
-  "Log9 Materials",
   "Ninjacart",
+  "Log9 Materials",
   "Shadowfax",
-  "Pando",
   "Locus",
+  "Pando",
   "Fleetx",
   "FarEye",
-  "Loadshare",
   "Snapdeal",
+  "Loadshare",
   "DeHaat",
   "FreshToHome",
-  "Testbook",
   "Eruditus",
+  "Testbook",
+  "Bread Financial India",
   "Simplilearn",
   "Principal Global Services",
-  "Bread Financial India",
+  "Maersk India (GSC)",
   "Daimler Truck Innovation Center India",
   "Mercedes-Benz Research & Development India",
   "Affine",
@@ -280,11 +270,10 @@
   "Nexdigm",
   "Lumenore",
   "Cognitio Analytics",
-  "Landmark Group India (Lifestyle/Max)",
   "Decathlon India",
+  "Wakefit",
   "The Souled Store",
   "Haldiram's",
-  "Wakefit",
   "Pernod Ricard India",
   "Jubilant FoodWorks",
   "Zydus Wellness",
@@ -293,595 +282,41 @@
   "LG Electronics India",
   "Godrej & Boyce (Godrej Enterprises)",
   "Escorts Kubota",
-  "MG Motor India",
   "Ashok Leyland",
   "Vedanta",
-  "JSW Group",
-  "Allcargo"
+  "Allcargo",
+  "JSW Group"
  ],
- "relevant_open": 998,
+ "relevant_open": 1009,
  "new": [
   {
    "company": "Citi",
-   "title": "Cash and Trade Proc Analyst 1 - C09 - MUMBAI",
-   "url": "https://jobs.citi.com/job/mumbai/cash-and-trade-proc-analyst-1-c09-mumbai/287/104998493904",
+   "title": "India Apprenticeship Program - Commercial Banking",
+   "url": "https://jobs.citi.com/job/mumbai/india-apprenticeship-program-commercial-banking/287/102161051472",
    "location": "Mumbai, Maharashtra, India",
    "posted": "",
    "source": "radancy",
    "extra": {
     "category": "Banks & FS",
-    "found": "2026-12-24",
+    "found": "2026-12-25",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "3e93aa276216103c"
-  },
-  {
-   "company": "Citi",
-   "title": "Securities & Derivatives Analyst 1 - C09 - PUNE",
-   "url": "https://jobs.citi.com/job/pune/securities-and-derivatives-analyst-1-c09-pune/287/104998492800",
-   "location": "Pune, Maharashtra, India",
-   "posted": "",
-   "source": "radancy",
-   "extra": {
-    "category": "Banks & FS",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "59978058454a2e3c"
-  },
-  {
-   "company": "Citi",
-   "title": "Ops Sup Analyst 1 - C09 - PUNE",
-   "url": "https://jobs.citi.com/job/pune/ops-sup-analyst-1-c09-pune/287/104998492544",
-   "location": "Pune, Maharashtra, India",
-   "posted": "",
-   "source": "radancy",
-   "extra": {
-    "category": "Banks & FS",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "c5795bc5320333e5"
-  },
-  {
-   "company": "American Express",
-   "title": "Apprentice",
-   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018398",
-   "location": "Gurugram, HR, India",
-   "posted": "2026-12-24",
-   "source": "oracle",
-   "extra": {
-    "id": "26018398",
-    "category": "Banks & FS",
-    "found": "2026-12-24",
-    "posted": "2026-12-24",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3a346cc4753b3240"
-  },
-  {
-   "company": "American Express",
-   "title": "Financial Analyst",
-   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018405",
-   "location": "Gurugram, HR, India",
-   "posted": "2026-12-24",
-   "source": "oracle",
-   "extra": {
-    "id": "26018405",
-    "category": "Banks & FS",
-    "found": "2026-12-24",
-    "posted": "2026-12-24",
-    "verdict": ""
-   },
-   "key": "191e978009eaac6a"
-  },
-  {
-   "company": "American Express",
-   "title": "Analyst-Control Management",
-   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018510",
-   "location": "Gurugram, HR, India",
-   "posted": "2026-12-24",
-   "source": "oracle",
-   "extra": {
-    "id": "26018510",
-    "category": "Banks & FS",
-    "found": "2026-12-24",
-    "posted": "2026-12-24",
-    "verdict": "no experience stated"
-   },
-   "key": "1304965cca29ad7e"
-  },
-  {
-   "company": "EY India",
-   "title": "Analyst - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Ahmedabad",
-   "url": "https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Ahmedabad-GJ-380059/1469232333/",
-   "location": "Ahmedabad, GJ, IN, 380059",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "084d41fe4eae54c8"
-  },
-  {
-   "company": "EY India",
-   "title": "Analyst - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Ahmedabad",
-   "url": "https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Ahmedabad-GJ-380059/1469232333/",
-   "location": "Ahmedabad, GJ, IN, 380059",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "084d41fe4eae54c8"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - RISK - PROCESS & CONTROLS - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1469217233/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "fb9fb53044406acb"
-  },
-  {
-   "company": "EY India",
-   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - RISK - PROCESS & CONTROLS - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1469217233/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "fb9fb53044406acb"
-  },
-  {
-   "company": "EY India",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469206233/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9e0d68681438bac9"
-  },
-  {
-   "company": "EY India",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469206233/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9e0d68681438bac9"
-  },
-  {
-   "company": "EY India",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469207133/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "810addc9bfab2b3b"
-  },
-  {
-   "company": "EY India",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469207133/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "810addc9bfab2b3b"
-  },
-  {
-   "company": "EXL Service",
-   "title": "Analyst",
-   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23127",
-   "location": "Haryana, India",
-   "posted": "2026-12-24",
-   "source": "oracle",
-   "extra": {
-    "id": "23127",
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "2026-12-24",
-    "verdict": "no experience stated"
-   },
-   "key": "bd1d1ee1237880fe"
-  },
-  {
-   "company": "Genpact",
-   "title": "Interns",
-   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10043030",
-   "location": "1401-G-India: JLN Marg, STPI, Jaipur",
-   "posted": "Posted Today",
-   "source": "workday",
-   "extra": {
-    "externalPath": "/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10043030",
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "2026-12-24",
-    "verdict": "no experience stated"
-   },
-   "key": "cc420599f9e3ffd0"
-  },
-  {
-   "company": "Genpact",
-   "title": "Analyst, Intelligent Data Management 5A",
-   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Analyst--Intelligent-Data-Management-5A_JR10042983",
-   "location": "1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon",
-   "posted": "Posted Today",
-   "source": "workday",
-   "extra": {
-    "externalPath": "/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Analyst--Intelligent-Data-Management-5A_JR10042983",
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "2026-12-24",
-    "verdict": "fresher-friendly"
-   },
-   "key": "2545b183754760b2"
-  },
-  {
-   "company": "Genpact",
-   "title": "Analyst, Intelligent Data Management 5B",
-   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Analyst--Intelligent-Data-Management-5B_JR10042950",
-   "location": "1401-GIPL: EFZ, Kharadi Knowledge Park, Pune",
-   "posted": "Posted Today",
-   "source": "workday",
-   "extra": {
-    "externalPath": "/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Analyst--Intelligent-Data-Management-5B_JR10042950",
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "2026-12-24",
-    "verdict": "no experience stated"
-   },
-   "key": "0dfc9aa62cde85f1"
-  },
-  {
-   "company": "Genpact",
-   "title": "Analyst, Intelligent Data Management 5B",
-   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Analyst--Intelligent-Data-Management-5B_JR10042941",
-   "location": "1401-GIPL: EFZ, Kharadi Knowledge Park, Pune",
-   "posted": "Posted Today",
-   "source": "workday",
-   "extra": {
-    "externalPath": "/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Analyst--Intelligent-Data-Management-5B_JR10042941",
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "2026-12-24",
-    "verdict": "no experience stated"
-   },
-   "key": "ced084c250603d83"
-  },
-  {
-   "company": "Genpact",
-   "title": "Analyst, BI, Reporting and Data Visualization 5B",
-   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-1-6-FL-Surya-Park-STPI-Bangalore/Analyst--BI--Reporting-and-Data-Visualization-5B_JR10042934",
-   "location": "1401-G-India: 1-6 FL, Surya Park, STPI, Bangalore",
-   "posted": "Posted Today",
-   "source": "workday",
-   "extra": {
-    "externalPath": "/job/1401-G-India-1-6-FL-Surya-Park-STPI-Bangalore/Analyst--BI--Reporting-and-Data-Visualization-5B_JR10042934",
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "2026-12-24",
-    "verdict": "no experience stated"
-   },
-   "key": "4be7f9b45acfe81c"
-  },
-  {
-   "company": "Genpact",
-   "title": "Consultant - Enterprise Risk Advisory 4B",
-   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-7th-fl-Raiaskaran-Tech-Park-Sakinaka-Mumbai/Consultant---Enterprise-Risk-Advisory-4B_JR10041803-1",
-   "location": "1401-G-India: 7th fl, Raiaskaran Tech Park, Sakinaka, Mumbai",
-   "posted": "Posted Today",
-   "source": "workday",
-   "extra": {
-    "externalPath": "/job/1401-G-India-7th-fl-Raiaskaran-Tech-Park-Sakinaka-Mumbai/Consultant---Enterprise-Risk-Advisory-4B_JR10041803-1",
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "2026-12-24",
-    "verdict": "no experience stated"
-   },
-   "key": "7f694138370cd7bd"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Analyst - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Ahmedabad",
-   "url": "https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Ahmedabad-GJ-380059/1469232333/",
-   "location": "Ahmedabad, GJ, IN, 380059",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "084d41fe4eae54c8"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Analyst - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Ahmedabad",
-   "url": "https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Ahmedabad-GJ-380059/1469232333/",
-   "location": "Ahmedabad, GJ, IN, 380059",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "084d41fe4eae54c8"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - RISK - PROCESS & CONTROLS - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1469217233/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "fb9fb53044406acb"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - RISK - PROCESS & CONTROLS - Mumbai",
-   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1469217233/",
-   "location": "Mumbai, MH, IN, 400028",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "fb9fb53044406acb"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469206233/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9e0d68681438bac9"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469206233/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9e0d68681438bac9"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469207133/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "810addc9bfab2b3b"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469207133/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "810addc9bfab2b3b"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice - NAPS",
-   "url": "https://careers.ihcltata.com/IHCL/job/Jaipur-Apprentice-NAPS-RJ-302018/54650080/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "4d11db0a9014bbd1"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice - NAPS",
-   "url": "https://careers.ihcltata.com/IHCL/job/Jaipur-Apprentice-NAPS-RJ-302018/54650080/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "4d11db0a9014bbd1"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice - NAPS",
-   "url": "https://careers.ihcltata.com/IHCL/job/Jaipur-Apprentice-NAPS-RJ-302018/54650080/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "4d11db0a9014bbd1"
-  },
-  {
-   "company": "IKEA India",
-   "title": "View job Intern - P&C Operations Bengaluru, Karnataka Leadership & Management Intern",
-   "url": "https://jobs.ikea.com/en/job/bengaluru/intern-p-and-c-operations/24107/105002677024",
-   "location": "Bengaluru, Karnataka",
-   "posted": "",
-   "source": "radancy",
-   "extra": {
-    "category": "Global Capability Centres",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3d3d20334c422dd0"
-  },
-  {
-   "company": "Trent (Westside/Zudio)",
-   "title": "Apprentice",
-   "url": "https://careers.trentlimited.com/job/W281-Nagpur-Orange-City-Mahar-Apprentice-Maha/62646844/",
-   "location": "Location W281-Nagpur Orange City -Mahar, Maharashtra, India",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consumer, Retail, Auto & Industrial",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "no experience stated"
-   },
-   "key": "2d47f5550767f40c"
-  },
-  {
-   "company": "Trent (Westside/Zudio)",
-   "title": "Apprentice",
-   "url": "https://careers.trentlimited.com/job/W281-Nagpur-Orange-City-Mahar-Apprentice-Maha/62646844/",
-   "location": "Location W281-Nagpur Orange City -Mahar, Maharashtra, India",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consumer, Retail, Auto & Industrial",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "no experience stated"
-   },
-   "key": "2d47f5550767f40c"
-  },
-  {
-   "company": "Trent (Westside/Zudio)",
-   "title": "Apprentice",
-   "url": "https://careers.trentlimited.com/job/W281-Nagpur-Orange-City-Mahar-Apprentice-Maha/62646844/",
-   "location": "Location W281-Nagpur Orange City -Mahar, Maharashtra, India",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consumer, Retail, Auto & Industrial",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "no experience stated"
-   },
-   "key": "2d47f5550767f40c"
+   "key": "6f17eb746633b734"
   }
  ],
  "dropped_after_reading": [
   {
-   "company": "Citi",
-   "title": "Securities & Derivatives Intmd Analyst - C11 - MUMBAI",
-   "url": "https://jobs.citi.com/job/mumbai/securities-and-derivatives-intmd-analyst-c11-mumbai/287/104998489680",
-   "why": "asks 8+ years"
+   "company": "American Express",
+   "title": "Analyst-Data Governance & Management",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018537",
+   "why": "asks 3+ years"
   },
   {
-   "company": "Lupin",
-   "title": "Research Associate",
-   "url": "https://careers.lupin.com/job/Pune_RD-Research-Associate-MH/1461193000/",
-   "why": "asks 4+ years"
-  },
-  {
-   "company": "Lupin",
-   "title": "Research Associate",
-   "url": "https://careers.lupin.com/job/Pune_RD-Research-Associate-MH/1461193000/",
-   "why": "asks 4+ years"
-  },
-  {
-   "company": "Morningstar",
-   "title": "Operations Analyst",
-   "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Mumbai/Operations-Analyst_REQ-059566-1",
-   "why": "asks 2+ years"
-  },
-  {
-   "company": "Dr. Reddy's",
-   "title": "Finance Associate",
-   "url": "https://careers.drreddys.com/job/finance-associate-in-hyderabad-jid-5834",
-   "why": "requires MBA"
+   "company": "IKEA India",
+   "title": "View job Home Furnishing Consultant - Jaipur Jaipur, Rajasthan Interior Design & Visual Merchandising Full time",
+   "url": "https://jobs.ikea.com/en/job/jaipur/home-furnishing-consultant-jaipur/24107/105021608336",
+   "why": "asks 5+ years"
   }
  ],
  "rejected_sample": [
@@ -893,15 +328,15 @@
   },
   {
    "company": "HSBC",
-   "title": "Manager, Client Management",
-   "location": "Bangalore, Karnataka, India",
-   "why": "manager-level"
+   "title": "Senior Associate - Employee Workplace Solutions",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
   },
   {
    "company": "HSBC",
-   "title": "Assistant Vice President Client Operations",
+   "title": "Manager, Client Management",
    "location": "Bangalore, Karnataka, India",
-   "why": "excluded keyword"
+   "why": "manager-level"
   },
   {
    "company": "HSBC",
@@ -946,10 +381,1216 @@
    "why": "excluded keyword"
   },
   {
+   "company": "Citi",
+   "title": "Banamex - Sales Performance & Business Intelligence Manager CIB",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "BANAMEX Analista de Validación y Actualización de Clientes KYC",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Analyst, Project Management & Operations- Assistant Vice President",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Reference Data Services Analyst",
+   "location": "Buenos Aires, Buenos Aires F.D., Argentina",
+   "why": "location 'Buenos Aires, Buenos Aires F.D., Argentina' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex Norte Cajero Volante Distrito Monterrey Oriente Sucursales Guadalupe-Apodaca",
+   "location": "Apodaca, Nuevo León, Mexico",
+   "why": "location 'Apodaca, Nuevo León, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "BANAMEX IT Project Intmd Analyst - C11 - CIUDAD DE MEXICO",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Citi Security Investigative Services - Lead Security Officer",
+   "location": "New Castle, Delaware, United States",
+   "why": "location 'New Castle, Delaware, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Head Universal Banker - Southern Branch",
+   "location": "New York, New York, United States",
+   "why": "location 'New York, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Citi Community Capital - Client Onboarding Specialist",
+   "location": "Tampa, Florida, United States",
+   "why": "location 'Tampa, Florida, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "VP Senior Banker - Corporate Banking",
+   "location": "Guatemala City, Departamento de Guatemala, Guatemala",
+   "why": "location 'Guatemala City, Departamento de Guatemala, Guatemala' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Facilitator Senior / AVP",
+   "location": "Fort Lauderdale, Florida, United States",
+   "why": "location 'Fort Lauderdale, Florida, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex Asistente Ejecutivo(a) Senior | Consejo de Administración",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex SC  Asesor de Tarjetas de Crédito HD CELAYA",
+   "location": "Celaya, Guanajuato, Mexico",
+   "why": "location 'Celaya, Guanajuato, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Infrastructure Technology Senior Lead Analyst",
+   "location": "Heredia, Provincia de Heredia, Costa Rica",
+   "why": "location 'Heredia, Provincia de Heredia, Costa Rica' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Infrastructure Technology Senior Lead Analyst",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Operations Core Project Lead Analyst",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Java Microservices Development Lead",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Universal Banker Part-Time (20 Hours) - Madison/79th Branch",
+   "location": "New York, New York, United States",
+   "why": "location 'New York, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Application Development Intermediate Programmer Analyst_ Linux/ Unix, Spark, AWS",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "no role phrase"
+  },
+  {
+   "company": "Citi",
+   "title": "Securities & Derivatives Group Manager - C14 - PUNE",
+   "location": "Pune, Maharashtra, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Citi",
+   "title": "Junior Markets Operations Analyst",
+   "location": "Belfast, Northern Ireland, United Kingdom",
+   "why": "location 'Belfast, Northern Ireland, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Java Lead Engineer - Vice President",
+   "location": "Jersey City, New Jersey, United States",
+   "why": "location 'Jersey City, New Jersey, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Securities & Derivatives Sr Manager - C13 - PUNE",
+   "location": "Pune, Maharashtra, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Citi",
+   "title": "Securities & Derivatives  Sr Analyst - C12 - PUNE",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Java React HTML Full Stack Developer - Assistant Vice President",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Java Microservices Engineer - (Payments)",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Data Engineer",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Site Reliability Engineer Database Platforms",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Bigdata Spark Developer",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Head of Equities Technology Data & Analytics Platforms",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Java Full stack Developer",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Officer, Equity Cash Middle Office",
+   "location": "Taipei, Taiwan, Taiwan",
+   "why": "location 'Taipei, Taiwan, Taiwan' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "커머셜디지털기업금융센터 RA",
+   "location": "Seoul, Seoul, South Korea",
+   "why": "location 'Seoul, Seoul, South Korea' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Cash and Trade Proc Analyst2 - C10 - CHENNAI",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "no role phrase"
+  },
+  {
+   "company": "Citi",
+   "title": "証券貸借ミドルオフィス マネージャー（VP）/ Securities Lending Middle Office Manager (VP)",
+   "location": "Chiyoda, Tokyo, Japan",
+   "why": "location 'Chiyoda, Tokyo, Japan' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Securities & Derivatives Analyst 2 - C10 - PUNE",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Securities & Derivatives Analyst 2 - C10 - PUNE",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Officer (Client Onboard Analyst 1 - C09)",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Securities & Derivatives Analyst 2 - C10",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Applications Development Sr Programmer Analyst AVP",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Fixed Income Application Support Senior Analyst (Assistant Vice President)",
+   "location": "Chiyoda, Tokyo, Japan",
+   "why": "location 'Chiyoda, Tokyo, Japan' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Python Developer - Commodities Index - Assistant Vice President",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Apigee API Platform Engineer",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Java Fullstack Developer",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Associate, Equity Trader, Markets",
+   "location": "Chiyoda, Tokyo, Japan",
+   "why": "location 'Chiyoda, Tokyo, Japan' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "BANAMEX Abogado Corporativo Jr.",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex Ejecutivo de Cta PYME en Distrito GDL Centro",
+   "location": "Guadalajara, Jalisco, Mexico",
+   "why": "location 'Guadalajara, Jalisco, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "BANAMEX Analista Centro de Comando",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "BANAMEX Ejecutivo de Operaciones Bancarias FIRA",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "BANAMEX Analista Soporte Técnico Centro de Comando",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Personal Banker SAFE Act, Bilingual English/Spanish Speaking Preferred, North Broward Area, Officer",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex - Investment Banking",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "In-Business Risk 1lod Sr. Lead",
+   "location": "Tampa, Florida, United States",
+   "why": "location 'Tampa, Florida, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "AVP, Wealth Relationship Manager - Calabasas",
+   "location": "Calabasas, California, United States",
+   "why": "location 'Calabasas, California, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "AVP, Wealth Relationship Manager - Los Angeles (University Park)",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Agentic Commerce & Digital Wallet Analytics, VP",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Quantitative Analyst - VP",
+   "location": "New York, New York, United States",
+   "why": "location 'New York, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Production Reliability Engineering Lead",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Lead Data Platform Engineer",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Analista de Operaciones de FX",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Head of Reliability",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Product Owner | Portal Banamex.com",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex Ejecutivo Pyme. Aguascalientes.",
+   "location": "Aguascalientes, Aguascalientes, Mexico",
+   "why": "location 'Aguascalientes, Aguascalientes, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "HR Systems Business Analyst - VP",
+   "location": "Belfast, Northern Ireland, United Kingdom",
+   "why": "location 'Belfast, Northern Ireland, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "HR Solutions: Systems Business Analyst - VP",
+   "location": "Heredia, Provincia de Heredia, Costa Rica",
+   "why": "location 'Heredia, Provincia de Heredia, Costa Rica' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Full Stack Developer",
+   "location": "Irving, Texas, United States",
+   "why": "location 'Irving, Texas, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "HR Systems Business Analyst - VP",
+   "location": "Heredia, Provincia de Heredia, Costa Rica",
+   "why": "location 'Heredia, Provincia de Heredia, Costa Rica' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Data Analytics Senior Analyst",
+   "location": "Irving, Texas, United States",
+   "why": "location 'Irving, Texas, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Engineering and Delivery Lead",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Architectural and Engineering Lead",
+   "location": "Jersey City, New Jersey, United States",
+   "why": "location 'Jersey City, New Jersey, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Engineering and Delivery Lead",
+   "location": "Tampa, Florida, United States",
+   "why": "location 'Tampa, Florida, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Engineering and Delivery Lead",
+   "location": "Jersey City, New Jersey, United States",
+   "why": "location 'Jersey City, New Jersey, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Python Engineer",
+   "location": "Irving, Texas, United States",
+   "why": "location 'Irving, Texas, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "BANAMEX - UAT Operations Infrastructure Sr Manager",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Data Integrity Senior Analyst",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "The FX & Derivatives Senior Analyst (Backoffice)",
+   "location": "Bogotá, Bogota D.C., Colombia",
+   "why": "location 'Bogotá, Bogota D.C., Colombia' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "BANAMEX OPERADOR CAJERO (A) SAN JOSE DEL CABO",
+   "location": "San José del Cabo, Baja California Sur, Mexico",
+   "why": "location 'San José del Cabo, Baja California Sur, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Digital Channels Lead – Client-Facing Platforms",
+   "location": "Dallas, Texas, United States",
+   "why": "location 'Dallas, Texas, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Project Senior Analyst - Assistant Vice President",
+   "location": "Gurgaon, Haryana, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "AI Experience Design – Client Experience & AI Enablement",
+   "location": "Dallas, Texas, United States",
+   "why": "location 'Dallas, Texas, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Client Experience (CX) Innovation",
+   "location": "Dallas, Texas, United States",
+   "why": "location 'Dallas, Texas, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "BANAMEX // Distrito SLP // Banquero Integral // Suc 0178 Rioverde, SLP",
+   "location": "Rioverde, San Luis Potosí, Mexico",
+   "why": "location 'Rioverde, San Luis Potosí, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "BANAMEX Cajero Volante Distrito Izcalli",
+   "location": "Cuautitlán Izcalli, México, Mexico",
+   "why": "location 'Cuautitlán Izcalli, México, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Part-Time Universal Banker (20 Hours), Palm Beach Gardens Branch",
+   "location": "Palm Beach Gardens, Florida, United States",
+   "why": "location 'Palm Beach Gardens, Florida, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex Ejecutivo Pyme JR Aeropuerto",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Head Universal Banker, Broadway & Marcy Branch",
+   "location": "New York, New York, United States",
+   "why": "location 'New York, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Part-Time Universal Banker (20 Hours), Canoga Park Branch",
+   "location": "Los Angeles, California, United States",
+   "why": "location 'Los Angeles, California, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Part-Time Universal Banker (20 Hours), Bilingual English/Spanish Speaking Preferred, Miramar Branch",
+   "location": "Miramar, Florida, United States",
+   "why": "location 'Miramar, Florida, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Vice President – Eligible Collateral Schedule Negotiator – Markets Operations",
+   "location": "Belfast, Northern Ireland, United Kingdom",
+   "why": "location 'Belfast, Northern Ireland, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Asset Servicing - Client Service Senior Analyst",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Credit Portfolio Officer, Vice President",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "AI Developer/ AI Engineer",
+   "location": "Irving, Texas, United States",
+   "why": "location 'Irving, Texas, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "AI Developer/ AI Engineer",
+   "location": "Irving, Texas, United States",
+   "why": "location 'Irving, Texas, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Part-Time Universal Banker (20 Hours), Steinway Street Branch",
+   "location": "New York, New York, United States",
+   "why": "location 'New York, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "AI Senior Auditor I",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "AI Audit Manager I",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Early Careers Program Management Senior Analyst",
+   "location": "Tampa, Florida, United States",
+   "why": "location 'Tampa, Florida, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Equities & Multi Asset Group Structuring Business Manager, Vice President",
+   "location": "Belfast, Northern Ireland, United Kingdom",
+   "why": "location 'Belfast, Northern Ireland, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Data Senior Business Analyst - Lending Domain",
+   "location": "Tampa, Florida, United States",
+   "why": "location 'Tampa, Florida, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Ops Sup Sr Analyst - C12 - CHENNAI",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Application Support Engineer",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Application Support Engineer",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Application Support Engineer",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Java Full Stack Engineer - Assistant Vice President",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "HR Systems Business Analyst - VP",
+   "location": "Heredia, Provincia de Heredia, Costa Rica",
+   "why": "location 'Heredia, Provincia de Heredia, Costa Rica' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Securities & Derivatives Analyst",
+   "location": "Prague, Hlavní město Praha, Czechia",
+   "why": "location 'Prague, Hlavní město Praha, Czechia' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Non-Financial Regulatory Reporting Sr Manager - C13 - BOGOTA",
+   "location": "Bogotá, Bogota D.C., Colombia",
+   "why": "location 'Bogotá, Bogota D.C., Colombia' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Credit Risk Senior Analyst, Assistant Vice President",
+   "location": "Mumbai, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Credit Officer, Commercial Lending — Vice President",
+   "location": "Mumbai, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Commercial Lending Management Credit Underwriting - SVP",
+   "location": "Mumbai, Maharashtra, India",
+   "why": "no role phrase"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Credit Officer, Commercial Lending — Vice President",
+   "location": "Mumbai, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Executive Assistant",
+   "location": "Zurich, Canton of Zurich, Switzerland",
+   "why": "location 'Zurich, Canton of Zurich, Switzerland' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Fixed Income eTrading Rates Distribution Java Developer",
+   "location": "Paris, Île-de-France Region, France",
+   "why": "location 'Paris, Île-de-France Region, France' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "MT&F In-Business Market Risk Analyst",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Java Developer",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Fullstack Java Developer- Vice President",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Custody Product Management - Vice President",
+   "location": "Bangkok, Bangkok, Thailand",
+   "why": "location 'Bangkok, Bangkok, Thailand' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Technology Lead Business Analyst - Vice President",
+   "location": "Belfast, Northern Ireland, United Kingdom",
+   "why": "location 'Belfast, Northern Ireland, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Systematic Credit Trader",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Officer, Fund Accounting Senior Supervisor",
+   "location": "Kuala Lumpur, Kuala Lumpur, Malaysia",
+   "why": "location 'Kuala Lumpur, Kuala Lumpur, Malaysia' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Officer, Fund Accounting Analyst 2",
+   "location": "Kuala Lumpur, Kuala Lumpur, Malaysia",
+   "why": "location 'Kuala Lumpur, Kuala Lumpur, Malaysia' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Client Associate",
+   "location": "Geneva, Canton of Geneva, Switzerland",
+   "why": "location 'Geneva, Canton of Geneva, Switzerland' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Lead Java Developer- Vice President",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Lead Java Developer- Vice President",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Quality Assurance and User Acceptance Testing Analyst",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Software Engineer (Equities Market Making) - Vice President",
+   "location": "Singapore, Singapore, Singapore",
+   "why": "location 'Singapore, Singapore, Singapore' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Technology - Application Development, Placement Analyst, Belfast 2027",
+   "location": "Belfast, Northern Ireland, United Kingdom",
+   "why": "location 'Belfast, Northern Ireland, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "XVA Trader, Cross Asset",
+   "location": "Paris, Île-de-France Region, France",
+   "why": "location 'Paris, Île-de-France Region, France' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "XVA Trader, Cross Asset",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Risk Management Reporting Analyst, AVP (Hybrid)",
+   "location": "Mumbai, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Payments Product Manager, Vice President - SHANGHAI",
+   "location": "Shanghai, Shanghai Municipality, China",
+   "why": "location 'Shanghai, Shanghai Municipality, China' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "다국적기업본부 RA",
+   "location": "Seoul, Seoul, South Korea",
+   "why": "location 'Seoul, Seoul, South Korea' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Fraud Operations Senior Supervisor",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Officer, Securities & Derivatives Analyst 2",
+   "location": "Sydney, New South Wales, Australia",
+   "why": "location 'Sydney, New South Wales, Australia' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Data Quality Engineering & Automation  - Director",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Citigold Propositions Lead (Assistant Vice President)",
+   "location": "Singapore, Singapore, Singapore",
+   "why": "location 'Singapore, Singapore, Singapore' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Applications Development Sr Programmer Analyst - Assistant Vice President",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Java, Spring Boot and AI Developer",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Software Engineering Lead - Core Java and Equities Tech (Vice President)",
+   "location": "Sydney, New South Wales, Australia",
+   "why": "location 'Sydney, New South Wales, Australia' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Inbound Customer Service Representative - Contact Center",
+   "location": "Kowloon, Kowloon City, Hong Kong SAR",
+   "why": "location 'Kowloon, Kowloon City, Hong Kong SAR' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Java Technical Lead - Vice President",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Workforce Cap Intermed Analyst - C11 - CIUDAD DE MEXICO",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Auditor I",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Analista de liquidaciones y Money Market y fondeos de Cuentas Nostro",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "BANAMEX - Analista Senior de Soluciones IA",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "BANAMEX- Analista de Soluciones IA",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "BANAMEX- Sr Manager Soluciones IA",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Baname Analista de Análisis y Planeación - PyME",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banquero de Relación Empresarial - Middle Market- NAUCALPAN",
+   "location": "Naucalpan, México, Mexico",
+   "why": "location 'Naucalpan, México, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex - Asociado de Crédito de Gobierno CIB",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex: Machine Learning",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Part- Time Universal Banker, Garden Western Branch",
+   "location": "Gardena, California, United States",
+   "why": "location 'Gardena, California, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex MD Financiamiento Estructurado",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Applications Support Senior Analyst Assistant Vice President",
+   "location": "Santiago, Santiago Metropolitan, Chile",
+   "why": "location 'Santiago, Santiago Metropolitan, Chile' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Low-Latency C++ / FPGA Systems Engineer",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Securities and Derivatives Intermediate Analyst",
+   "location": "Belfast, Northern Ireland, United Kingdom",
+   "why": "location 'Belfast, Northern Ireland, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Applications Support Analyst - Global Regulatory - C12",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "IT Quality Senior Analyst",
+   "location": "Irving, Texas, United States",
+   "why": "location 'Irving, Texas, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Livestream Event Technician",
+   "location": "New York, New York, United States",
+   "why": "location 'New York, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Credit Maint Analyst - C09 - ESTADO DE MEXICO",
+   "location": "Metepec, México, Mexico",
+   "why": "location 'Metepec, México, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "NAM Transformation Lead - Client Success Management, Vice President",
+   "location": "New York, New York, United States",
+   "why": "location 'New York, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex  Cajero - Manzanillo",
+   "location": "Manzanillo, Colima, Mexico",
+   "why": "location 'Manzanillo, Colima, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex - Banquero Estructuración y Ejecución Banca de Gobierno CIB",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Issue Management & Quality Assurance Group Manager - Senior Vice President",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex Ejecutivo de Cuenta Pyme Jr Tecamachalco",
+   "location": "Tecamachalco, Puebla, Mexico",
+   "why": "location 'Tecamachalco, Puebla, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Universal Banker Part-Time (20 Hours) - LaGuardia Place Branch",
+   "location": "New York, New York, United States",
+   "why": "location 'New York, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Head Universal Banker - Vienna Branch",
+   "location": "Vienna, Virginia, United States",
+   "why": "location 'Vienna, Virginia, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "AVP FX Middle Office",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "VP FX Middle Office",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Lead AI & Automation Engineer (MCP & Agentic Systems)",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "FX Middle Office Intermediate Analyst",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Head Universal Banker, Bilingual English/Spanish Speaking Preferred, Ventura County Center Branch",
+   "location": "Ventura, California, United States",
+   "why": "location 'Ventura, California, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Product Management - NAM CitiConnect Files/ERP Integrations, Vice President",
+   "location": "New York, New York, United States",
+   "why": "location 'New York, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Intermediate Associate Graphics Specialist",
+   "location": "Getzville, New York, United States",
+   "why": "location 'Getzville, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Application Support Intermediate Analyst",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "FX Partnerships Senior Engineer (SVP)",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "FX Client Platforms - Senior Software Engineer (SVP)",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Audit Manager – AI Non-model Objects - Vice President",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Apps Support Intmd Analyst",
+   "location": "Santiago, Santiago Metropolitan, Chile",
+   "why": "location 'Santiago, Santiago Metropolitan, Chile' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Apps Support Intmd Analyst",
+   "location": "Santiago, Santiago Metropolitan, Chile",
+   "why": "location 'Santiago, Santiago Metropolitan, Chile' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Citi Flex Pay Marketing Strategy Lead",
+   "location": "Wilmington, Delaware, United States",
+   "why": "location 'Wilmington, Delaware, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Part- Time Teller (20 Hours), Fountain Valley Branch",
+   "location": "Fountain Valley, California, United States",
+   "why": "location 'Fountain Valley, California, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex Norte Distrito Monterrey Oriente Ejecutivo de cuenta Pyme Jr",
+   "location": "Monterrey, Nuevo León, Mexico",
+   "why": "location 'Monterrey, Nuevo León, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Personal Banker SAFE Act, San Fernando Valley Area, Officer",
+   "location": "Los Angeles, California, United States",
+   "why": "location 'Los Angeles, California, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Personal Banker SAFE Act, Bilingual English/Spanish Speaking Preferred, West Palm Beach Area, Officer",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Grants Analyst",
+   "location": "New York, New York, United States",
+   "why": "location 'New York, New York, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "AVP,  Learning Execution & Relationship Management",
+   "location": "Heredia, Provincia de Heredia, Costa Rica",
+   "why": "location 'Heredia, Provincia de Heredia, Costa Rica' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Security and Derivatives Associate Analyst",
+   "location": "Tampa, Florida, United States",
+   "why": "location 'Tampa, Florida, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Credit Portfolio Officer, Vice President",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Loan Document & Processor Intermediate Assoc Analyst",
+   "location": "Irving, Texas, United States",
+   "why": "location 'Irving, Texas, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Testing Intermediate Analyst",
+   "location": "Irving, Texas, United States",
+   "why": "location 'Irving, Texas, United States' not India"
+  },
+  {
    "company": "Barclays",
    "title": "Capital Engineer",
    "location": "Pune, India",
    "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Fraud Operations - Team Manager",
+   "location": "Pune, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Native iOS Engineer",
+   "location": "Northampton, United Kingdom; Knutsford, United Kingdom",
+   "why": "location 'Northampton, United Kingdom; Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Business Development Director",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Industry Director - Innovation Banking",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Head of Mid Corporate, North East",
+   "location": "Newcastle upon Tyne, United Kingdom",
+   "why": "location 'Newcastle upon Tyne, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Deposit & Liquidity Product Manager, VP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Data Scientist - AI in Operations",
+   "location": "Gurugram, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior AI Engineer - AI platform Eng",
+   "location": "Gurugram, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Experience Lead Designer - Barclaycard Payments – BPL",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Equity Research Biopharmaceuticals VP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
   },
   {
    "company": "Barclays",
@@ -961,6 +1602,18 @@
    "company": "Barclays",
    "title": "Controls Assurance - AVP",
    "location": "Chennai, India; Gurugram, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer – Mainframe AVP",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "KYC processing analyst",
+   "location": "Noida, India",
    "why": "excluded keyword"
   },
   {
@@ -997,6 +1650,18 @@
    "company": "Barclays",
    "title": "API Software Engineer - AVP",
    "location": "Bengaluru, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "KYC Processing Analyst",
+   "location": "Gurugram, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Network Engineering CORE",
+   "location": "Pune, India",
    "why": "excluded keyword"
   },
   {
@@ -1208,12 +1873,6 @@
    "title": "Investments Services Platforms, VP",
    "location": "Singapore, Singapore",
    "why": "location 'Singapore, Singapore' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "AWS Cloud Engineer – Development, Automation & AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -1787,12 +2446,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Specialist Customer Care - Intermediary Mortgage Expert",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
    "title": "2027 Operations Analyst Degree Apprenticeship Programme London",
    "location": "London, United Kingdom",
    "why": "location 'London, United Kingdom' not India"
@@ -1954,1242 +2607,6 @@
    "why": "location 'New York, United States' not India"
   },
   {
-   "company": "Barclays",
-   "title": "VP, Records, Privacy and AI Governance",
-   "location": "New York, United States; Whippany, United States",
-   "why": "location 'New York, United States; Whippany, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Engineering Tech Lead",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Architect - Barclaycard Payments, BPL",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Cash Sales Manager Financial Institutions - 12 months contract",
-   "location": "Dublin, Ireland",
-   "why": "location 'Dublin, Ireland' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Engineering Manager",
-   "location": "Knutsford, United Kingdom; Greater Manchester, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom; Greater Manchester, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Banking Analyst Summer Internship Program 2028 Houston",
-   "location": "Houston, United States",
-   "why": "location 'Houston, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Customer Service Advisor",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Portfolio Manager",
-   "location": "Mumbai, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
-   "title": "Workday Specialist VP",
-   "location": "Whippany, United States",
-   "why": "location 'Whippany, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Cash Management Sales DACH and Nordics",
-   "location": "Frankfurt am Main, Germany",
-   "why": "location 'Frankfurt am Main, Germany' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Internal Audit AVP - Treasury and Financial Risk",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Personal Banker",
-   "location": "Stafford, United Kingdom",
-   "why": "location 'Stafford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Customer Service - Personal Banker",
-   "location": "Sunderland, United Kingdom",
-   "why": "location 'Sunderland, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Business Banking Product and BUK Fraud & Scams VP",
-   "location": "Glasgow, United Kingdom; Greater Manchester, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom; Greater Manchester, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "System Designer - Corporate MEGA",
-   "location": "Northampton, United Kingdom",
-   "why": "location 'Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Bigdata Spark Developer",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Head of Equities Technology Data & Analytics Platforms",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Java Full stack Developer",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Officer, Equity Cash Middle Office",
-   "location": "Taipei, Taiwan, Taiwan",
-   "why": "location 'Taipei, Taiwan, Taiwan' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "커머셜디지털기업금융센터 RA",
-   "location": "Seoul, Seoul, South Korea",
-   "why": "location 'Seoul, Seoul, South Korea' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Cash and Trade Proc Analyst2 - C10 - CHENNAI",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "no role phrase"
-  },
-  {
-   "company": "Citi",
-   "title": "証券貸借ミドルオフィス マネージャー（VP）/ Securities Lending Middle Office Manager (VP)",
-   "location": "Chiyoda, Tokyo, Japan",
-   "why": "location 'Chiyoda, Tokyo, Japan' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Securities & Derivatives Analyst 2 - C10 - PUNE",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Securities & Derivatives Analyst 2 - C10 - PUNE",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Officer (Client Onboard Analyst 1 - C09)",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Securities & Derivatives Analyst 2 - C10",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Applications Development Sr Programmer Analyst AVP",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Fixed Income Application Support Senior Analyst (Assistant Vice President)",
-   "location": "Chiyoda, Tokyo, Japan",
-   "why": "location 'Chiyoda, Tokyo, Japan' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Python Developer - Commodities Index - Assistant Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Apigee API Platform Engineer",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Java Fullstack Developer",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Associate, Equity Trader, Markets",
-   "location": "Chiyoda, Tokyo, Japan",
-   "why": "location 'Chiyoda, Tokyo, Japan' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "BANAMEX Abogado Corporativo Jr.",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex Ejecutivo de Cta PYME en Distrito GDL Centro",
-   "location": "Guadalajara, Jalisco, Mexico",
-   "why": "location 'Guadalajara, Jalisco, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "BANAMEX Analista Centro de Comando",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "BANAMEX Ejecutivo de Operaciones Bancarias FIRA",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "BANAMEX Analista Soporte Técnico Centro de Comando",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Personal Banker SAFE Act, Bilingual English/Spanish Speaking Preferred, North Broward Area, Officer",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex - Investment Banking",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "In-Business Risk 1lod Sr. Lead",
-   "location": "Tampa, Florida, United States",
-   "why": "location 'Tampa, Florida, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "AVP, Wealth Relationship Manager - Calabasas",
-   "location": "Calabasas, California, United States",
-   "why": "location 'Calabasas, California, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "AVP, Wealth Relationship Manager - Los Angeles (University Park)",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Agentic Commerce & Digital Wallet Analytics, VP",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Quantitative Analyst - VP",
-   "location": "New York, New York, United States",
-   "why": "location 'New York, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Production Reliability Engineering Lead",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Lead Data Platform Engineer",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Analista de Operaciones de FX",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex Citigold Relationship Banker - CHIHUAHUA",
-   "location": "Chihuahua City, Chihuahua, Mexico",
-   "why": "location 'Chihuahua City, Chihuahua, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Head of Reliability",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Product Owner | Portal Banamex.com",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex Ejecutivo Pyme. Aguascalientes.",
-   "location": "Aguascalientes, Aguascalientes, Mexico",
-   "why": "location 'Aguascalientes, Aguascalientes, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "HR Systems Business Analyst - VP",
-   "location": "Belfast, Northern Ireland, United Kingdom",
-   "why": "location 'Belfast, Northern Ireland, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "HR Solutions: Systems Business Analyst - VP",
-   "location": "Heredia, Provincia de Heredia, Costa Rica",
-   "why": "location 'Heredia, Provincia de Heredia, Costa Rica' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Full Stack Developer",
-   "location": "Irving, Texas, United States",
-   "why": "location 'Irving, Texas, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "HR Systems Business Analyst - VP",
-   "location": "Heredia, Provincia de Heredia, Costa Rica",
-   "why": "location 'Heredia, Provincia de Heredia, Costa Rica' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Data Analytics Senior Analyst",
-   "location": "Irving, Texas, United States",
-   "why": "location 'Irving, Texas, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Engineering and Delivery Lead",
-   "location": "Mississauga, Ontario, Canada",
-   "why": "location 'Mississauga, Ontario, Canada' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Architectural and Engineering Lead",
-   "location": "Jersey City, New Jersey, United States",
-   "why": "location 'Jersey City, New Jersey, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Engineering and Delivery Lead",
-   "location": "Tampa, Florida, United States",
-   "why": "location 'Tampa, Florida, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Engineering and Delivery Lead",
-   "location": "Jersey City, New Jersey, United States",
-   "why": "location 'Jersey City, New Jersey, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Python Engineer",
-   "location": "Irving, Texas, United States",
-   "why": "location 'Irving, Texas, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "BANAMEX - UAT Operations Infrastructure Sr Manager",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Data Integrity Senior Analyst",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "The FX & Derivatives Senior Analyst (Backoffice)",
-   "location": "Bogotá, Bogota D.C., Colombia",
-   "why": "location 'Bogotá, Bogota D.C., Colombia' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "BANAMEX OPERADOR CAJERO (A) SAN JOSE DEL CABO",
-   "location": "San José del Cabo, Baja California Sur, Mexico",
-   "why": "location 'San José del Cabo, Baja California Sur, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Digital Channels Lead – Client-Facing Platforms",
-   "location": "Dallas, Texas, United States",
-   "why": "location 'Dallas, Texas, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Project Senior Analyst - Assistant Vice President",
-   "location": "Gurgaon, Haryana, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "AI Experience Design – Client Experience & AI Enablement",
-   "location": "Dallas, Texas, United States",
-   "why": "location 'Dallas, Texas, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Client Experience (CX) Innovation",
-   "location": "Dallas, Texas, United States",
-   "why": "location 'Dallas, Texas, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "BANAMEX // Distrito SLP // Banquero Integral // Suc 0178 Rioverde, SLP",
-   "location": "Rioverde, San Luis Potosí, Mexico",
-   "why": "location 'Rioverde, San Luis Potosí, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "BANAMEX Cajero Volante Distrito Izcalli",
-   "location": "Cuautitlán Izcalli, México, Mexico",
-   "why": "location 'Cuautitlán Izcalli, México, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Part-Time Universal Banker (20 Hours), Palm Beach Gardens Branch",
-   "location": "Palm Beach Gardens, Florida, United States",
-   "why": "location 'Palm Beach Gardens, Florida, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex Ejecutivo Pyme JR Aeropuerto",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Head Universal Banker, Broadway & Marcy Branch",
-   "location": "New York, New York, United States",
-   "why": "location 'New York, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Part-Time Universal Banker (20 Hours), Canoga Park Branch",
-   "location": "Los Angeles, California, United States",
-   "why": "location 'Los Angeles, California, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Part-Time Universal Banker (20 Hours), Bilingual English/Spanish Speaking Preferred, Miramar Branch",
-   "location": "Miramar, Florida, United States",
-   "why": "location 'Miramar, Florida, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Vice President – Eligible Collateral Schedule Negotiator – Markets Operations",
-   "location": "Belfast, Northern Ireland, United Kingdom",
-   "why": "location 'Belfast, Northern Ireland, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Asset Servicing - Client Service Senior Analyst",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Credit Portfolio Officer, Vice President",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "AI Developer/ AI Engineer",
-   "location": "Irving, Texas, United States",
-   "why": "location 'Irving, Texas, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "AI Developer/ AI Engineer",
-   "location": "Irving, Texas, United States",
-   "why": "location 'Irving, Texas, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Part-Time Universal Banker (20 Hours), Steinway Street Branch",
-   "location": "New York, New York, United States",
-   "why": "location 'New York, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "AI Senior Auditor I",
-   "location": "Mississauga, Ontario, Canada",
-   "why": "location 'Mississauga, Ontario, Canada' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "AI Audit Manager I",
-   "location": "Mississauga, Ontario, Canada",
-   "why": "location 'Mississauga, Ontario, Canada' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Early Careers Program Management Senior Analyst",
-   "location": "Tampa, Florida, United States",
-   "why": "location 'Tampa, Florida, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Equities & Multi Asset Group Structuring Business Manager, Vice President",
-   "location": "Belfast, Northern Ireland, United Kingdom",
-   "why": "location 'Belfast, Northern Ireland, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Data Senior Business Analyst - Lending Domain",
-   "location": "Tampa, Florida, United States",
-   "why": "location 'Tampa, Florida, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Ops Sup Sr Analyst - C12 - CHENNAI",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Application Support Engineer",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Application Support Engineer",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Application Support Engineer",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Java Full Stack Engineer - Assistant Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "HR Systems Business Analyst - VP",
-   "location": "Heredia, Provincia de Heredia, Costa Rica",
-   "why": "location 'Heredia, Provincia de Heredia, Costa Rica' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Securities & Derivatives Analyst",
-   "location": "Prague, Hlavní město Praha, Czechia",
-   "why": "location 'Prague, Hlavní město Praha, Czechia' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Non-Financial Regulatory Reporting Sr Manager - C13 - BOGOTA",
-   "location": "Bogotá, Bogota D.C., Colombia",
-   "why": "location 'Bogotá, Bogota D.C., Colombia' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Credit Risk Senior Analyst, Assistant Vice President",
-   "location": "Mumbai, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Credit Officer, Commercial Lending — Vice President",
-   "location": "Mumbai, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Commercial Lending Management Credit Underwriting - SVP",
-   "location": "Mumbai, Maharashtra, India",
-   "why": "no role phrase"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Credit Officer, Commercial Lending — Vice President",
-   "location": "Mumbai, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Executive Assistant",
-   "location": "Zurich, Canton of Zurich, Switzerland",
-   "why": "location 'Zurich, Canton of Zurich, Switzerland' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Fixed Income eTrading Rates Distribution Java Developer",
-   "location": "Paris, Île-de-France Region, France",
-   "why": "location 'Paris, Île-de-France Region, France' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "MT&F In-Business Market Risk Analyst",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Java Developer",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Fullstack Java Developer- Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Custody Product Management - Vice President",
-   "location": "Bangkok, Bangkok, Thailand",
-   "why": "location 'Bangkok, Bangkok, Thailand' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Technology Lead Business Analyst - Vice President",
-   "location": "Belfast, Northern Ireland, United Kingdom",
-   "why": "location 'Belfast, Northern Ireland, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Systematic Credit Trader",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Officer, Fund Accounting Senior Supervisor",
-   "location": "Kuala Lumpur, Kuala Lumpur, Malaysia",
-   "why": "location 'Kuala Lumpur, Kuala Lumpur, Malaysia' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Officer, Fund Accounting Analyst 2",
-   "location": "Kuala Lumpur, Kuala Lumpur, Malaysia",
-   "why": "location 'Kuala Lumpur, Kuala Lumpur, Malaysia' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Client Associate",
-   "location": "Geneva, Canton of Geneva, Switzerland",
-   "why": "location 'Geneva, Canton of Geneva, Switzerland' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Lead Java Developer- Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Lead Java Developer- Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Quality Assurance and User Acceptance Testing Analyst",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Software Engineer (Equities Market Making) - Vice President",
-   "location": "Singapore, Singapore, Singapore",
-   "why": "location 'Singapore, Singapore, Singapore' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Technology - Application Development, Placement Analyst, Belfast 2027",
-   "location": "Belfast, Northern Ireland, United Kingdom",
-   "why": "location 'Belfast, Northern Ireland, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "XVA Trader, Cross Asset",
-   "location": "Paris, Île-de-France Region, France",
-   "why": "location 'Paris, Île-de-France Region, France' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "XVA Trader, Cross Asset",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Risk Management Reporting Analyst, AVP (Hybrid)",
-   "location": "Mumbai, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Payments Product Manager, Vice President - SHANGHAI",
-   "location": "Shanghai, Shanghai Municipality, China",
-   "why": "location 'Shanghai, Shanghai Municipality, China' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "다국적기업본부 RA",
-   "location": "Seoul, Seoul, South Korea",
-   "why": "location 'Seoul, Seoul, South Korea' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Fraud Operations Senior Supervisor",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Officer, Securities & Derivatives Analyst 2",
-   "location": "Sydney, New South Wales, Australia",
-   "why": "location 'Sydney, New South Wales, Australia' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Data Quality Engineering & Automation  - Director",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Citigold Propositions Lead (Assistant Vice President)",
-   "location": "Singapore, Singapore, Singapore",
-   "why": "location 'Singapore, Singapore, Singapore' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Applications Development Sr Programmer Analyst - Assistant Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Java, Spring Boot and AI Developer",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Vice President (C13) – Olympus Data Modelling Lead",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Software Engineering Lead - Core Java and Equities Tech (Vice President)",
-   "location": "Sydney, New South Wales, Australia",
-   "why": "location 'Sydney, New South Wales, Australia' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Inbound Customer Service Representative - Contact Center",
-   "location": "Kowloon, Kowloon City, Hong Kong SAR",
-   "why": "location 'Kowloon, Kowloon City, Hong Kong SAR' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Java Technical Lead - Vice President",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Workforce Cap Intermed Analyst - C11 - CIUDAD DE MEXICO",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Auditor I",
-   "location": "Mississauga, Ontario, Canada",
-   "why": "location 'Mississauga, Ontario, Canada' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Analista de liquidaciones y Money Market y fondeos de Cuentas Nostro",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "BANAMEX - Analista Senior de Soluciones IA",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "BANAMEX- Analista de Soluciones IA",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "BANAMEX- Sr Manager Soluciones IA",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Baname Analista de Análisis y Planeación - PyME",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banquero de Relación Empresarial - Middle Market- NAUCALPAN",
-   "location": "Naucalpan, México, Mexico",
-   "why": "location 'Naucalpan, México, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex - Asociado de Crédito de Gobierno CIB",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex: Machine Learning",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Part- Time Universal Banker, Garden Western Branch",
-   "location": "Gardena, California, United States",
-   "why": "location 'Gardena, California, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex MD Financiamiento Estructurado",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Applications Support Senior Analyst Assistant Vice President",
-   "location": "Santiago, Santiago Metropolitan, Chile",
-   "why": "location 'Santiago, Santiago Metropolitan, Chile' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Low-Latency C++ / FPGA Systems Engineer",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Securities and Derivatives Intermediate Analyst",
-   "location": "Belfast, Northern Ireland, United Kingdom",
-   "why": "location 'Belfast, Northern Ireland, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Applications Support Analyst - Global Regulatory - C12",
-   "location": "Mississauga, Ontario, Canada",
-   "why": "location 'Mississauga, Ontario, Canada' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "IT Quality Senior Analyst",
-   "location": "Irving, Texas, United States",
-   "why": "location 'Irving, Texas, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Livestream Event Technician",
-   "location": "New York, New York, United States",
-   "why": "location 'New York, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Credit Maint Analyst - C09 - ESTADO DE MEXICO",
-   "location": "Metepec, México, Mexico",
-   "why": "location 'Metepec, México, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "NAM Transformation Lead - Client Success Management, Vice President",
-   "location": "New York, New York, United States",
-   "why": "location 'New York, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex  Cajero - Manzanillo",
-   "location": "Manzanillo, Colima, Mexico",
-   "why": "location 'Manzanillo, Colima, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex - Banquero Estructuración y Ejecución Banca de Gobierno CIB",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Issue Management & Quality Assurance Group Manager - Senior Vice President",
-   "location": "Mississauga, Ontario, Canada",
-   "why": "location 'Mississauga, Ontario, Canada' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex Ejecutivo de Cuenta Pyme Jr Tecamachalco",
-   "location": "Tecamachalco, Puebla, Mexico",
-   "why": "location 'Tecamachalco, Puebla, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Universal Banker Part-Time (20 Hours) - LaGuardia Place Branch",
-   "location": "New York, New York, United States",
-   "why": "location 'New York, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Head Universal Banker - Vienna Branch",
-   "location": "Vienna, Virginia, United States",
-   "why": "location 'Vienna, Virginia, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "AVP FX Middle Office",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "VP FX Middle Office",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Lead AI & Automation Engineer (MCP & Agentic Systems)",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "FX Middle Office Intermediate Analyst",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Head Universal Banker, Bilingual English/Spanish Speaking Preferred, Ventura County Center Branch",
-   "location": "Ventura, California, United States",
-   "why": "location 'Ventura, California, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Product Management - NAM CitiConnect Files/ERP Integrations, Vice President",
-   "location": "New York, New York, United States",
-   "why": "location 'New York, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Intermediate Associate Graphics Specialist",
-   "location": "Getzville, New York, United States",
-   "why": "location 'Getzville, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Application Support Intermediate Analyst",
-   "location": "Mississauga, Ontario, Canada",
-   "why": "location 'Mississauga, Ontario, Canada' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "FX Partnerships Senior Engineer (SVP)",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "FX Client Platforms - Senior Software Engineer (SVP)",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Audit Manager – AI Non-model Objects - Vice President",
-   "location": "Mississauga, Ontario, Canada",
-   "why": "location 'Mississauga, Ontario, Canada' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Apps Support Intmd Analyst",
-   "location": "Santiago, Santiago Metropolitan, Chile",
-   "why": "location 'Santiago, Santiago Metropolitan, Chile' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Apps Support Intmd Analyst",
-   "location": "Santiago, Santiago Metropolitan, Chile",
-   "why": "location 'Santiago, Santiago Metropolitan, Chile' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Citi Flex Pay Marketing Strategy Lead",
-   "location": "Wilmington, Delaware, United States",
-   "why": "location 'Wilmington, Delaware, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Part- Time Teller (20 Hours), Fountain Valley Branch",
-   "location": "Fountain Valley, California, United States",
-   "why": "location 'Fountain Valley, California, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex Norte Distrito Monterrey Oriente Ejecutivo de cuenta Pyme Jr",
-   "location": "Monterrey, Nuevo León, Mexico",
-   "why": "location 'Monterrey, Nuevo León, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Personal Banker SAFE Act, San Fernando Valley Area, Officer",
-   "location": "Los Angeles, California, United States",
-   "why": "location 'Los Angeles, California, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Personal Banker SAFE Act, Bilingual English/Spanish Speaking Preferred, West Palm Beach Area, Officer",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Grants Analyst",
-   "location": "New York, New York, United States",
-   "why": "location 'New York, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "AVP,  Learning Execution & Relationship Management",
-   "location": "Heredia, Provincia de Heredia, Costa Rica",
-   "why": "location 'Heredia, Provincia de Heredia, Costa Rica' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Security and Derivatives Associate Analyst",
-   "location": "Tampa, Florida, United States",
-   "why": "location 'Tampa, Florida, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Credit Portfolio Officer, Vice President",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Loan Document & Processor Intermediate Assoc Analyst",
-   "location": "Irving, Texas, United States",
-   "why": "location 'Irving, Texas, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Testing Intermediate Analyst",
-   "location": "Irving, Texas, United States",
-   "why": "location 'Irving, Texas, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Testing Intermediate Analyst",
-   "location": "Irving, Texas, United States",
-   "why": "location 'Irving, Texas, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Application Support Analyst",
-   "location": "Mississauga, Ontario, Canada",
-   "why": "location 'Mississauga, Ontario, Canada' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Markets Data Risk Senior Lead Analyst - SVP",
-   "location": "Mississauga, Ontario, Canada",
-   "why": "location 'Mississauga, Ontario, Canada' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Applications Support/ DevOps Engineer - Assistant Vice President",
-   "location": "New Castle, Delaware, United States",
-   "why": "location 'New Castle, Delaware, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Specialized Analytics Sr. Lead, SVP - Citi Commerce Audience Analytics and Targeting",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Programador JR y Analista de Datos",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Java Developer - Officer",
-   "location": "Jersey City, New Jersey, United States",
-   "why": "location 'Jersey City, New Jersey, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Project Management Lead, Vice President",
-   "location": "Getzville, New York, United States",
-   "why": "location 'Getzville, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Markets Treasury and Financing Lead Analyst",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "SVP, Financial Regulatory Rules Interpretation Sr. Technical Lead Analyst - C14",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Head of Audit for Citibank Congo, Vice President",
-   "location": "Kinshasa, Kinshasa City, DR Congo",
-   "why": "location 'Kinshasa, Kinshasa City, DR Congo' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Java Development Lead",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Java Backend Developer",
-   "location": "Jacksonville, Florida, United States",
-   "why": "location 'Jacksonville, Florida, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Part-Time Universal Banker (20 Hours), Silverado Ranch",
-   "location": "Las Vegas, Nevada, United States",
-   "why": "location 'Las Vegas, Nevada, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Head of KYC Technical Architecture - Director",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Cards Client Executive (Cards CE) Canada - C13 - TORONTO",
-   "location": "Toronto, Ontario, Canada",
-   "why": "location 'Toronto, Ontario, Canada' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Digital Marketing & Analytics Senior Analyst",
-   "location": "Miami, Florida, United States",
-   "why": "location 'Miami, Florida, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Markets – Sales and Trading, Internship, São Paulo - Brazil, 2027",
-   "location": "São Paulo, São Paulo, Brazil",
-   "why": "location 'São Paulo, São Paulo, Brazil' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Operational Center Analyst - Citi Security & Investigative Services",
-   "location": "Budapest, Budapest, Hungary",
-   "why": "location 'Budapest, Budapest, Hungary' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Early Career Program Manager - Assistant Vice President",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Citi",
-   "title": "EMEA Electronic Trading Technology Lead",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Java Developer",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Global Payments Modernisation Product Manager – Domestic Rails (Senior Vice President)",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "M&A Sr. Group Manager - Director",
-   "location": "New York, New York, United States",
-   "why": "location 'New York, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Application Support Analyst - Production Support - Assistant Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Application Support Analyst - Production Support - Assistant Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
    "company": "Macquarie",
    "title": "Macquarie Group Home Page",
    "location": "",
@@ -3233,6 +2650,12 @@
   },
   {
    "company": "Macquarie",
+   "title": "Director, Product Specialist - Credit Product Development",
+   "location": "",
+   "why": "location '' not India"
+  },
+  {
+   "company": "Macquarie",
    "title": "Senior Full Stack Software Engineer - Data Services",
    "location": "",
    "why": "location '' not India"
@@ -3245,6 +2668,12 @@
   },
   {
    "company": "Macquarie",
+   "title": "2027 People and Culture Summer Internship Program",
+   "location": "",
+   "why": "location '' not India"
+  },
+  {
+   "company": "Macquarie",
    "title": "Expression of Interest | Banking and Financial Services Risk",
    "location": "",
    "why": "location '' not India"
@@ -3252,18 +2681,6 @@
   {
    "company": "Macquarie",
    "title": "Assistant Manager | Fund Accounting",
-   "location": "",
-   "why": "location '' not India"
-  },
-  {
-   "company": "Macquarie",
-   "title": "Assistant Manager | Fund Accounting",
-   "location": "",
-   "why": "location '' not India"
-  },
-  {
-   "company": "Macquarie",
-   "title": "Senior Associate - ESG Equity Research",
    "location": "",
    "why": "location '' not India"
   },
@@ -3284,6 +2701,24 @@
    "title": "Benefits and wellbeing",
    "location": "",
    "why": "location '' not India"
+  },
+  {
+   "company": "Macquarie",
+   "title": "Recruitment process",
+   "location": "",
+   "why": "location '' not India"
+  },
+  {
+   "company": "Macquarie",
+   "title": "Careers privacy policy",
+   "location": "",
+   "why": "location '' not India"
+  },
+  {
+   "company": "BlackRock",
+   "title": "Application Engineer, Associate Edinburgh, Scotland",
+   "location": "Edinburgh, Scotland",
+   "why": "location 'Edinburgh, Scotland' not India"
   }
  ]
 }
