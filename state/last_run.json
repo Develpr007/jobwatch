@@ -1,5 +1,5 @@
 {
- "when": "2026-12-24 11:40 IST",
+ "when": "2026-12-24 19:27 IST",
  "sources_ok": 497,
  "sources_failed": [
   [
@@ -11,16 +11,20 @@
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
-   "Alvarez & Marsal India",
-   "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
-  ],
-  [
    "PwC India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
    "Accenture India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
+  ],
+  [
+   "Alvarez & Marsal India",
+   "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
+  ],
+  [
+   "Expedia Group",
+   "RuntimeError: html 403 for https://careers.expediagroup.com/jobs/?location=India"
   ],
   [
    "Ameriprise Financial India",
@@ -63,16 +67,20 @@
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.yes.bank.in/about-us/careers\", waiting until \"commit\"\n"
   ],
   [
-   "Niva Bupa",
-   "RuntimeError: Page.goto: net::ERR_TIMED_OUT at https://www.nivabupa.com/careers.html\nCall log:\n  - navigating to \"https://www.nivabupa.com/careers.html\", waiting until \"commi"
+   "Bandhan Bank",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://bandhanbank.com/careers\", waiting until \"commit\"\n"
+  ],
+  [
+   "HDFC AMC",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://zingnext.zinghr.com/portal/embed/career-website?CareerClientKey=AHJ12-BAJCV-BAHAQ\", wa"
   ],
   [
    "NSDL",
    "RuntimeError: Page.goto: net::ERR_CONNECTION_RESET at https://nsdl.co.in/about/careers.php\nCall log:\n  - navigating to \"https://nsdl.co.in/about/careers.php\", waiting until \""
   ],
   [
-   "NSE (National Stock Exchange)",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.nseindia.com/careers-at-nse/jobs\", waiting until \"commit\"\n"
+   "HyperVerge",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hyperverge.co/careers/#jobOpenings\", waiting until \"commit\"\n"
   ],
   [
    "Bounce",
@@ -83,20 +91,12 @@
    "RuntimeError: Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://careers.bizongo.com/\nCall log:\n  - navigating to \"https://careers.bizongo.com/\", waiting until \"commit\"\n"
   ],
   [
-   "Rivigo",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://rivigo.com/careers\", waiting until \"commit\"\n"
-  ],
-  [
    "Country Delight",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.countrydelight.in/\nCall log:\n  - navigating to \"https://careers.countrydelight.in/\", waiting until \"com"
   ],
   [
    "AB InBev GCC Bengaluru",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.ab-inbev.com/\nCall log:\n  - navigating to \"https://careers.ab-inbev.com/\", waiting until \"commit\"\n"
-  ],
-  [
-   "Maersk India (GSC)",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.maersk.com/careers/vacancies\", waiting until \"commit\"\n"
   ],
   [
    "GEP Worldwide",
@@ -128,71 +128,77 @@
   "Fitch Group",
   "Bank of America",
   "BNP Paribas",
-  "KPMG India",
+  "NatWest Group",
   "LatentView Analytics",
+  "KPMG India",
   "ZS Associates",
   "Myntra",
   "Zepto",
   "Zomato / Blinkit / Hyperpure / District (Eternal)",
-  "Flipkart",
   "Nykaa",
+  "Flipkart",
   "Swiggy",
   "Zerodha",
   "Navi",
-  "Ola",
   "Dream11 (Dream Sports)",
+  "Ola",
   "Cars24",
   "Delhivery",
   "Tata 1mg",
   "PhysicsWallah",
   "Nestle India",
+  "Bajaj Finserv",
   "Grant Thornton Bharat",
   "Sattva Consulting",
   "Cartesian Consulting",
-  "Bajaj Finserv",
+  "Everest Group",
   "Accordion (Merilytics)",
   "MathCo",
-  "Hexaware",
   "Infosys",
   "Reliance Industries",
   "Tata Motors",
   "Marico",
   "TVS Motor",
+  "Dabur",
   "Godrej Consumer Products",
   "Emami",
   "Britannia",
-  "Dabur",
   "Schneider Electric India",
-  "Levi Strauss India",
   "Credit Agricole CIB",
+  "Levi Strauss India",
   "FactSet",
+  "Acuity Analytics (Acuity Knowledge Partners)",
   "ICICI Bank",
-  "Setu",
   "Pine Labs",
+  "Setu",
   "Slice",
-  "Acko",
   "INDmoney",
+  "Acko",
+  "Go Digit Insurance",
   "Pepperfry",
   "BigBasket",
+  "Rapido",
   "Porter",
-  "XpressBees",
-  "ixigo",
   "Games24x7",
+  "ixigo",
+  "XpressBees",
   "MPL",
   "Dailyhunt (VerSe)",
   "Practo",
   "PharmEasy",
   "Housing.com",
+  "HealthifyMe",
+  "Infra.Market",
   "Moglix",
   "OfBusiness",
-  "Infra.Market",
+  "Unacademy",
   "Ather Energy",
   "RBL Bank",
-  "AU Small Finance Bank",
   "IndusInd Bank",
+  "AU Small Finance Bank",
   "L&T Finance",
-  "Cholamandalam Investment & Finance",
   "Poonawalla Fincorp",
+  "Cholamandalam Investment & Finance",
   "HDFC Life",
   "ICICI Prudential Life",
   "SBI Life",
@@ -201,31 +207,39 @@
   "ICICI Lombard",
   "HDFC ERGO",
   "Axis Max Life Insurance",
+  "Niva Bupa",
   "Care Health Insurance",
   "Star Health",
   "Tata Asset Management",
-  "HDFC AMC",
   "SBI Funds Management",
-  "Nippon Life India Asset Management",
   "ICICI Prudential AMC",
-  "Kotak Mahindra AMC",
+  "Nippon Life India Asset Management",
   "Mirae Asset India",
+  "IIFL Finance",
   "ICICI Securities",
+  "Kotak Mahindra AMC",
+  "NSE (National Stock Exchange)",
   "BSE",
   "CDSL",
   "BharatPe",
   "smallcase",
   "Dhan (Raise Securities)",
   "Uni Cards",
+  "Money View",
   "Kissht",
+  "M2P Fintech",
   "IDfy",
-  "WebEngage",
   "CleverTap",
+  "Darwinbox",
   "Unicommerce",
+  "LeadSquared",
   "Zluri",
-  "Rocketlane",
+  "Capillary Technologies",
   "Atlan",
+  "Rocketlane",
   "Haptik",
+  "Spinny",
+  "CarDekho (GirnarSoft)",
   "CarTrade Tech",
   "Info Edge (Naukri/99acres)",
   "Square Yards",
@@ -240,10 +254,10 @@
   "Log9 Materials",
   "Ninjacart",
   "Shadowfax",
-  "Fleetx",
-  "Locus",
-  "FarEye",
   "Pando",
+  "Locus",
+  "Fleetx",
+  "FarEye",
   "Loadshare",
   "Snapdeal",
   "DeHaat",
@@ -259,18 +273,19 @@
   "Mordor Intelligence",
   "MarketsandMarkets",
   "GlobalData India",
-  "Infogain",
   "HGS (Hinduja Global Solutions)",
+  "Infogain",
   "Gallagher India (GCC)",
   "Kroll India",
   "Nexdigm",
   "Lumenore",
   "Cognitio Analytics",
+  "Landmark Group India (Lifestyle/Max)",
   "Decathlon India",
   "The Souled Store",
   "Haldiram's",
-  "Pernod Ricard India",
   "Wakefit",
+  "Pernod Ricard India",
   "Jubilant FoodWorks",
   "Zydus Wellness",
   "Pidilite",
@@ -278,1127 +293,112 @@
   "LG Electronics India",
   "Godrej & Boyce (Godrej Enterprises)",
   "Escorts Kubota",
+  "MG Motor India",
+  "Ashok Leyland",
   "Vedanta",
   "JSW Group",
   "Allcargo"
  ],
- "relevant_open": 1007,
+ "relevant_open": 998,
  "new": [
   {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460841033/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b5a5d9c428887c19"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460841033/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b5a5d9c428887c19"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460838433/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3f26ed778ecdfff4"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460838433/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3f26ed778ecdfff4"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460845233/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7e658ad7486332c5"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460845233/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7e658ad7486332c5"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460842133/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6be7bd91801cd674"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460842133/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6be7bd91801cd674"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460840233/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0a5f36596c39241d"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460840233/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0a5f36596c39241d"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460835933/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "36e4a6faf89e40ef"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460835933/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "36e4a6faf89e40ef"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460844933/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e0ca9b3b2d184454"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460844933/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e0ca9b3b2d184454"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460837833/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b9eea390577f8dca"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460837833/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b9eea390577f8dca"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460843733/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0b0193dbecc4179d"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460843733/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0b0193dbecc4179d"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460839333/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "1348e9fbc9adf6db"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460839333/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "1348e9fbc9adf6db"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460843433/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "26c1fc60044291de"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460843433/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "26c1fc60044291de"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460843933/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "5d856afd4d4504b0"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460843933/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "5d856afd4d4504b0"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460844433/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3e514c0dd7de83ed"
-  },
-  {
-   "company": "EY India",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460844433/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3e514c0dd7de83ed"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469186933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "54f7a6e20153d0ba"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469186933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "54f7a6e20153d0ba"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469187533/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "d2ee7780466214d2"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469187533/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "d2ee7780466214d2"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469188733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "28071a22e87c677d"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469188733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "28071a22e87c677d"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469188433/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "cb83adad8c595713"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469188433/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "cb83adad8c595713"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469187933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f5ed0ed05bd44933"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469187933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f5ed0ed05bd44933"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469188233/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "4b2c8cfac5bc6c0a"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469188233/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "4b2c8cfac5bc6c0a"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469198733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "42025dc1f538b4cb"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469198733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "42025dc1f538b4cb"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199033/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "32d1e25cdc5575ef"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199033/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "32d1e25cdc5575ef"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469198833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9409519b0e645fe6"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469198833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9409519b0e645fe6"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199133/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "8e6fef25fef83550"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199133/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "8e6fef25fef83550"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469200133/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b3e7d043430dcded"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469200133/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b3e7d043430dcded"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "414675df3374e14f"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "414675df3374e14f"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "cd61076d5b332059"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "cd61076d5b332059"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "03f2e59fb7d3f5c1"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "03f2e59fb7d3f5c1"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "cf7b42e358b88d6e"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "cf7b42e358b88d6e"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469190933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7b3b9edda852c993"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469190933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7b3b9edda852c993"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469195633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "48438543354bc7f2"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469195633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "48438543354bc7f2"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469198433/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9aa4a0af101d28de"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469198433/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9aa4a0af101d28de"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469190633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7d39de5b68d08da6"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469190633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7d39de5b68d08da6"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469190333/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "a6a35b20fa2ac29b"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469190333/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "a6a35b20fa2ac29b"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469200433/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7fd2facb7379fef8"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469200433/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7fd2facb7379fef8"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469200733/",
-   "location": "Gurugram, HR, IN, 122003",
+   "company": "Citi",
+   "title": "Cash and Trade Proc Analyst 1 - C09 - MUMBAI",
+   "url": "https://jobs.citi.com/job/mumbai/cash-and-trade-proc-analyst-1-c09-mumbai/287/104998493904",
+   "location": "Mumbai, Maharashtra, India",
    "posted": "",
-   "source": "successfactors",
+   "source": "radancy",
    "extra": {
-    "category": "Consulting & Analytics",
+    "category": "Banks & FS",
     "found": "2026-12-24",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "afc615a5e3d06e89"
+   "key": "3e93aa276216103c"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469200733/",
-   "location": "Gurugram, HR, IN, 122003",
+   "company": "Citi",
+   "title": "Securities & Derivatives Analyst 1 - C09 - PUNE",
+   "url": "https://jobs.citi.com/job/pune/securities-and-derivatives-analyst-1-c09-pune/287/104998492800",
+   "location": "Pune, Maharashtra, India",
    "posted": "",
-   "source": "successfactors",
+   "source": "radancy",
    "extra": {
-    "category": "Consulting & Analytics",
+    "category": "Banks & FS",
     "found": "2026-12-24",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "afc615a5e3d06e89"
+   "key": "59978058454a2e3c"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469201733/",
-   "location": "Gurugram, HR, IN, 122003",
+   "company": "Citi",
+   "title": "Ops Sup Analyst 1 - C09 - PUNE",
+   "url": "https://jobs.citi.com/job/pune/ops-sup-analyst-1-c09-pune/287/104998492544",
+   "location": "Pune, Maharashtra, India",
    "posted": "",
-   "source": "successfactors",
+   "source": "radancy",
    "extra": {
-    "category": "Consulting & Analytics",
+    "category": "Banks & FS",
     "found": "2026-12-24",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "e65ddba76c6ce042"
+   "key": "c5795bc5320333e5"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469201733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
+   "company": "American Express",
+   "title": "Apprentice",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018398",
+   "location": "Gurugram, HR, India",
+   "posted": "2026-12-24",
+   "source": "oracle",
    "extra": {
-    "category": "Consulting & Analytics",
+    "id": "26018398",
+    "category": "Banks & FS",
     "found": "2026-12-24",
-    "posted": "",
+    "posted": "2026-12-24",
     "verdict": "fresher-friendly"
    },
-   "key": "e65ddba76c6ce042"
+   "key": "3a346cc4753b3240"
   },
   {
-   "company": "EY India",
-   "title": "HRBP- Talent consultant- Kochi, Supervising Associate",
-   "url": "https://careers.ey.com/ey/job/Kochi-HRBP-Talent-consultant-Kochi%2C-Supervising-Associate-KL-682313/1469200233/",
-   "location": "Kochi, KL, IN, 682313",
-   "posted": "",
-   "source": "successfactors",
+   "company": "American Express",
+   "title": "Financial Analyst",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018405",
+   "location": "Gurugram, HR, India",
+   "posted": "2026-12-24",
+   "source": "oracle",
    "extra": {
-    "category": "Consulting & Analytics",
+    "id": "26018405",
+    "category": "Banks & FS",
     "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "posted": "2026-12-24",
+    "verdict": ""
    },
-   "key": "1d18f06d8ee875d5"
+   "key": "191e978009eaac6a"
   },
   {
-   "company": "EY India",
-   "title": "HRBP- Talent consultant- Kochi, Supervising Associate",
-   "url": "https://careers.ey.com/ey/job/Kochi-HRBP-Talent-consultant-Kochi%2C-Supervising-Associate-KL-682313/1469200233/",
-   "location": "Kochi, KL, IN, 682313",
-   "posted": "",
-   "source": "successfactors",
+   "company": "American Express",
+   "title": "Analyst-Control Management",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018510",
+   "location": "Gurugram, HR, India",
+   "posted": "2026-12-24",
+   "source": "oracle",
    "extra": {
-    "category": "Consulting & Analytics",
+    "id": "26018510",
+    "category": "Banks & FS",
     "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "posted": "2026-12-24",
+    "verdict": "no experience stated"
    },
-   "key": "1d18f06d8ee875d5"
+   "key": "1304965cca29ad7e"
   },
   {
    "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202033/",
-   "location": "Gurugram, HR, IN, 122003",
+   "title": "Analyst - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Ahmedabad",
+   "url": "https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Ahmedabad-GJ-380059/1469232333/",
+   "location": "Ahmedabad, GJ, IN, 380059",
    "posted": "",
    "source": "successfactors",
    "extra": {
@@ -1407,13 +407,13 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "76b3a03acdeda179"
+   "key": "084d41fe4eae54c8"
   },
   {
    "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202033/",
-   "location": "Gurugram, HR, IN, 122003",
+   "title": "Analyst - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Ahmedabad",
+   "url": "https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Ahmedabad-GJ-380059/1469232333/",
+   "location": "Ahmedabad, GJ, IN, 380059",
    "posted": "",
    "source": "successfactors",
    "extra": {
@@ -1422,13 +422,13 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "76b3a03acdeda179"
+   "key": "084d41fe4eae54c8"
   },
   {
    "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469201633/",
-   "location": "Gurugram, HR, IN, 122003",
+   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - RISK - PROCESS & CONTROLS - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1469217233/",
+   "location": "Mumbai, MH, IN, 400028",
    "posted": "",
    "source": "successfactors",
    "extra": {
@@ -1437,13 +437,13 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "d5241a2bf3d0e4cd"
+   "key": "fb9fb53044406acb"
   },
   {
    "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469201633/",
-   "location": "Gurugram, HR, IN, 122003",
+   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - RISK - PROCESS & CONTROLS - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1469217233/",
+   "location": "Mumbai, MH, IN, 400028",
    "posted": "",
    "source": "successfactors",
    "extra": {
@@ -1452,12 +452,12 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "d5241a2bf3d0e4cd"
+   "key": "fb9fb53044406acb"
   },
   {
    "company": "EY India",
    "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469204433/",
+   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469206233/",
    "location": "New Delhi, National Capital Territory, IN, 110037",
    "posted": "",
    "source": "successfactors",
@@ -1467,12 +467,12 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "dab208cb4a85fd87"
+   "key": "9e0d68681438bac9"
   },
   {
    "company": "EY India",
    "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469204433/",
+   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469206233/",
    "location": "New Delhi, National Capital Territory, IN, 110037",
    "posted": "",
    "source": "successfactors",
@@ -1482,12 +482,12 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "dab208cb4a85fd87"
+   "key": "9e0d68681438bac9"
   },
   {
    "company": "EY India",
    "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469205133/",
+   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469207133/",
    "location": "New Delhi, National Capital Territory, IN, 110037",
    "posted": "",
    "source": "successfactors",
@@ -1497,12 +497,12 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "3ebb6d96cec01fdc"
+   "key": "810addc9bfab2b3b"
   },
   {
    "company": "EY India",
    "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469205133/",
+   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469207133/",
    "location": "New Delhi, National Capital Territory, IN, 110037",
    "posted": "",
    "source": "successfactors",
@@ -1512,1123 +512,125 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "3ebb6d96cec01fdc"
+   "key": "810addc9bfab2b3b"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202233/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
+   "company": "EXL Service",
+   "title": "Analyst",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23127",
+   "location": "Haryana, India",
+   "posted": "2026-12-24",
+   "source": "oracle",
    "extra": {
+    "id": "23127",
     "category": "Consulting & Analytics",
     "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "posted": "2026-12-24",
+    "verdict": "no experience stated"
    },
-   "key": "4d66f27f6a00cfe9"
+   "key": "bd1d1ee1237880fe"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202233/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Genpact",
+   "title": "Interns",
+   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10043030",
+   "location": "1401-G-India: JLN Marg, STPI, Jaipur",
+   "posted": "Posted Today",
+   "source": "workday",
    "extra": {
+    "externalPath": "/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10043030",
     "category": "Consulting & Analytics",
     "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "posted": "2026-12-24",
+    "verdict": "no experience stated"
    },
-   "key": "4d66f27f6a00cfe9"
+   "key": "cc420599f9e3ffd0"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Genpact",
+   "title": "Analyst, Intelligent Data Management 5A",
+   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Analyst--Intelligent-Data-Management-5A_JR10042983",
+   "location": "1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon",
+   "posted": "Posted Today",
+   "source": "workday",
    "extra": {
+    "externalPath": "/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Analyst--Intelligent-Data-Management-5A_JR10042983",
     "category": "Consulting & Analytics",
     "found": "2026-12-24",
-    "posted": "",
+    "posted": "2026-12-24",
     "verdict": "fresher-friendly"
    },
-   "key": "f277256d7e2d329f"
+   "key": "2545b183754760b2"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Genpact",
+   "title": "Analyst, Intelligent Data Management 5B",
+   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Analyst--Intelligent-Data-Management-5B_JR10042950",
+   "location": "1401-GIPL: EFZ, Kharadi Knowledge Park, Pune",
+   "posted": "Posted Today",
+   "source": "workday",
    "extra": {
+    "externalPath": "/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Analyst--Intelligent-Data-Management-5B_JR10042950",
     "category": "Consulting & Analytics",
     "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "posted": "2026-12-24",
+    "verdict": "no experience stated"
    },
-   "key": "f277256d7e2d329f"
+   "key": "0dfc9aa62cde85f1"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202333/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Genpact",
+   "title": "Analyst, Intelligent Data Management 5B",
+   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Analyst--Intelligent-Data-Management-5B_JR10042941",
+   "location": "1401-GIPL: EFZ, Kharadi Knowledge Park, Pune",
+   "posted": "Posted Today",
+   "source": "workday",
    "extra": {
+    "externalPath": "/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Analyst--Intelligent-Data-Management-5B_JR10042941",
     "category": "Consulting & Analytics",
     "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "posted": "2026-12-24",
+    "verdict": "no experience stated"
    },
-   "key": "e8f3602126302f5e"
+   "key": "ced084c250603d83"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202333/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Genpact",
+   "title": "Analyst, BI, Reporting and Data Visualization 5B",
+   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-1-6-FL-Surya-Park-STPI-Bangalore/Analyst--BI--Reporting-and-Data-Visualization-5B_JR10042934",
+   "location": "1401-G-India: 1-6 FL, Surya Park, STPI, Bangalore",
+   "posted": "Posted Today",
+   "source": "workday",
    "extra": {
+    "externalPath": "/job/1401-G-India-1-6-FL-Surya-Park-STPI-Bangalore/Analyst--BI--Reporting-and-Data-Visualization-5B_JR10042934",
     "category": "Consulting & Analytics",
     "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "posted": "2026-12-24",
+    "verdict": "no experience stated"
    },
-   "key": "e8f3602126302f5e"
+   "key": "4be7f9b45acfe81c"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469201233/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Genpact",
+   "title": "Consultant - Enterprise Risk Advisory 4B",
+   "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-7th-fl-Raiaskaran-Tech-Park-Sakinaka-Mumbai/Consultant---Enterprise-Risk-Advisory-4B_JR10041803-1",
+   "location": "1401-G-India: 7th fl, Raiaskaran Tech Park, Sakinaka, Mumbai",
+   "posted": "Posted Today",
+   "source": "workday",
    "extra": {
+    "externalPath": "/job/1401-G-India-7th-fl-Raiaskaran-Tech-Park-Sakinaka-Mumbai/Consultant---Enterprise-Risk-Advisory-4B_JR10041803-1",
     "category": "Consulting & Analytics",
     "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e0c2df3491456122"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469201233/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e0c2df3491456122"
-  },
-  {
-   "company": "EY India",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469205833/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "d83ddb17d0cfcd2e"
-  },
-  {
-   "company": "EY India",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469205833/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "d83ddb17d0cfcd2e"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460841033/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b5a5d9c428887c19"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460841033/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b5a5d9c428887c19"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460838433/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3f26ed778ecdfff4"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460838433/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3f26ed778ecdfff4"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460845233/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7e658ad7486332c5"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460845233/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7e658ad7486332c5"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460842133/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6be7bd91801cd674"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460842133/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "6be7bd91801cd674"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460840233/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0a5f36596c39241d"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460840233/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0a5f36596c39241d"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460835933/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "36e4a6faf89e40ef"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460835933/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "36e4a6faf89e40ef"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460844933/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e0ca9b3b2d184454"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460844933/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e0ca9b3b2d184454"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460837833/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b9eea390577f8dca"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460837833/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b9eea390577f8dca"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460843733/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0b0193dbecc4179d"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460843733/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "0b0193dbecc4179d"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460839333/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "1348e9fbc9adf6db"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460839333/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "1348e9fbc9adf6db"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460843433/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "26c1fc60044291de"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460843433/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "26c1fc60044291de"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460843933/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "5d856afd4d4504b0"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460843933/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "5d856afd4d4504b0"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460844433/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3e514c0dd7de83ed"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Project Consultant - PAS WKFA - NAT - CNS - PC - WORKFORCE ADVISORY - Chennai",
-   "url": "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460844433/",
-   "location": "Chennai, TN, IN, 600113",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3e514c0dd7de83ed"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469186933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "54f7a6e20153d0ba"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469186933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "54f7a6e20153d0ba"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469187533/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "d2ee7780466214d2"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469187533/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "d2ee7780466214d2"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469188733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "28071a22e87c677d"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469188733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "28071a22e87c677d"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469188433/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "cb83adad8c595713"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469188433/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "cb83adad8c595713"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469187933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f5ed0ed05bd44933"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469187933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f5ed0ed05bd44933"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469188233/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "4b2c8cfac5bc6c0a"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469188233/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "4b2c8cfac5bc6c0a"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469198733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "42025dc1f538b4cb"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469198733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "42025dc1f538b4cb"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199033/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "32d1e25cdc5575ef"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199033/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "32d1e25cdc5575ef"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469198833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9409519b0e645fe6"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469198833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9409519b0e645fe6"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199133/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "8e6fef25fef83550"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199133/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "8e6fef25fef83550"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469200133/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b3e7d043430dcded"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469200133/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "b3e7d043430dcded"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "414675df3374e14f"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "414675df3374e14f"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "cd61076d5b332059"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "cd61076d5b332059"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "03f2e59fb7d3f5c1"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "03f2e59fb7d3f5c1"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "cf7b42e358b88d6e"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469199833/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "cf7b42e358b88d6e"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469190933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7b3b9edda852c993"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469190933/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7b3b9edda852c993"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469195633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "48438543354bc7f2"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469195633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "48438543354bc7f2"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469198433/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9aa4a0af101d28de"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469198433/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "9aa4a0af101d28de"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469190633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "7d39de5b68d08da6"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469190633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "posted": "2026-12-24",
+    "verdict": "no experience stated"
    },
-   "key": "7d39de5b68d08da6"
+   "key": "7f694138370cd7bd"
   },
   {
    "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469190333/",
-   "location": "Gurugram, HR, IN, 122003",
+   "title": "Analyst - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Ahmedabad",
+   "url": "https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Ahmedabad-GJ-380059/1469232333/",
+   "location": "Ahmedabad, GJ, IN, 380059",
    "posted": "",
    "source": "successfactors",
    "extra": {
@@ -2637,13 +639,13 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "a6a35b20fa2ac29b"
+   "key": "084d41fe4eae54c8"
   },
   {
    "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469190333/",
-   "location": "Gurugram, HR, IN, 122003",
+   "title": "Analyst - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Ahmedabad",
+   "url": "https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Ahmedabad-GJ-380059/1469232333/",
+   "location": "Ahmedabad, GJ, IN, 380059",
    "posted": "",
    "source": "successfactors",
    "extra": {
@@ -2652,13 +654,13 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "a6a35b20fa2ac29b"
+   "key": "084d41fe4eae54c8"
   },
   {
    "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469200433/",
-   "location": "Gurugram, HR, IN, 122003",
+   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - RISK - PROCESS & CONTROLS - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1469217233/",
+   "location": "Mumbai, MH, IN, 400028",
    "posted": "",
    "source": "successfactors",
    "extra": {
@@ -2667,13 +669,13 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "7fd2facb7379fef8"
+   "key": "fb9fb53044406acb"
   },
   {
    "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469200433/",
-   "location": "Gurugram, HR, IN, 122003",
+   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - RISK - PROCESS & CONTROLS - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1469217233/",
+   "location": "Mumbai, MH, IN, 400028",
    "posted": "",
    "source": "successfactors",
    "extra": {
@@ -2682,12 +684,12 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "7fd2facb7379fef8"
+   "key": "fb9fb53044406acb"
   },
   {
    "company": "EY GDS",
    "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469205833/",
+   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469206233/",
    "location": "New Delhi, National Capital Territory, IN, 110037",
    "posted": "",
    "source": "successfactors",
@@ -2697,12 +699,12 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "d83ddb17d0cfcd2e"
+   "key": "9e0d68681438bac9"
   },
   {
    "company": "EY GDS",
    "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469205833/",
+   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469206233/",
    "location": "New Delhi, National Capital Territory, IN, 110037",
    "posted": "",
    "source": "successfactors",
@@ -2712,42 +714,12 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "d83ddb17d0cfcd2e"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469200733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "afc615a5e3d06e89"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469200733/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "afc615a5e3d06e89"
+   "key": "9e0d68681438bac9"
   },
   {
    "company": "EY GDS",
    "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469205933/",
+   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469207133/",
    "location": "New Delhi, National Capital Territory, IN, 110037",
    "posted": "",
    "source": "successfactors",
@@ -2757,12 +729,12 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "792b2976127a9709"
+   "key": "810addc9bfab2b3b"
   },
   {
    "company": "EY GDS",
    "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469205933/",
+   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469207133/",
    "location": "New Delhi, National Capital Territory, IN, 110037",
    "posted": "",
    "source": "successfactors",
@@ -2772,351 +744,144 @@
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "792b2976127a9709"
+   "key": "810addc9bfab2b3b"
   },
   {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469201733/",
-   "location": "Gurugram, HR, IN, 122003",
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Jaipur-Apprentice-NAPS-RJ-302018/54650080/",
+   "location": "",
    "posted": "",
    "source": "successfactors",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
     "found": "2026-12-24",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "e65ddba76c6ce042"
+   "key": "4d11db0a9014bbd1"
   },
   {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469201733/",
-   "location": "Gurugram, HR, IN, 122003",
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Jaipur-Apprentice-NAPS-RJ-302018/54650080/",
+   "location": "",
    "posted": "",
    "source": "successfactors",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
     "found": "2026-12-24",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "e65ddba76c6ce042"
+   "key": "4d11db0a9014bbd1"
   },
   {
-   "company": "EY GDS",
-   "title": "HRBP- Talent consultant- Kochi, Supervising Associate",
-   "url": "https://careers.ey.com/ey/job/Kochi-HRBP-Talent-consultant-Kochi%2C-Supervising-Associate-KL-682313/1469200233/",
-   "location": "Kochi, KL, IN, 682313",
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Jaipur-Apprentice-NAPS-RJ-302018/54650080/",
+   "location": "",
    "posted": "",
    "source": "successfactors",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
     "found": "2026-12-24",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "1d18f06d8ee875d5"
+   "key": "4d11db0a9014bbd1"
   },
   {
-   "company": "EY GDS",
-   "title": "HRBP- Talent consultant- Kochi, Supervising Associate",
-   "url": "https://careers.ey.com/ey/job/Kochi-HRBP-Talent-consultant-Kochi%2C-Supervising-Associate-KL-682313/1469200233/",
-   "location": "Kochi, KL, IN, 682313",
+   "company": "IKEA India",
+   "title": "View job Intern - P&C Operations Bengaluru, Karnataka Leadership & Management Intern",
+   "url": "https://jobs.ikea.com/en/job/bengaluru/intern-p-and-c-operations/24107/105002677024",
+   "location": "Bengaluru, Karnataka",
    "posted": "",
-   "source": "successfactors",
+   "source": "radancy",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
+    "category": "Global Capability Centres",
     "found": "2026-12-24",
     "posted": "",
     "verdict": "fresher-friendly"
    },
-   "key": "1d18f06d8ee875d5"
+   "key": "3d3d20334c422dd0"
   },
   {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202033/",
-   "location": "Gurugram, HR, IN, 122003",
+   "company": "Trent (Westside/Zudio)",
+   "title": "Apprentice",
+   "url": "https://careers.trentlimited.com/job/W281-Nagpur-Orange-City-Mahar-Apprentice-Maha/62646844/",
+   "location": "Location W281-Nagpur Orange City -Mahar, Maharashtra, India",
    "posted": "",
    "source": "successfactors",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "76b3a03acdeda179"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202033/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "76b3a03acdeda179"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469201633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "d5241a2bf3d0e4cd"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469201633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "d5241a2bf3d0e4cd"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469204433/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "dab208cb4a85fd87"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469204433/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "dab208cb4a85fd87"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469205133/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3ebb6d96cec01fdc"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Industrial Trainee - Business Consulting Risk - National - CNS - Risk - Process & Controls - New Del",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-New-Del-Nati-110037/1469205133/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3ebb6d96cec01fdc"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202233/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "4d66f27f6a00cfe9"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202233/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "4d66f27f6a00cfe9"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f277256d7e2d329f"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202633/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f277256d7e2d329f"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202333/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e8f3602126302f5e"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469202333/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e8f3602126302f5e"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469201233/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e0c2df3491456122"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon",
-   "url": "https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469201233/",
-   "location": "Gurugram, HR, IN, 122003",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-24",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e0c2df3491456122"
-  },
-  {
-   "company": "Axis Bank",
-   "title": "FCI:DTM - NCRP Analyst",
-   "url": "https://axisbank.ripplehire.com/candidate/?token=WIXhCuz0XRZ7H0GZCwjJ&source=CAREERSITE#detail/job/802435",
-   "location": "Lucknow",
-   "posted": "",
-   "source": "browser",
-   "extra": {
-    "category": "Finance, Insurance & Research",
+    "category": "Consumer, Retail, Auto & Industrial",
     "found": "2026-12-24",
     "posted": "",
     "verdict": "no experience stated"
    },
-   "key": "0a66d7100ea6e065"
+   "key": "2d47f5550767f40c"
   },
   {
-   "company": "Axis Bank",
-   "title": "FCI:DTM - Analyst",
-   "url": "https://axisbank.ripplehire.com/candidate/?token=WIXhCuz0XRZ7H0GZCwjJ&source=CAREERSITE#detail/job/802434",
-   "location": "Mumbai",
+   "company": "Trent (Westside/Zudio)",
+   "title": "Apprentice",
+   "url": "https://careers.trentlimited.com/job/W281-Nagpur-Orange-City-Mahar-Apprentice-Maha/62646844/",
+   "location": "Location W281-Nagpur Orange City -Mahar, Maharashtra, India",
    "posted": "",
-   "source": "browser",
+   "source": "successfactors",
    "extra": {
-    "category": "Finance, Insurance & Research",
+    "category": "Consumer, Retail, Auto & Industrial",
     "found": "2026-12-24",
     "posted": "",
     "verdict": "no experience stated"
    },
-   "key": "e305d79a6afe9693"
+   "key": "2d47f5550767f40c"
+  },
+  {
+   "company": "Trent (Westside/Zudio)",
+   "title": "Apprentice",
+   "url": "https://careers.trentlimited.com/job/W281-Nagpur-Orange-City-Mahar-Apprentice-Maha/62646844/",
+   "location": "Location W281-Nagpur Orange City -Mahar, Maharashtra, India",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consumer, Retail, Auto & Industrial",
+    "found": "2026-12-24",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "2d47f5550767f40c"
   }
  ],
  "dropped_after_reading": [
   {
-   "company": "Deloitte India",
-   "title": "Consultant | Fusion Middleware - SOA/OSB | Hyderabad | Oracle",
-   "url": "https://southasiacareers.deloitte.com/job/Hyderabad-Consultant-Fusion-Middleware-SOAOSB-Hyderabad-Oracle/61006944/",
-   "why": "asks 3+ years"
+   "company": "Citi",
+   "title": "Securities & Derivatives Intmd Analyst - C11 - MUMBAI",
+   "url": "https://jobs.citi.com/job/mumbai/securities-and-derivatives-intmd-analyst-c11-mumbai/287/104998489680",
+   "why": "asks 8+ years"
   },
   {
-   "company": "Deloitte India",
-   "title": "Technology & Transformation | OIDS | Consultant | Project Management (Oil and Gas)  |  Kochi",
-   "url": "https://southasiacareers.deloitte.com/job/Kochi-Technology-&-Transformation-OIDS-Consultant-Project-Management-%28Oil-and-Gas%29-Kochi/55576644/",
-   "why": "asks 8+ years"
+   "company": "Lupin",
+   "title": "Research Associate",
+   "url": "https://careers.lupin.com/job/Pune_RD-Research-Associate-MH/1461193000/",
+   "why": "asks 4+ years"
+  },
+  {
+   "company": "Lupin",
+   "title": "Research Associate",
+   "url": "https://careers.lupin.com/job/Pune_RD-Research-Associate-MH/1461193000/",
+   "why": "asks 4+ years"
+  },
+  {
+   "company": "Morningstar",
+   "title": "Operations Analyst",
+   "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Mumbai/Operations-Analyst_REQ-059566-1",
+   "why": "asks 2+ years"
+  },
+  {
+   "company": "Dr. Reddy's",
+   "title": "Finance Associate",
+   "url": "https://careers.drreddys.com/job/finance-associate-in-hyderabad-jid-5834",
+   "why": "requires MBA"
   }
  ],
  "rejected_sample": [
@@ -3125,6 +890,12 @@
    "title": "Data Scientist, CIB Business Risk",
    "location": "Bangalore, Karnataka, India",
    "why": "excluded keyword"
+  },
+  {
+   "company": "HSBC",
+   "title": "Manager, Client Management",
+   "location": "Bangalore, Karnataka, India",
+   "why": "manager-level"
   },
   {
    "company": "HSBC",
@@ -3140,9 +911,27 @@
   },
   {
    "company": "HSBC",
+   "title": "Assistant Vice President Inclusive Banking",
+   "location": "Mumbai, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "HSBC",
    "title": "Global Trade Solutions Sales Manager",
    "location": "Mumbai, Maharashtra, India",
    "why": "manager-level"
+  },
+  {
+   "company": "HSBC",
+   "title": "Manager , Financial Accounting, Singapore",
+   "location": "Gurugram, Haryana, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "HSBC",
+   "title": "Global Liquidity Quality Assurance Director",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
   },
   {
    "company": "HSBC",
@@ -3152,33 +941,1209 @@
   },
   {
    "company": "HSBC",
-   "title": "Sales Manager - Institutional Sales",
-   "location": "Mumbai, Maharashtra, India",
+   "title": "Principal Engineer",
+   "location": "Hyderabad, Telangana, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Capital Engineer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Delivery Lead - NAPA",
+   "location": "Singapore, Singapore",
+   "why": "location 'Singapore, Singapore' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Controls Assurance - AVP",
+   "location": "Chennai, India; Gurugram, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Test Engineer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": ".Net Developer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Toolchain Enablement Manager",
+   "location": "Pune, India",
    "why": "manager-level"
   },
   {
-   "company": "HSBC",
-   "title": "AS400, Cobol, DB2 / Consultant Specialist",
+   "company": "Barclays",
+   "title": "Executive assistant",
+   "location": "Gurugram, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Advanced Product Security Senior Tester",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "API Software Engineer - AVP",
+   "location": "Bengaluru, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "AI & Automation Engineer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Software Engineer (Go / Golang)",
+   "location": "Knutsford, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Transaction Monitoring UK and International Corporate Quality Assurance Analyst",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Assistant Vice President – Non-Tech Sourcing",
+   "location": "Noida, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Equity Research Analyst Summer Internship Program 2027 New York",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Regional Treasury Centres and Corporates Coverage - Director",
+   "location": "Luxembourg, Luxembourg",
+   "why": "location 'Luxembourg, Luxembourg' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "US / UK Headquartered Funds, Insurers and Asset Managerse - D",
+   "location": "Luxembourg, Luxembourg",
+   "why": "location 'Luxembourg, Luxembourg' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior IOS Engineer",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Reporting & Trial Balance - F2B Senior Business Analyst",
+   "location": "Northampton, United Kingdom",
+   "why": "location 'Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Personal Banker",
+   "location": "Dudley, United Kingdom",
+   "why": "location 'Dudley, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Crisis Manager",
+   "location": "Knutsford, United Kingdom; London, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom; London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Private Banking Executive - International Partner Team",
+   "location": "Geneva, Switzerland",
+   "why": "location 'Geneva, Switzerland' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Data Engineer",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Application Support Engineer - Payments",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Application Support Analyst",
+   "location": "Knutsford, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Lead Service Engineer",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "IB KYC Refresh – Senior Analyst",
+   "location": "Noida, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Private Bank International Financial Crime Risk Specialist - 9 month FTC",
+   "location": "Geneva, Switzerland",
+   "why": "location 'Geneva, Switzerland' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Quant Prime Services (QPS) Client Service, Assistant Vice President",
+   "location": "Hong Kong, Hong Kong China",
+   "why": "location 'Hong Kong, Hong Kong China' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer – Mainframe BA4",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Financial Crime Enhanced Due Diligence Manager - PEP",
+   "location": "London, United Kingdom; Birmingham, United Kingdom",
+   "why": "location 'London, United Kingdom; Birmingham, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Investment Bank Mining, Associate",
+   "location": "Toronto, Canada",
+   "why": "location 'Toronto, Canada' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "AVP Macro Product Control",
+   "location": "Pune, India; Chennai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "VP - Post Trade Technology BA/PM",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Risk Decisioning Engineering Lead - Barclaycard Payments - BPL",
+   "location": "London, United Kingdom; Northampton, United Kingdom",
+   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Customer Specialist Credit Analyst",
+   "location": "Henderson, United States",
+   "why": "location 'Henderson, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Specialist Customer Care",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wholesale Credit Risk Sanctioning - LevFin - AVP",
+   "location": "Mumbai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Resilience Recovery Engineer - Software",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "AI Engineer",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Equity Research Biotech, AVP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Investments Services Platforms, VP",
+   "location": "Singapore, Singapore",
+   "why": "location 'Singapore, Singapore' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "AWS Cloud Engineer – Development, Automation & AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "MI Engineering Lead",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Lead Data Architect – Colleague Experience & Analytics",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Financial Crime Training Specialist‌",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "AVP - Process Excellence & Systems Change",
+   "location": "Noida, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Java Tech Lead",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - Barclaycard Payments, BPL",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "AVP Fraud Ops",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "AVP- Invoice to Pay Operations - P2P",
+   "location": "Noida, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "EDP Strategy and Governance Project Lead",
+   "location": "Whippany, United States",
+   "why": "location 'Whippany, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Crisis Communications Lead",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "JOC - Incident Handler",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "AI Engineer (Python, AWS)",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Applied AI Engineer - Barclaycard Payments – BPL",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Head of Markets Controls Technology",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "AI Governance Engineer - Barclaycard Payments – BPL",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "AI Ops Engineer - Barclaycard Payments – BPL",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "GitLab Platform Engineer",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Capital Manager",
+   "location": "Chennai, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Manager – Wealth Management",
+   "location": "Birmingham, United Kingdom",
+   "why": "location 'Birmingham, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Planner",
+   "location": "Ipswich, United Kingdom",
+   "why": "location 'Ipswich, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Manager – Wealth Management",
+   "location": "Cambridge, United Kingdom",
+   "why": "location 'Cambridge, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Manager – Wealth Management",
+   "location": "Leeds, United Kingdom",
+   "why": "location 'Leeds, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Manager – Wealth Management",
+   "location": "Maidstone, United Kingdom",
+   "why": "location 'Maidstone, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "International Corporate Banking Relationship Manager Greater China, Assistant Vice President",
+   "location": "Hong Kong, Hong Kong China",
+   "why": "location 'Hong Kong, Hong Kong China' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Payment Gateway Integration Engineer, Barclaycard Payments - BPL",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "US Credit Client Strategy, VP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "AVP- Invoice to Pay Operations - P2P",
+   "location": "Noida, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Investment Banking Financial Crime Officer",
+   "location": "Hong Kong, Hong Kong China",
+   "why": "location 'Hong Kong, Hong Kong China' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "VP, Investment Banking Coverage",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "AVP - PC Prime Equities",
+   "location": "Chennai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Head of Cash & Liquidity PBWM EME",
+   "location": "Geneva, Switzerland",
+   "why": "location 'Geneva, Switzerland' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer – AI",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Scrum Master - SAFe",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Markets Cash Equities & Research - AVP",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Vice President - Data Architect",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Assistant Manager Fraud Analytics",
+   "location": "Gurugram, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "AVP - Tax",
+   "location": "Mumbai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "End User Device Product Owner",
+   "location": "Knutsford, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "VP - Financial Crime Advisory",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Engineering Excellence Lead",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Fraud Strategy Manager VP",
+   "location": "Wilmington, United States",
+   "why": "location 'Wilmington, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "FCS People leader - AVP",
+   "location": "Gurugram, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Banking Off Cycle Internship Programme 2027 Paris",
+   "location": "Paris, France",
+   "why": "location 'Paris, France' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Full Stack Engineer",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Customer Service Advisor",
+   "location": "Shrewsbury, United Kingdom",
+   "why": "location 'Shrewsbury, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Data Scientist – Wealth Management",
+   "location": "London, United Kingdom; Knutsford, United Kingdom; Northampton, United Kingdom; ",
+   "why": "location 'London, United Kingdom; Knutsford, United Kingdom; Northampton, United Kingdom; ' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "VP Audit-Global Investment Banking",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Sourcing Manager – Corporate Services",
+   "location": "Greater Manchester, United Kingdom; Knutsford, United Kingdom; Northampton, Unit",
+   "why": "location 'Greater Manchester, United Kingdom; Knutsford, United Kingdom; Northampton, Unit' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Transaction Monitoring Training Analyst",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Quantitative Developer – Linear Rates",
+   "location": "Prague, Czechia",
+   "why": "location 'Prague, Czechia' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Data Engineer – Equities Data",
+   "location": "Prague, Czechia",
+   "why": "location 'Prague, Czechia' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Data Engineer – Equities Data",
+   "location": "Prague, Czechia",
+   "why": "location 'Prague, Czechia' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Early Careers Recruitment Specialist",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Wealth Management Design Director",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "US Health & Safety Manager",
+   "location": "Whippany, United States",
+   "why": "location 'Whippany, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Banking & Payments Operations Analyst",
+   "location": "Douglas, Isle of Man",
+   "why": "location 'Douglas, Isle of Man' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Par Loan Closer",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Specialist Customer Care Analyst",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Multilingual European Customer Support",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Funding and Liquidity Risk VP",
+   "location": "Mumbai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Transaction Execution Analyst",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Assistant Vice President - Treasury Hedge Accounting",
+   "location": "Chennai, India; Noida, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Application Support Analyst",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Global Head of Macro Markets Legal - MD",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Investment Banking Business Selection Officer",
+   "location": "Singapore, Singapore",
+   "why": "location 'Singapore, Singapore' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "VP - Site Reliability Engineer",
+   "location": "Prague, Czechia",
+   "why": "location 'Prague, Czechia' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Resilience Programme Manager",
+   "location": "Glasgow, United Kingdom; Knutsford, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom; Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Engineering Manager",
+   "location": "Pune, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "Product Engineer - M365 Unified Collaboration & Gen AI",
+   "location": "Knutsford, United Kingdom; Northampton, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom; Northampton, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Marketing Sourcing Manager",
+   "location": "Northampton, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom;",
+   "why": "location 'Northampton, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom;' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior SRE Networks Engineer",
+   "location": "London, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'London, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Non-Bank Financial Institutions (NBFI) Coverage Banker, Assistant Vice President",
+   "location": "Hong Kong, Hong Kong China",
+   "why": "location 'Hong Kong, Hong Kong China' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Director, Cash Management Sales (France, Belgium)",
+   "location": "Paris, France",
+   "why": "location 'Paris, France' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Transaction Monitoring – DAML/DATF Quality Control People Leader",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Business Analyst",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Post Trade Services Analyst",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Investor Relations Analyst - 9 Month FTC",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Reporting Developer",
+   "location": "Chennai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Treasury Markets Business Manager - AVP",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Scrum Master",
+   "location": "Prague, Czechia",
+   "why": "location 'Prague, Czechia' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "FP&A Director",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Treasury Hedge Accounting Analyst",
+   "location": "Noida, India; Chennai, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "AI & Data-Led Growth Marketing Manager",
+   "location": "London, United Kingdom; Northampton, United Kingdom; Glasgow, United Kingdom",
+   "why": "location 'London, United Kingdom; Northampton, United Kingdom; Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Engineering Director – Marketing Technology",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Data Engineer",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Executive Assistant to the Global Group Head of Strategic Policy",
+   "location": "Washington, United States",
+   "why": "location 'Washington, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Technical Solution Consultant - Barclaycard Payments, BPL",
+   "location": "London, United Kingdom; Northampton, United Kingdom",
+   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Operations Analyst",
+   "location": "Istanbul, Turkey",
+   "why": "location 'Istanbul, Turkey' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Regional Sales Leader- Barclaycard Payments,  BPL",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Capital Engineer - VP",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Acquiring Platform Delivery Lead, Barclaycard Payments, BPL",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Lead Corporate Regression Service",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "High Yield Credit Research, VP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Mortgage Advisor",
+   "location": "Saint Helier, Jersey",
+   "why": "location 'Saint Helier, Jersey' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Analyst - 12 Month Fixed Term Contract",
+   "location": "Douglas, Isle of Man",
+   "why": "location 'Douglas, Isle of Man' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Specialist Customer Care - Intermediary Mortgage Expert",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "2027 Operations Analyst Degree Apprenticeship Programme London",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Blockchain Engineer VP – Digital Assets",
+   "location": "Whippany, United States",
+   "why": "location 'Whippany, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "BISO Group Control",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Red Team Operator",
+   "location": "United Kingdom",
+   "why": "location 'United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Application Support Analyst",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior KDB+ / AI Engineer",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "2027 Customer and Digital - Data Science Graduate Programme Glasgow",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Financial Institutions - Cash Sales Manager - Amsterdam",
+   "location": "Amsterdam, Netherlands",
+   "why": "location 'Amsterdam, Netherlands' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Relationship Director - Fiduciaries",
+   "location": "St Peter Port, Guernsey",
+   "why": "location 'St Peter Port, Guernsey' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Director - Private Banker",
+   "location": "Singapore, Singapore",
+   "why": "location 'Singapore, Singapore' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Director - Private Banker",
+   "location": "Singapore, Singapore",
+   "why": "location 'Singapore, Singapore' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Financial Institutions - Cash Sales Manager - Paris",
+   "location": "Paris, France",
+   "why": "location 'Paris, France' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Director - Private Banker",
+   "location": "Singapore, Singapore",
+   "why": "location 'Singapore, Singapore' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Head of Engineering - Commercial Issuing Onboarding",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Head of Engineering - Commercial Issuing Digital Servicing",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Investment Banking Leveraged Finance Healthcare VP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Product Owner – Financial Institutions Conduct & FinCrime Controls",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Private Bank Executive, Analyst",
+   "location": "Singapore, Singapore",
+   "why": "location 'Singapore, Singapore' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Technical Product Owner",
+   "location": "Bournemouth, United Kingdom",
+   "why": "location 'Bournemouth, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Financial Institutions - Cash Sales Manager",
+   "location": "Frankfurt am Main, Germany",
+   "why": "location 'Frankfurt am Main, Germany' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Equity Research Aerospace & Defense/Defense Tech, AVP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Relationship Director- International Corporates",
+   "location": "Frankfurt am Main, Germany",
+   "why": "location 'Frankfurt am Main, Germany' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "2027 Customer and Digital - Data Science Graduate Programme London",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "2027 Customer and Digital - Data Science Summer Internship Programme London",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Senior Oracle Fusion Financials SME - Barclaycard Payments – BPL",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Head of Architecture for Acquiring",
+   "location": "Northampton, United Kingdom",
+   "why": "location 'Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Cash Equities VP - Business Oversight Compliance",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "VP, Records, Privacy and AI Governance",
+   "location": "New York, United States; Whippany, United States",
+   "why": "location 'New York, United States; Whippany, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Engineering Tech Lead",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Architect - Barclaycard Payments, BPL",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Cash Sales Manager Financial Institutions - 12 months contract",
+   "location": "Dublin, Ireland",
+   "why": "location 'Dublin, Ireland' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Engineering Manager",
+   "location": "Knutsford, United Kingdom; Greater Manchester, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom; Greater Manchester, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Banking Analyst Summer Internship Program 2028 Houston",
+   "location": "Houston, United States",
+   "why": "location 'Houston, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Customer Service Advisor",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Portfolio Manager",
+   "location": "Mumbai, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "Workday Specialist VP",
+   "location": "Whippany, United States",
+   "why": "location 'Whippany, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Cash Management Sales DACH and Nordics",
+   "location": "Frankfurt am Main, Germany",
+   "why": "location 'Frankfurt am Main, Germany' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Internal Audit AVP - Treasury and Financial Risk",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Personal Banker",
+   "location": "Stafford, United Kingdom",
+   "why": "location 'Stafford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Customer Service - Personal Banker",
+   "location": "Sunderland, United Kingdom",
+   "why": "location 'Sunderland, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Business Banking Product and BUK Fraud & Scams VP",
+   "location": "Glasgow, United Kingdom; Greater Manchester, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom; Greater Manchester, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "System Designer - Corporate MEGA",
+   "location": "Northampton, United Kingdom",
+   "why": "location 'Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Bigdata Spark Developer",
    "location": "Pune, Maharashtra, India",
    "why": "excluded keyword"
   },
   {
-   "company": "HSBC",
-   "title": "Corporate Banking RM",
-   "location": "Hyderabad, Telangana, India",
+   "company": "Citi",
+   "title": "Head of Equities Technology Data & Analytics Platforms",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Java Full stack Developer",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Officer, Equity Cash Middle Office",
+   "location": "Taipei, Taiwan, Taiwan",
+   "why": "location 'Taipei, Taiwan, Taiwan' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "커머셜디지털기업금융센터 RA",
+   "location": "Seoul, Seoul, South Korea",
+   "why": "location 'Seoul, Seoul, South Korea' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Cash and Trade Proc Analyst2 - C10 - CHENNAI",
+   "location": "Chennai, Tamil Nadu, India",
    "why": "no role phrase"
   },
   {
-   "company": "HSBC",
-   "title": "Agile PODs, Scrum, GCP / Associate Project Manager",
-   "location": "Pune, Maharashtra, India",
-   "why": "manager-level"
+   "company": "Citi",
+   "title": "証券貸借ミドルオフィス マネージャー（VP）/ Securities Lending Middle Office Manager (VP)",
+   "location": "Chiyoda, Tokyo, Japan",
+   "why": "location 'Chiyoda, Tokyo, Japan' not India"
   },
   {
-   "company": "HSBC",
-   "title": "Assistant Vice President - BDM Corporate Acquisition MSF",
-   "location": "Hyderabad, Telangana, India",
+   "company": "Citi",
+   "title": "Securities & Derivatives Analyst 2 - C10 - PUNE",
+   "location": "Pune, Maharashtra, India",
    "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Securities & Derivatives Analyst 2 - C10 - PUNE",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Officer (Client Onboard Analyst 1 - C09)",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Securities & Derivatives Analyst 2 - C10",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Applications Development Sr Programmer Analyst AVP",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Fixed Income Application Support Senior Analyst (Assistant Vice President)",
+   "location": "Chiyoda, Tokyo, Japan",
+   "why": "location 'Chiyoda, Tokyo, Japan' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Python Developer - Commodities Index - Assistant Vice President",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Apigee API Platform Engineer",
+   "location": "Chennai, Tamil Nadu, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Java Fullstack Developer",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Associate, Equity Trader, Markets",
+   "location": "Chiyoda, Tokyo, Japan",
+   "why": "location 'Chiyoda, Tokyo, Japan' not India"
   },
   {
    "company": "Citi",
@@ -3770,21 +2735,9 @@
   },
   {
    "company": "Citi",
-   "title": "BANAMEX Credit Portfolio Manager - C12 - CIUDAD DE MEXICO",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
    "title": "Workforce Cap Intermed Analyst - C11 - CIUDAD DE MEXICO",
    "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
    "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex Banquero de Relación de Gobierno Sonora",
-   "location": "Hermosillo, Sonora, Mexico",
-   "why": "location 'Hermosillo, Sonora, Mexico' not India"
   },
   {
    "company": "Citi",
@@ -4237,1224 +3190,6 @@
    "why": "excluded keyword"
   },
   {
-   "company": "Citi",
-   "title": "Senior Application Support Analyst - Production Support - Assistant Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Application Support Analyst - Production Support - Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Application Support Analyst - Production Support - Assistant Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Application Support Analyst - Production Support - Assistant Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Application Support Analyst - Production Support - Assistant Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Application Support Analyst - Production Support - Assistant Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "In-Business Risk 1LOD Lead Analyst -Vice President",
-   "location": "Mississauga, Ontario, Canada",
-   "why": "location 'Mississauga, Ontario, Canada' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Wholesale Credit Loss Forecast Modeling Lead - IFRS9/ICAAP",
-   "location": "Warsaw, Mazovia, Poland",
-   "why": "location 'Warsaw, Mazovia, Poland' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Applications Development Programmer Analyst -Assistant Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Wealth Credit Services Senior Analyst",
-   "location": "Geneva, Canton of Geneva, Switzerland",
-   "why": "location 'Geneva, Canton of Geneva, Switzerland' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Corporate Banking Associate - Aviation",
-   "location": "London, England, United Kingdom",
-   "why": "location 'London, England, United Kingdom' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Head of KYC Technical Architecture - Director",
-   "location": "Dublin, Leinster, Ireland",
-   "why": "location 'Dublin, Leinster, Ireland' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "AUD Syndicate, Debt Capital Markets",
-   "location": "Sydney, New South Wales, Australia",
-   "why": "location 'Sydney, New South Wales, Australia' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Cash and Trade Proc Analyst (senior)",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Cash and Trade Proc Rep",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Cash and Trade Proc Analyst",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Internship, Penang, Malaysia – APAC, 2027",
-   "location": "Pulau Pinang, Pahang, Malaysia",
-   "why": "location 'Pulau Pinang, Pahang, Malaysia' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Officer, Securities & Derivatives Analyst - KUALA LUMPUR",
-   "location": "Kuala Lumpur, Kuala Lumpur, Malaysia",
-   "why": "location 'Kuala Lumpur, Kuala Lumpur, Malaysia' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Vice President, Business & Change Manager – Wealth Regulatory Reporting Operations",
-   "location": "Pune, Maharashtra, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
-   "title": "AI & Automation Engineer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Software Engineer (Go / Golang)",
-   "location": "Knutsford, United Kingdom; Glasgow, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Digital Product Owner",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Transaction Monitoring UK and International Corporate Quality Assurance Analyst",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Assistant Vice President – Non-Tech Sourcing",
-   "location": "Noida, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Equity Research Analyst Summer Internship Program 2027 New York",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Regional Treasury Centres and Corporates Coverage - Director",
-   "location": "Luxembourg, Luxembourg",
-   "why": "location 'Luxembourg, Luxembourg' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "US / UK Headquartered Funds, Insurers and Asset Managerse - D",
-   "location": "Luxembourg, Luxembourg",
-   "why": "location 'Luxembourg, Luxembourg' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior IOS Engineer",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Reporting & Trial Balance - F2B Senior Business Analyst",
-   "location": "Northampton, United Kingdom",
-   "why": "location 'Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Personal Banker",
-   "location": "Dudley, United Kingdom",
-   "why": "location 'Dudley, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Crisis Manager",
-   "location": "Knutsford, United Kingdom; London, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom; London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Private Banking Executive - International Partner Team",
-   "location": "Geneva, Switzerland",
-   "why": "location 'Geneva, Switzerland' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Data Engineer",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Application Support Engineer - Payments",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Application Support Analyst",
-   "location": "Knutsford, United Kingdom; Glasgow, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Lead Service Engineer",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "IB KYC Refresh – Senior Analyst",
-   "location": "Noida, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Private Bank International Financial Crime Risk Specialist - 9 month FTC",
-   "location": "Geneva, Switzerland",
-   "why": "location 'Geneva, Switzerland' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Quant Prime Services (QPS) Client Service, Assistant Vice President",
-   "location": "Hong Kong, Hong Kong China",
-   "why": "location 'Hong Kong, Hong Kong China' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer – Mainframe BA4",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Financial Crime Enhanced Due Diligence Manager - PEP",
-   "location": "London, United Kingdom; Birmingham, United Kingdom",
-   "why": "location 'London, United Kingdom; Birmingham, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Product Owner - VP",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Investment Bank Mining, Associate",
-   "location": "Toronto, Canada",
-   "why": "location 'Toronto, Canada' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP Macro Product Control",
-   "location": "Pune, India; Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "VP - Post Trade Technology BA/PM",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Risk Decisioning Engineering Lead - Barclaycard Payments - BPL",
-   "location": "London, United Kingdom; Northampton, United Kingdom",
-   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Customer Specialist Credit Analyst",
-   "location": "Henderson, United States",
-   "why": "location 'Henderson, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Specialist Customer Care",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wholesale Credit Risk Sanctioning - LevFin - AVP",
-   "location": "Mumbai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Resilience Recovery Engineer - Software",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "AI Engineer",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Equity Research Biotech, AVP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Investments Services Platforms, VP",
-   "location": "Singapore, Singapore",
-   "why": "location 'Singapore, Singapore' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "AWS Cloud Engineer – Development, Automation & AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "MI Engineering Lead",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Lead Data Architect – Colleague Experience & Analytics",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Financial Crime Training Specialist‌",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP - Process Excellence & Systems Change",
-   "location": "Noida, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Java Tech Lead",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - Barclaycard Payments, BPL",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP Fraud Ops",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP- Invoice to Pay Operations - P2P",
-   "location": "Noida, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "EDP Strategy and Governance Project Lead",
-   "location": "Whippany, United States",
-   "why": "location 'Whippany, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Crisis Communications Lead",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "JOC - Incident Handler",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "AI Engineer (Python, AWS)",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Applied AI Engineer - Barclaycard Payments – BPL",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Head of Markets Controls Technology",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "AI Governance Engineer - Barclaycard Payments – BPL",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "AI Ops Engineer - Barclaycard Payments – BPL",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "GitLab Platform Engineer",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Capital Manager",
-   "location": "Chennai, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Manager – Wealth Management",
-   "location": "Birmingham, United Kingdom",
-   "why": "location 'Birmingham, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Planner",
-   "location": "Ipswich, United Kingdom",
-   "why": "location 'Ipswich, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Manager – Wealth Management",
-   "location": "Cambridge, United Kingdom",
-   "why": "location 'Cambridge, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Manager – Wealth Management",
-   "location": "Leeds, United Kingdom",
-   "why": "location 'Leeds, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Manager – Wealth Management",
-   "location": "Maidstone, United Kingdom",
-   "why": "location 'Maidstone, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "International Corporate Banking Relationship Manager Greater China, Assistant Vice President",
-   "location": "Hong Kong, Hong Kong China",
-   "why": "location 'Hong Kong, Hong Kong China' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Payment Gateway Integration Engineer, Barclaycard Payments - BPL",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "US Credit Client Strategy, VP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP- Invoice to Pay Operations - P2P",
-   "location": "Noida, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Investment Banking Financial Crime Officer",
-   "location": "Hong Kong, Hong Kong China",
-   "why": "location 'Hong Kong, Hong Kong China' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "VP, Investment Banking Coverage",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP - PC Prime Equities",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Head of Cash & Liquidity PBWM EME",
-   "location": "Geneva, Switzerland",
-   "why": "location 'Geneva, Switzerland' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer – AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Scrum Master - SAFe",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Markets Cash Equities & Research - AVP",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Vice President - Data Architect",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Assistant Manager Fraud Analytics",
-   "location": "Gurugram, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP - Tax",
-   "location": "Mumbai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "End User Device Product Owner",
-   "location": "Knutsford, United Kingdom; Glasgow, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "VP - Financial Crime Advisory",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Engineering Excellence Lead",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Fraud Strategy Manager VP",
-   "location": "Wilmington, United States",
-   "why": "location 'Wilmington, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "FCS People leader - AVP",
-   "location": "Gurugram, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Banking Off Cycle Internship Programme 2027 Paris",
-   "location": "Paris, France",
-   "why": "location 'Paris, France' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Full Stack Engineer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Customer Service Advisor",
-   "location": "Shrewsbury, United Kingdom",
-   "why": "location 'Shrewsbury, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Data Scientist – Wealth Management",
-   "location": "London, United Kingdom; Knutsford, United Kingdom; Northampton, United Kingdom; ",
-   "why": "location 'London, United Kingdom; Knutsford, United Kingdom; Northampton, United Kingdom; ' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "VP Audit-Global Investment Banking",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Sourcing Manager – Corporate Services",
-   "location": "Greater Manchester, United Kingdom; Knutsford, United Kingdom; Northampton, Unit",
-   "why": "location 'Greater Manchester, United Kingdom; Knutsford, United Kingdom; Northampton, Unit' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Transaction Monitoring Training Analyst",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Quantitative Developer – Linear Rates",
-   "location": "Prague, Czechia",
-   "why": "location 'Prague, Czechia' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Data Engineer – Equities Data",
-   "location": "Prague, Czechia",
-   "why": "location 'Prague, Czechia' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Data Engineer – Equities Data",
-   "location": "Prague, Czechia",
-   "why": "location 'Prague, Czechia' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Early Careers Recruitment Specialist",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wealth Management Design Director",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "US Health & Safety Manager",
-   "location": "Whippany, United States",
-   "why": "location 'Whippany, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Banking & Payments Operations Analyst",
-   "location": "Douglas, Isle of Man",
-   "why": "location 'Douglas, Isle of Man' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Par Loan Closer",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Specialist Customer Care Analyst",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Multilingual European Customer Support",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Funding and Liquidity Risk VP",
-   "location": "Mumbai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Transaction Execution Analyst",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer - JAVA",
-   "location": "Chennai, India; Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Assistant Vice President - Treasury Hedge Accounting",
-   "location": "Chennai, India; Noida, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Application Support Analyst",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Global Head of Macro Markets Legal - MD",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Investment Banking Business Selection Officer",
-   "location": "Singapore, Singapore",
-   "why": "location 'Singapore, Singapore' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "VP - Site Reliability Engineer",
-   "location": "Prague, Czechia",
-   "why": "location 'Prague, Czechia' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Resilience Programme Manager",
-   "location": "Glasgow, United Kingdom; Knutsford, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom; Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Engineering Manager",
-   "location": "Pune, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
-   "title": "Product Engineer - M365 Unified Collaboration & Gen AI",
-   "location": "Knutsford, United Kingdom; Northampton, United Kingdom; Glasgow, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom; Northampton, United Kingdom; Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Marketing Sourcing Manager",
-   "location": "Northampton, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom;",
-   "why": "location 'Northampton, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom;' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior SRE Networks Engineer",
-   "location": "London, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom",
-   "why": "location 'London, United Kingdom; Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Non-Bank Financial Institutions (NBFI) Coverage Banker, Assistant Vice President",
-   "location": "Hong Kong, Hong Kong China",
-   "why": "location 'Hong Kong, Hong Kong China' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Director, Cash Management Sales (France, Belgium)",
-   "location": "Paris, France",
-   "why": "location 'Paris, France' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Transaction Monitoring – DAML/DATF Quality Control People Leader",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Business Analyst",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Post Trade Services Analyst",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Investor Relations Analyst - 9 Month FTC",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Reporting Developer",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Treasury Markets Business Manager - AVP",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Scrum Master",
-   "location": "Prague, Czechia",
-   "why": "location 'Prague, Czechia' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "FP&A Director",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Treasury Hedge Accounting Analyst",
-   "location": "Noida, India; Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "AI & Data-Led Growth Marketing Manager",
-   "location": "London, United Kingdom; Northampton, United Kingdom; Glasgow, United Kingdom",
-   "why": "location 'London, United Kingdom; Northampton, United Kingdom; Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Engineering Director – Marketing Technology",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Data Engineer",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Executive Assistant to the Global Group Head of Strategic Policy",
-   "location": "Washington, United States",
-   "why": "location 'Washington, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Technical Solution Consultant - Barclaycard Payments, BPL",
-   "location": "London, United Kingdom; Northampton, United Kingdom",
-   "why": "location 'London, United Kingdom; Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Operations Analyst",
-   "location": "Istanbul, Turkey",
-   "why": "location 'Istanbul, Turkey' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Regional Sales Leader- Barclaycard Payments,  BPL",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Project Manager – AML Risk Management",
-   "location": "London, United Kingdom; Knutsford, United Kingdom; Northampton, United Kingdom; ",
-   "why": "location 'London, United Kingdom; Knutsford, United Kingdom; Northampton, United Kingdom; ' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Capital Engineer - VP",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Acquiring Platform Delivery Lead, Barclaycard Payments, BPL",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Lead Corporate Regression Service",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "High Yield Credit Research, VP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Mortgage Advisor",
-   "location": "Saint Helier, Jersey",
-   "why": "location 'Saint Helier, Jersey' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Analyst - 12 Month Fixed Term Contract",
-   "location": "Douglas, Isle of Man",
-   "why": "location 'Douglas, Isle of Man' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Specialist Customer Care - Intermediary Mortgage Expert",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "2027 Operations Analyst Degree Apprenticeship Programme London",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Blockchain Engineer VP – Digital Assets",
-   "location": "Whippany, United States",
-   "why": "location 'Whippany, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "BISO Group Control",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Red Team Operator",
-   "location": "United Kingdom",
-   "why": "location 'United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Application Support Analyst",
-   "location": "Knutsford, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior KDB+ / AI Engineer",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "2027 Customer and Digital - Data Science Graduate Programme Glasgow",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Financial Institutions - Cash Sales Manager - Amsterdam",
-   "location": "Amsterdam, Netherlands",
-   "why": "location 'Amsterdam, Netherlands' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Relationship Director - Fiduciaries",
-   "location": "St Peter Port, Guernsey",
-   "why": "location 'St Peter Port, Guernsey' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Director - Private Banker",
-   "location": "Singapore, Singapore",
-   "why": "location 'Singapore, Singapore' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Director - Private Banker",
-   "location": "Singapore, Singapore",
-   "why": "location 'Singapore, Singapore' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Financial Institutions - Cash Sales Manager - Paris",
-   "location": "Paris, France",
-   "why": "location 'Paris, France' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Director - Private Banker",
-   "location": "Singapore, Singapore",
-   "why": "location 'Singapore, Singapore' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Head of Engineering - Commercial Issuing Onboarding",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Head of Engineering - Commercial Issuing Digital Servicing",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Investment Banking Leveraged Finance Healthcare VP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Product Owner – Financial Institutions Conduct & FinCrime Controls",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Private Bank Executive, Analyst",
-   "location": "Singapore, Singapore",
-   "why": "location 'Singapore, Singapore' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Technical Product Owner",
-   "location": "Bournemouth, United Kingdom",
-   "why": "location 'Bournemouth, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Financial Institutions - Cash Sales Manager",
-   "location": "Frankfurt am Main, Germany",
-   "why": "location 'Frankfurt am Main, Germany' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Equity Research Aerospace & Defense/Defense Tech, AVP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Relationship Director- International Corporates",
-   "location": "Frankfurt am Main, Germany",
-   "why": "location 'Frankfurt am Main, Germany' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "2027 Customer and Digital - Data Science Graduate Programme London",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "2027 Customer and Digital - Data Science Summer Internship Programme London",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Senior Oracle Fusion Financials SME - Barclaycard Payments – BPL",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Head of Architecture for Acquiring",
-   "location": "Northampton, United Kingdom",
-   "why": "location 'Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Cash Equities VP - Business Oversight Compliance",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "VP, Records, Privacy and AI Governance",
-   "location": "New York, United States; Whippany, United States",
-   "why": "location 'New York, United States; Whippany, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "AFP Product Owner - 6 month FTC",
-   "location": "Geneva, Switzerland",
-   "why": "location 'Geneva, Switzerland' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Engineering Tech Lead",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Engineering Tech Lead",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "Architect - Barclaycard Payments, BPL",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Cash Sales Manager Financial Institutions - 12 months contract",
-   "location": "Dublin, Ireland",
-   "why": "location 'Dublin, Ireland' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Engineering Manager",
-   "location": "Knutsford, United Kingdom; Greater Manchester, United Kingdom",
-   "why": "location 'Knutsford, United Kingdom; Greater Manchester, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Banking Analyst Summer Internship Program 2028 Houston",
-   "location": "Houston, United States",
-   "why": "location 'Houston, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Customer Service Advisor",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Portfolio Manager",
-   "location": "Mumbai, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
-   "title": "Workday Specialist VP",
-   "location": "Whippany, United States",
-   "why": "location 'Whippany, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Cash Management Sales DACH and Nordics",
-   "location": "Frankfurt am Main, Germany",
-   "why": "location 'Frankfurt am Main, Germany' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Internal Audit AVP - Treasury and Financial Risk",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Personal Banker",
-   "location": "Stafford, United Kingdom",
-   "why": "location 'Stafford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Customer Service - Personal Banker",
-   "location": "Sunderland, United Kingdom",
-   "why": "location 'Sunderland, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Business Banking Product and BUK Fraud & Scams VP",
-   "location": "Glasgow, United Kingdom; Greater Manchester, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom; Greater Manchester, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "System Designer - Corporate MEGA",
-   "location": "Northampton, United Kingdom",
-   "why": "location 'Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Barclays Europe Controls Business Partner",
-   "location": "Glasgow, United Kingdom",
-   "why": "location 'Glasgow, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Japan Securities Middle Office, AVP",
-   "location": "Tokyo, Japan",
-   "why": "location 'Tokyo, Japan' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Fraud Detections Analyst",
-   "location": "Henderson, United States; Wilmington, United States",
-   "why": "location 'Henderson, United States; Wilmington, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Data Engineer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
    "company": "Macquarie",
    "title": "Macquarie Group Home Page",
    "location": "",
@@ -5517,6 +3252,36 @@
   {
    "company": "Macquarie",
    "title": "Assistant Manager | Fund Accounting",
+   "location": "",
+   "why": "location '' not India"
+  },
+  {
+   "company": "Macquarie",
+   "title": "Assistant Manager | Fund Accounting",
+   "location": "",
+   "why": "location '' not India"
+  },
+  {
+   "company": "Macquarie",
+   "title": "Senior Associate - ESG Equity Research",
+   "location": "",
+   "why": "location '' not India"
+  },
+  {
+   "company": "Macquarie",
+   "title": "Our people blog",
+   "location": "",
+   "why": "location '' not India"
+  },
+  {
+   "company": "Macquarie",
+   "title": "Our inclusive workplace",
+   "location": "",
+   "why": "location '' not India"
+  },
+  {
+   "company": "Macquarie",
+   "title": "Benefits and wellbeing",
    "location": "",
    "why": "location '' not India"
   }
