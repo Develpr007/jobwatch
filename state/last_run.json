@@ -1,6 +1,6 @@
 {
- "when": "2026-12-26 11:27 IST",
- "sources_ok": 493,
+ "when": "2026-12-26 18:43 IST",
+ "sources_ok": 491,
  "sources_failed": [
   [
    "JPMorgan Chase",
@@ -8,10 +8,6 @@
   ],
   [
    "Northern Trust",
-   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
-  ],
-  [
-   "PwC India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
@@ -23,16 +19,16 @@
    "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
   ],
   [
-   "Honeywell India",
-   "RuntimeError: oracle 503"
+   "PwC India",
+   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
+  ],
+  [
+   "Icertis",
+   "RuntimeError: oracle 302"
   ],
   [
    "Ameriprise Financial India",
    "SSLError: HTTPSConnectionPool(host='careers.ameriprise.com', port=443): Max retries exceeded with url: /search-jobs/India (Caused by SSLError(SSLCertVerificationError(1, "
-  ],
-  [
-   "Nokia India",
-   "RuntimeError: oracle 503"
   ],
   [
    "Arthur D. Little India",
@@ -71,12 +67,20 @@
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://ecomexpress.in/career\nCall log:\n  - navigating to \"https://ecomexpress.in/career\", waiting until \"commit\"\n"
   ],
   [
+   "FirstCry",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.firstcry.com/careers\", waiting until \"commit\"\n"
+  ],
+  [
    "SBI Card",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://sbicards.thetalentpool.co.in/web/#/home/open-positions/list\nCall log:\n  - navigating to \"https://sbicards.theta"
   ],
   [
    "Yes Bank",
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.yes.bank.in/about-us/careers\", waiting until \"commit\"\n"
+  ],
+  [
+   "Motilal Oswal",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.motilaloswalgroup.com/careers\", waiting until \"commit\"\n"
   ],
   [
    "NSDL",
@@ -115,6 +119,10 @@
    "RuntimeError: Page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at https://jobs.marksandspencer.com/\nCall log:\n  - navigating to \"https://jobs.marksandspencer.com/\", waiting un"
   ],
   [
+   "Maersk India (GSC)",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.maersk.com/careers/vacancies\", waiting until \"commit\"\n"
+  ],
+  [
    "GEP Worldwide",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobsindia-apac-gep.icims.com/jobs/search?ss=1\nCall log:\n  - navigating to \"https://jobsindia-apac-gep.icims.com"
   ],
@@ -149,25 +157,24 @@
   "LatentView Analytics",
   "ZS Associates",
   "Myntra",
-  "Zepto",
   "Zomato / Blinkit / Hyperpure / District (Eternal)",
+  "Zepto",
   "Nykaa",
   "Flipkart",
   "Swiggy",
   "Zerodha",
   "Navi",
-  "Dream11 (Dream Sports)",
   "Ola",
+  "Dream11 (Dream Sports)",
   "Cars24",
   "Delhivery",
-  "PhysicsWallah",
   "Tata 1mg",
+  "PhysicsWallah",
   "Nestle India",
   "Grant Thornton Bharat",
   "Bajaj Finserv",
   "Sattva Consulting",
   "Cartesian Consulting",
-  "Everest Group",
   "Accordion (Merilytics)",
   "MathCo",
   "Hexaware",
@@ -183,7 +190,6 @@
   "Schneider Electric India",
   "Credit Agricole CIB",
   "Levi Strauss India",
-  "Aon",
   "FactSet",
   "Acuity Analytics (Acuity Knowledge Partners)",
   "Pine Labs",
@@ -192,32 +198,30 @@
   "Acko",
   "Go Digit Insurance",
   "INDmoney",
-  "BigBasket",
   "Pepperfry",
-  "Rapido",
   "Porter",
+  "XpressBees",
   "ixigo",
   "Games24x7",
-  "XpressBees",
   "MPL",
   "Dailyhunt (VerSe)",
   "Practo",
   "PharmEasy",
-  "Housing.com",
   "HealthifyMe",
+  "Housing.com",
   "Moglix",
-  "OfBusiness",
   "Infra.Market",
-  "Unacademy",
+  "OfBusiness",
   "Ather Energy",
+  "Unacademy",
+  "IndusInd Bank",
   "RBL Bank",
   "AU Small Finance Bank",
-  "IndusInd Bank",
   "Federal Bank",
   "L&T Finance",
-  "Cholamandalam Investment & Finance",
   "Poonawalla Fincorp",
   "ICICI Prudential Life",
+  "Cholamandalam Investment & Finance",
   "HDFC Life",
   "SBI Life",
   "Tata AIA Life",
@@ -227,24 +231,25 @@
   "Axis Max Life Insurance",
   "Niva Bupa",
   "Care Health Insurance",
+  "Star Health",
   "Tata Asset Management",
   "HDFC AMC",
-  "Star Health",
   "SBI Funds Management",
-  "Kotak Mahindra AMC",
   "Nippon Life India Asset Management",
+  "Kotak Mahindra AMC",
   "ICICI Prudential AMC",
   "IIFL Finance",
-  "Mirae Asset India",
   "ICICI Securities",
+  "Mirae Asset India",
   "BSE",
+  "NPCI",
   "CDSL",
+  "BharatPe",
   "Dhan (Raise Securities)",
   "smallcase",
   "Uni Cards",
-  "Money View",
   "Kissht",
-  "M2P Fintech",
+  "Money View",
   "IDfy",
   "CleverTap",
   "Darwinbox",
@@ -257,8 +262,6 @@
   "Hasura",
   "Atlan",
   "Haptik",
-  "Spinny",
-  "CarDekho (GirnarSoft)",
   "CarTrade Tech",
   "Info Edge (Naukri/99acres)",
   "Square Yards",
@@ -268,10 +271,9 @@
   "Yulu",
   "Simple Energy",
   "ChargeZone",
-  "Jumbotail",
   "Battery Smart",
   "Log9 Materials",
-  "Ninjacart",
+  "Jumbotail",
   "Shadowfax",
   "Fleetx",
   "Pando",
@@ -280,10 +282,10 @@
   "Snapdeal",
   "DeHaat",
   "FreshToHome",
-  "Eruditus",
   "Testbook",
-  "Bread Financial India",
+  "Eruditus",
   "Simplilearn",
+  "Bread Financial India",
   "Principal Global Services",
   "Daimler Truck Innovation Center India",
   "Mercedes-Benz Research & Development India",
@@ -299,30 +301,74 @@
   "Lumenore",
   "Cognitio Analytics",
   "Decathlon India",
-  "The Souled Store",
-  "Haldiram's",
-  "Pernod Ricard India",
   "Wakefit",
+  "Haldiram's",
+  "The Souled Store",
+  "Pernod Ricard India",
   "Jubilant FoodWorks",
-  "Pidilite",
   "Zydus Wellness",
+  "Pidilite",
+  "LG Electronics India",
   "Voltas",
   "Godrej & Boyce (Godrej Enterprises)",
-  "LG Electronics India",
   "Escorts Kubota",
-  "MG Motor India",
-  "Ashok Leyland",
   "Vedanta",
-  "Allcargo",
-  "JSW Group"
+  "JSW Group",
+  "Allcargo"
  ],
- "relevant_open": 1052,
- "new": [],
+ "relevant_open": 1054,
+ "new": [
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Bekal-Apprentice-NAPS-KL-671319/54655680/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-26",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "2dcd84e43ba5f8da"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Bekal-Apprentice-NAPS-KL-671319/54655680/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-26",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "2dcd84e43ba5f8da"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Bekal-Apprentice-NAPS-KL-671319/54655680/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-26",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "2dcd84e43ba5f8da"
+  }
+ ],
  "dropped_after_reading": [
   {
-   "company": "Deloitte India",
-   "title": "Technology & Transformation - OIDS - Consultant - Business Analyst - Delhi",
-   "url": "https://southasiacareers.deloitte.com/job/Delhi-Technology-&-Transformation-OIDS-Consultant-Business-Analyst-Delhi/61893844/",
+   "company": "Evernorth / Cigna India",
+   "title": "Planning Analyst - Cigna Healthcare",
+   "url": "https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/Bengaluru-India/Planning-Analyst---Cigna-Healthcare_26014684",
    "why": "asks 3+ years"
   }
  ],
@@ -1277,12 +1323,6 @@
   },
   {
    "company": "Citi",
-   "title": "Baname Analista de Análisis y Planeación - PyME",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
    "title": "Banquero de Relación Empresarial - Middle Market- NAUCALPAN",
    "location": "Naucalpan, México, Mexico",
    "why": "location 'Naucalpan, México, Mexico' not India"
@@ -1532,6 +1572,12 @@
    "title": "Testing Intermediate Analyst",
    "location": "Irving, Texas, United States",
    "why": "location 'Irving, Texas, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Application Support Analyst",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
   },
   {
    "company": "Barclays",
