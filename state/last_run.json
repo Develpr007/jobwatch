@@ -1,30 +1,26 @@
 {
- "when": "2026-12-26 18:43 IST",
- "sources_ok": 491,
+ "when": "2026-12-27 03:23 IST",
+ "sources_ok": 494,
  "sources_failed": [
   [
    "JPMorgan Chase",
    "RuntimeError: oracle 302"
   ],
   [
-   "Northern Trust",
-   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
+   "Alvarez & Marsal India",
+   "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
   ],
   [
    "Accenture India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
-   "Alvarez & Marsal India",
-   "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
+   "Expedia Group",
+   "RuntimeError: html 403 for https://careers.expediagroup.com/jobs/?location=India"
   ],
   [
    "PwC India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
-  ],
-  [
-   "Icertis",
-   "RuntimeError: oracle 302"
   ],
   [
    "Ameriprise Financial India",
@@ -65,10 +61,6 @@
   [
    "Ecom Express",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://ecomexpress.in/career\nCall log:\n  - navigating to \"https://ecomexpress.in/career\", waiting until \"commit\"\n"
-  ],
-  [
-   "FirstCry",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.firstcry.com/careers\", waiting until \"commit\"\n"
   ],
   [
    "SBI Card",
@@ -119,10 +111,6 @@
    "RuntimeError: Page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at https://jobs.marksandspencer.com/\nCall log:\n  - navigating to \"https://jobs.marksandspencer.com/\", waiting un"
   ],
   [
-   "Maersk India (GSC)",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.maersk.com/careers/vacancies\", waiting until \"commit\"\n"
-  ],
-  [
    "GEP Worldwide",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobsindia-apac-gep.icims.com/jobs/search?ss=1\nCall log:\n  - navigating to \"https://jobsindia-apac-gep.icims.com"
   ],
@@ -157,24 +145,24 @@
   "LatentView Analytics",
   "ZS Associates",
   "Myntra",
-  "Zomato / Blinkit / Hyperpure / District (Eternal)",
   "Zepto",
+  "Zomato / Blinkit / Hyperpure / District (Eternal)",
   "Nykaa",
   "Flipkart",
-  "Swiggy",
   "Zerodha",
+  "Swiggy",
+  "Dream11 (Dream Sports)",
   "Navi",
   "Ola",
-  "Dream11 (Dream Sports)",
   "Cars24",
   "Delhivery",
   "Tata 1mg",
-  "PhysicsWallah",
   "Nestle India",
   "Grant Thornton Bharat",
   "Bajaj Finserv",
   "Sattva Consulting",
   "Cartesian Consulting",
+  "Everest Group",
   "Accordion (Merilytics)",
   "MathCo",
   "Hexaware",
@@ -188,17 +176,19 @@
   "Emami",
   "Britannia",
   "Schneider Electric India",
-  "Credit Agricole CIB",
+  "Philips India",
   "Levi Strauss India",
+  "Credit Agricole CIB",
   "FactSet",
   "Acuity Analytics (Acuity Knowledge Partners)",
   "Pine Labs",
   "Setu",
   "Slice",
-  "Acko",
-  "Go Digit Insurance",
   "INDmoney",
+  "Acko",
+  "BigBasket",
   "Pepperfry",
+  "Rapido",
   "Porter",
   "XpressBees",
   "ixigo",
@@ -207,21 +197,21 @@
   "Dailyhunt (VerSe)",
   "Practo",
   "PharmEasy",
-  "HealthifyMe",
   "Housing.com",
+  "HealthifyMe",
   "Moglix",
-  "Infra.Market",
   "OfBusiness",
+  "Infra.Market",
   "Ather Energy",
   "Unacademy",
-  "IndusInd Bank",
   "RBL Bank",
   "AU Small Finance Bank",
+  "IndusInd Bank",
   "Federal Bank",
   "L&T Finance",
   "Poonawalla Fincorp",
-  "ICICI Prudential Life",
   "Cholamandalam Investment & Finance",
+  "ICICI Prudential Life",
   "HDFC Life",
   "SBI Life",
   "Tata AIA Life",
@@ -232,17 +222,16 @@
   "Niva Bupa",
   "Care Health Insurance",
   "Star Health",
-  "Tata Asset Management",
   "HDFC AMC",
+  "Tata Asset Management",
   "SBI Funds Management",
   "Nippon Life India Asset Management",
-  "Kotak Mahindra AMC",
   "ICICI Prudential AMC",
+  "Kotak Mahindra AMC",
   "IIFL Finance",
   "ICICI Securities",
   "Mirae Asset India",
   "BSE",
-  "NPCI",
   "CDSL",
   "BharatPe",
   "Dhan (Raise Securities)",
@@ -250,20 +239,22 @@
   "Uni Cards",
   "Kissht",
   "Money View",
+  "M2P Fintech",
   "IDfy",
   "CleverTap",
-  "Darwinbox",
   "WebEngage",
   "LeadSquared",
   "Unicommerce",
   "Zluri",
   "Capillary Technologies",
-  "Rocketlane",
   "Hasura",
+  "Rocketlane",
   "Atlan",
   "Haptik",
+  "Spinny",
   "CarTrade Tech",
   "Info Edge (Naukri/99acres)",
+  "CarDekho (GirnarSoft)",
   "Square Yards",
   "Nazara Technologies",
   "OLX India",
@@ -271,9 +262,9 @@
   "Yulu",
   "Simple Energy",
   "ChargeZone",
+  "Jumbotail",
   "Battery Smart",
   "Log9 Materials",
-  "Jumbotail",
   "Shadowfax",
   "Fleetx",
   "Pando",
@@ -284,8 +275,8 @@
   "FreshToHome",
   "Testbook",
   "Eruditus",
-  "Simplilearn",
   "Bread Financial India",
+  "Simplilearn",
   "Principal Global Services",
   "Daimler Truck Innovation Center India",
   "Mercedes-Benz Research & Development India",
@@ -293,8 +284,8 @@
   "Mordor Intelligence",
   "MarketsandMarkets",
   "GlobalData India",
-  "HGS (Hinduja Global Solutions)",
   "Infogain",
+  "HGS (Hinduja Global Solutions)",
   "Gallagher India (GCC)",
   "Kroll India",
   "Nexdigm",
@@ -302,83 +293,33 @@
   "Cognitio Analytics",
   "Decathlon India",
   "Wakefit",
-  "Haldiram's",
   "The Souled Store",
   "Pernod Ricard India",
+  "Haldiram's",
   "Jubilant FoodWorks",
   "Zydus Wellness",
   "Pidilite",
-  "LG Electronics India",
   "Voltas",
+  "LG Electronics India",
   "Godrej & Boyce (Godrej Enterprises)",
   "Escorts Kubota",
+  "Ashok Leyland",
+  "MG Motor India",
   "Vedanta",
   "JSW Group",
   "Allcargo"
  ],
- "relevant_open": 1054,
- "new": [
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice - NAPS",
-   "url": "https://careers.ihcltata.com/IHCL/job/Bekal-Apprentice-NAPS-KL-671319/54655680/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-26",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "2dcd84e43ba5f8da"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice - NAPS",
-   "url": "https://careers.ihcltata.com/IHCL/job/Bekal-Apprentice-NAPS-KL-671319/54655680/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-26",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "2dcd84e43ba5f8da"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice - NAPS",
-   "url": "https://careers.ihcltata.com/IHCL/job/Bekal-Apprentice-NAPS-KL-671319/54655680/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-26",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "2dcd84e43ba5f8da"
-  }
- ],
+ "relevant_open": 1073,
+ "new": [],
  "dropped_after_reading": [
   {
-   "company": "Evernorth / Cigna India",
-   "title": "Planning Analyst - Cigna Healthcare",
-   "url": "https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/Bengaluru-India/Planning-Analyst---Cigna-Healthcare_26014684",
-   "why": "asks 3+ years"
+   "company": "HSBC",
+   "title": "CA Industrial Trainee",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612933221",
+   "why": "requires CA"
   }
  ],
  "rejected_sample": [
-  {
-   "company": "HSBC",
-   "title": "Data Scientist, CIB Business Risk",
-   "location": "Bangalore, Karnataka, India",
-   "why": "excluded keyword"
-  },
   {
    "company": "HSBC",
    "title": "Senior Associate - Employee Workplace Solutions",
@@ -423,15 +364,21 @@
   },
   {
    "company": "HSBC",
-   "title": "Production Support, SQL, Unix / Senior Consultant Specialist",
-   "location": "Pune, Maharashtra, India",
+   "title": "Principal Engineer",
+   "location": "Hyderabad, Telangana, India",
    "why": "excluded keyword"
   },
   {
    "company": "HSBC",
-   "title": "Principal Engineer",
-   "location": "Hyderabad, Telangana, India",
-   "why": "excluded keyword"
+   "title": "Assistant Vice President Premier Relationship Manager",
+   "location": "Mumbai, Maharashtra, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Citi",
+   "title": "Data Quality Analyst 1, Officer",
+   "location": "City of Taguig, Metro Manila, Philippines",
+   "why": "location 'City of Taguig, Metro Manila, Philippines' not India"
   },
   {
    "company": "Citi",
@@ -695,12 +642,6 @@
    "company": "Citi",
    "title": "Senior Python Developer - Commodities Index - Assistant Vice President",
    "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Apigee API Platform Engineer",
-   "location": "Chennai, Tamil Nadu, India",
    "why": "excluded keyword"
   },
   {
@@ -1185,12 +1126,6 @@
   },
   {
    "company": "Citi",
-   "title": "Quality Assurance and User Acceptance Testing Analyst",
-   "location": "Chennai, Tamil Nadu, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
    "title": "Senior Software Engineer (Equities Market Making) - Vice President",
    "location": "Singapore, Singapore, Singapore",
    "why": "location 'Singapore, Singapore, Singapore' not India"
@@ -1258,12 +1193,6 @@
   {
    "company": "Citi",
    "title": "Applications Development Sr Programmer Analyst - Assistant Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Java, Spring Boot and AI Developer",
    "location": "Pune, Maharashtra, India",
    "why": "excluded keyword"
   },
@@ -1580,6 +1509,18 @@
    "why": "location 'Mississauga, Ontario, Canada' not India"
   },
   {
+   "company": "Citi",
+   "title": "Markets Data Risk Senior Lead Analyst - SVP",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Applications Support/ DevOps Engineer - Assistant Vice President",
+   "location": "New Castle, Delaware, United States",
+   "why": "location 'New Castle, Delaware, United States' not India"
+  },
+  {
    "company": "Barclays",
    "title": "VP, Technology & Operations Executive Recruiter, India",
    "location": "Pune, India",
@@ -1890,12 +1831,6 @@
    "title": "Equity Research Biotech, AVP",
    "location": "New York, United States",
    "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Investments Services Platforms, VP",
-   "location": "Singapore, Singapore",
-   "why": "location 'Singapore, Singapore' not India"
   },
   {
    "company": "Barclays",
@@ -2708,6 +2643,12 @@
    "why": "location 'Prague, Czechia' not India"
   },
   {
+   "company": "Barclays",
+   "title": "PCM Product Commercialisation Manager",
+   "location": "United Arab Emirates",
+   "why": "location 'United Arab Emirates' not India"
+  },
+  {
    "company": "Macquarie",
    "title": "Macquarie Group Home Page",
    "location": "",
@@ -2770,6 +2711,12 @@
   {
    "company": "Macquarie",
    "title": "2027 People and Culture Summer Internship Program",
+   "location": "",
+   "why": "location '' not India"
+  },
+  {
+   "company": "Macquarie",
+   "title": "Expression of Interest | Banking and Financial Services Risk",
    "location": "",
    "why": "location '' not India"
   }
