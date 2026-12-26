@@ -1,14 +1,14 @@
 {
- "when": "2026-12-25 19:22 IST",
- "sources_ok": 496,
+ "when": "2026-12-26 04:28 IST",
+ "sources_ok": 493,
  "sources_failed": [
   [
    "JPMorgan Chase",
    "RuntimeError: oracle 302"
   ],
   [
-   "Northern Trust",
-   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
+   "Alvarez & Marsal India",
+   "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
   ],
   [
    "PwC India",
@@ -17,10 +17,6 @@
   [
    "Accenture India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
-  ],
-  [
-   "Alvarez & Marsal India",
-   "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
   ],
   [
    "Ameriprise Financial India",
@@ -75,6 +71,10 @@
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.yes.bank.in/about-us/careers\", waiting until \"commit\"\n"
   ],
   [
+   "Motilal Oswal",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.motilaloswalgroup.com/careers\", waiting until \"commit\"\n"
+  ],
+  [
    "NSDL",
    "RuntimeError: Page.goto: net::ERR_CONNECTION_RESET at https://nsdl.co.in/about/careers.php\nCall log:\n  - navigating to \"https://nsdl.co.in/about/careers.php\", waiting until \""
   ],
@@ -95,12 +95,24 @@
    "RuntimeError: Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://careers.bizongo.com/\nCall log:\n  - navigating to \"https://careers.bizongo.com/\", waiting until \"commit\"\n"
   ],
   [
+   "FarEye",
+   "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://fareye.darwinbox.in/ms/candidate/careers\nCall log:\n  - navigating to \"https://fareye.darwinbox.in/ms/candidate/"
+  ],
+  [
    "Country Delight",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.countrydelight.in/\nCall log:\n  - navigating to \"https://careers.countrydelight.in/\", waiting until \"com"
   ],
   [
+   "Rivigo",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://rivigo.com/careers\", waiting until \"commit\"\n"
+  ],
+  [
    "AB InBev GCC Bengaluru",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.ab-inbev.com/\nCall log:\n  - navigating to \"https://careers.ab-inbev.com/\", waiting until \"commit\"\n"
+  ],
+  [
+   "Marks & Spencer India (Bengaluru)",
+   "RuntimeError: Page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at https://jobs.marksandspencer.com/\nCall log:\n  - navigating to \"https://jobs.marksandspencer.com/\", waiting un"
   ],
   [
    "GEP Worldwide",
@@ -144,18 +156,16 @@
   "Swiggy",
   "Zerodha",
   "Navi",
-  "Dream11 (Dream Sports)",
   "Ola",
+  "Dream11 (Dream Sports)",
   "Cars24",
   "Delhivery",
   "Tata 1mg",
-  "PhysicsWallah",
   "Nestle India",
   "Grant Thornton Bharat",
   "Bajaj Finserv",
   "Sattva Consulting",
   "Cartesian Consulting",
-  "Everest Group",
   "Accordion (Merilytics)",
   "MathCo",
   "Hexaware",
@@ -163,8 +173,8 @@
   "Reliance Industries",
   "Tata Motors",
   "Marico",
-  "TVS Motor",
   "Godrej Consumer Products",
+  "TVS Motor",
   "Dabur",
   "Emami",
   "Britannia",
@@ -181,25 +191,28 @@
   "Acko",
   "Go Digit Insurance",
   "Pepperfry",
+  "BigBasket",
   "Rapido",
   "Porter",
-  "BigBasket",
-  "XpressBees",
   "Games24x7",
+  "XpressBees",
   "ixigo",
   "MPL",
   "Dailyhunt (VerSe)",
   "Practo",
   "PharmEasy",
   "Housing.com",
+  "HealthifyMe",
   "Moglix",
   "OfBusiness",
   "Infra.Market",
+  "Unacademy",
   "Ather Energy",
   "RBL Bank",
   "IndusInd Bank",
   "AU Small Finance Bank",
   "Federal Bank",
+  "Bandhan Bank",
   "L&T Finance",
   "Poonawalla Fincorp",
   "Cholamandalam Investment & Finance",
@@ -217,33 +230,34 @@
   "Star Health",
   "HDFC AMC",
   "SBI Funds Management",
-  "Nippon Life India Asset Management",
   "Kotak Mahindra AMC",
+  "Nippon Life India Asset Management",
   "ICICI Prudential AMC",
+  "IIFL Finance",
   "ICICI Securities",
   "Mirae Asset India",
   "BSE",
   "CDSL",
-  "smallcase",
+  "BharatPe",
   "Dhan (Raise Securities)",
+  "smallcase",
   "Uni Cards",
   "Kissht",
   "Money View",
-  "M2P Fintech",
   "IDfy",
-  "Darwinbox",
   "CleverTap",
+  "Darwinbox",
   "WebEngage",
   "LeadSquared",
   "Unicommerce",
   "Zluri",
   "Capillary Technologies",
-  "Hasura",
   "Rocketlane",
+  "Hasura",
   "Atlan",
   "Haptik",
-  "Spinny",
   "CarDekho (GirnarSoft)",
+  "Spinny",
   "CarTrade Tech",
   "Info Edge (Naukri/99acres)",
   "Square Yards",
@@ -257,10 +271,9 @@
   "Battery Smart",
   "Log9 Materials",
   "Shadowfax",
+  "Locus",
   "Pando",
   "Fleetx",
-  "Locus",
-  "FarEye",
   "Loadshare",
   "Snapdeal",
   "DeHaat",
@@ -268,9 +281,9 @@
   "Testbook",
   "Eruditus",
   "Simplilearn",
-  "Principal Global Services",
   "Bread Financial India",
-  "Marks & Spencer India (Bengaluru)",
+  "Principal Global Services",
+  "Maersk India (GSC)",
   "Daimler Truck Innovation Center India",
   "Mercedes-Benz Research & Development India",
   "Affine",
@@ -281,269 +294,166 @@
   "Infogain",
   "Gallagher India (GCC)",
   "Kroll India",
-  "Nexdigm",
   "Lumenore",
+  "Nexdigm",
   "Cognitio Analytics",
   "Decathlon India",
-  "The Souled Store",
-  "Pernod Ricard India",
-  "Haldiram's",
   "Wakefit",
+  "The Souled Store",
+  "Haldiram's",
+  "Pernod Ricard India",
   "Jubilant FoodWorks",
   "Zydus Wellness",
   "Pidilite",
   "Voltas",
-  "LG Electronics India",
   "Godrej & Boyce (Godrej Enterprises)",
-  "MG Motor India",
+  "LG Electronics India",
   "Escorts Kubota",
+  "MG Motor India",
+  "Ashok Leyland",
   "Vedanta",
-  "JSW Group"
+  "JSW Group",
+  "Allcargo"
  ],
- "relevant_open": 992,
+ "relevant_open": 1080,
  "new": [
   {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting PI - AMI - CNS - BC - Marketing Sales & Service - New Delhi",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Consultant-Business-Consulting-PI-AMI-CNS-BC-Marketing-Sales-&-Service-New-Delhi-Nati-110037/1469314833/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Invesco",
+   "title": "Compliance Analyst",
+   "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Hyderabad-Telangana/Compliance-Analyst_R-16309-1",
+   "location": "Hyderabad, Telangana",
+   "posted": "Posted 14 Days Ago",
+   "source": "workday",
    "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "externalPath": "/job/Hyderabad-Telangana/Compliance-Analyst_R-16309-1",
+    "category": "Finance, Insurance & Research",
+    "found": "2026-12-26",
+    "posted": "2026-12-12",
+    "verdict": "no experience stated"
    },
-   "key": "0403db80fc47e676"
+   "key": "55e573326ed266bf"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting PI - AMI - CNS - BC - Marketing Sales & Service - New Delhi",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Consultant-Business-Consulting-PI-AMI-CNS-BC-Marketing-Sales-&-Service-New-Delhi-Nati-110037/1469314833/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Caterpillar India",
+   "title": "Business Intelligence Analyst",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Bangalore-Karnataka/Business-Intelligence-Analyst_R0000409675",
+   "location": "Bangalore, Karnataka",
+   "posted": "Posted 7 Days Ago",
+   "source": "workday",
    "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "externalPath": "/job/Bangalore-Karnataka/Business-Intelligence-Analyst_R0000409675",
+    "category": "Global Capability Centres",
+    "found": "2026-12-26",
+    "posted": "2026-12-19",
+    "verdict": "no experience stated"
    },
-   "key": "0403db80fc47e676"
+   "key": "a0b88c0f76875b1e"
   },
   {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting PI - AMI - CNS - BC - Marketing Sales & Service - New Delhi",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Consultant-Business-Consulting-PI-AMI-CNS-BC-Marketing-Sales-&-Service-New-Delhi-Nati-110037/1469314833/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Caterpillar India",
+   "title": "Material Planning Analyst",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Chhatrapati-Sambhaji-Nagar--Maharashtra/Material-Planning-Analyst_R0000410086",
+   "location": "Chhatrapati Sambhaji Nagar,  Maharashtra",
+   "posted": "Posted 4 Days Ago",
+   "source": "workday",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "externalPath": "/job/Chhatrapati-Sambhaji-Nagar--Maharashtra/Material-Planning-Analyst_R0000410086",
+    "category": "Global Capability Centres",
+    "found": "2026-12-26",
+    "posted": "2026-12-22",
+    "verdict": "no experience stated"
    },
-   "key": "0403db80fc47e676"
+   "key": "db09b3a95a1c0345"
   },
   {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting PI - AMI - CNS - BC - Marketing Sales & Service - New Delhi",
-   "url": "https://careers.ey.com/ey/job/New-Delhi-Consultant-Business-Consulting-PI-AMI-CNS-BC-Marketing-Sales-&-Service-New-Delhi-Nati-110037/1469314833/",
-   "location": "New Delhi, National Capital Territory, IN, 110037",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Caterpillar India",
+   "title": "Material Planning Analyst",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Chhatrapati-Sambhaji-Nagar--Maharashtra/Material-Planning-Analyst_R0000410088",
+   "location": "Chhatrapati Sambhaji Nagar,  Maharashtra",
+   "posted": "Posted 4 Days Ago",
+   "source": "workday",
    "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "externalPath": "/job/Chhatrapati-Sambhaji-Nagar--Maharashtra/Material-Planning-Analyst_R0000410088",
+    "category": "Global Capability Centres",
+    "found": "2026-12-26",
+    "posted": "2026-12-22",
+    "verdict": "no experience stated"
    },
-   "key": "0403db80fc47e676"
+   "key": "1c3ef9986a8f2dfd"
   },
   {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice - NAPS",
-   "url": "https://careers.ihcltata.com/IHCL/job/New-Delhi-Apprentice-NAPS-Nati-110011/54652280/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
+   "company": "Caterpillar India",
+   "title": "Material Planning Analyst",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Chhatrapati-Sambhaji-Nagar--Maharashtra/Material-Planning-Analyst_R0000410084-1",
+   "location": "Chhatrapati Sambhaji Nagar,  Maharashtra",
+   "posted": "Posted 4 Days Ago",
+   "source": "workday",
    "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "externalPath": "/job/Chhatrapati-Sambhaji-Nagar--Maharashtra/Material-Planning-Analyst_R0000410084-1",
+    "category": "Global Capability Centres",
+    "found": "2026-12-26",
+    "posted": "2026-12-22",
+    "verdict": "no experience stated"
    },
-   "key": "14c1b1910d550d9f"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice - NAPS",
-   "url": "https://careers.ihcltata.com/IHCL/job/New-Delhi-Apprentice-NAPS-Nati-110011/54652280/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "14c1b1910d550d9f"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice - NAPS",
-   "url": "https://careers.ihcltata.com/IHCL/job/New-Delhi-Apprentice-NAPS-Nati-110011/54652280/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "14c1b1910d550d9f"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Gwalior-Apprentice-MP-474009/54653380/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f2a984774548013e"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Gwalior-Apprentice-MP-474009/54653380/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f2a984774548013e"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/IHCL/job/Gwalior-Apprentice-MP-474009/54653380/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "f2a984774548013e"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice - NAPS",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-NAPS-MH-400005/54653280/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "df6172172246c86f"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice - NAPS",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-NAPS-MH-400005/54653280/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "df6172172246c86f"
-  },
-  {
-   "company": "IHCL (Taj)",
-   "title": "Apprentice - NAPS",
-   "url": "https://careers.ihcltata.com/IHCL/job/Mumbai-Apprentice-NAPS-MH-400005/54653280/",
-   "location": "",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "df6172172246c86f"
-  },
-  {
-   "company": "Trent (Westside/Zudio)",
-   "title": "Apprentice",
-   "url": "https://careers.trentlimited.com/job/W264-vapi-gujarat%28W264%29-Apprentice-Guja/62671944/",
-   "location": "Location W264-vapi-gujarat(W264), Gujarat, India",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consumer, Retail, Auto & Industrial",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "510b4efc3175f1ec"
-  },
-  {
-   "company": "Trent (Westside/Zudio)",
-   "title": "Apprentice",
-   "url": "https://careers.trentlimited.com/job/W264-vapi-gujarat%28W264%29-Apprentice-Guja/62671944/",
-   "location": "Location W264-vapi-gujarat(W264), Gujarat, India",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consumer, Retail, Auto & Industrial",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "510b4efc3175f1ec"
-  },
-  {
-   "company": "Trent (Westside/Zudio)",
-   "title": "Apprentice",
-   "url": "https://careers.trentlimited.com/job/W264-vapi-gujarat%28W264%29-Apprentice-Guja/62671944/",
-   "location": "Location W264-vapi-gujarat(W264), Gujarat, India",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consumer, Retail, Auto & Industrial",
-    "found": "2026-12-25",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "510b4efc3175f1ec"
+   "key": "a561da4c15fbb44c"
   }
  ],
- "dropped_after_reading": [],
+ "dropped_after_reading": [
+  {
+   "company": "Northern Trust",
+   "title": "Consultant, Capability & Industry",
+   "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Consultant--Capability---Industry_R163922-1",
+   "why": "asks 5+ years"
+  },
+  {
+   "company": "Invesco",
+   "title": "FOO Analyst I, Platform Management",
+   "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Hyderabad-Telangana/FOO-Analyst-II--Platform-Management_R-15487",
+   "why": "asks 3+ years"
+  },
+  {
+   "company": "Chevron ENGINE Bengaluru",
+   "title": "Third Party Analyst",
+   "url": "https://chevron.wd5.myworkdayjobs.com/en-US/jobs/job/Bengaluru-Karnataka-India/Third-Party-Analyst_R000075720",
+   "why": "asks 5+ years"
+  },
+  {
+   "company": "Caterpillar India",
+   "title": "IT Analyst Applications",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Bangalore-Karnataka/IT-Analyst-Applications_R0000409678",
+   "why": "asks 2+ years"
+  },
+  {
+   "company": "Caterpillar India",
+   "title": "Material Planning Analyst",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Chhatrapati-Sambhaji-Nagar--Maharashtra/Material-Planning-Analyst_R0000410377",
+   "why": "asks 8+ years"
+  },
+  {
+   "company": "Caterpillar India",
+   "title": "IT Analyst Applications",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Bangalore-Karnataka/IT-Analyst-Applications_R0000407436",
+   "why": "asks 2+ years"
+  },
+  {
+   "company": "Caterpillar India",
+   "title": "Supply Chain Planning Analyst",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Chhatrapati-Sambhaji-Nagar--Maharashtra/Supply-Chain-Planning-Analyst_R0000410640",
+   "why": "asks 6+ years"
+  },
+  {
+   "company": "Caterpillar India",
+   "title": "Supply Chain Planning Analyst",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Chhatrapati-Sambhaji-Nagar--Maharashtra/Supply-Chain-Planning-Analyst_R0000410638",
+   "why": "asks 6+ years"
+  },
+  {
+   "company": "Caterpillar India",
+   "title": "Parts and Service Consultant",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Chennai-Tamil-Nadu/Parts-and-Service-Consultant_R0000410118",
+   "why": "asks 8+ years"
+  }
+ ],
  "rejected_sample": [
   {
    "company": "HSBC",
@@ -603,6 +513,12 @@
    "company": "HSBC",
    "title": "Principal Engineer",
    "location": "Hyderabad, Telangana, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "VP, Technology & Operations Executive Recruiter, India",
+   "location": "Pune, India",
    "why": "excluded keyword"
   },
   {
@@ -1552,12 +1468,6 @@
    "title": "Financial Institutions - Cash Sales Manager",
    "location": "Frankfurt am Main, Germany",
    "why": "location 'Frankfurt am Main, Germany' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Equity Research Aerospace & Defense/Defense Tech, AVP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
   },
   {
    "company": "Barclays",
