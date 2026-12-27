@@ -1,10 +1,10 @@
 {
- "when": "2026-12-27 03:23 IST",
- "sources_ok": 494,
+ "when": "2026-12-27 11:20 IST",
+ "sources_ok": 497,
  "sources_failed": [
   [
-   "JPMorgan Chase",
-   "RuntimeError: oracle 302"
+   "PwC India",
+   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
    "Alvarez & Marsal India",
@@ -12,14 +12,6 @@
   ],
   [
    "Accenture India",
-   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
-  ],
-  [
-   "Expedia Group",
-   "RuntimeError: html 403 for https://careers.expediagroup.com/jobs/?location=India"
-  ],
-  [
-   "PwC India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
@@ -51,16 +43,16 @@
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.spglobal.com/jobs?location=India\", waiting until \"commit\"\n"
   ],
   [
-   "MSCI",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.msci.com/job-search?production__mscicare2201__sort-rank%5BrefinementList%5D%5B"
-  ],
-  [
    "ICICI Bank",
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.icici.bank.in/CareerApplicant/Career/Home\", waiting until \"commit\"\n"
   ],
   [
    "Ecom Express",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://ecomexpress.in/career\nCall log:\n  - navigating to \"https://ecomexpress.in/career\", waiting until \"commit\"\n"
+  ],
+  [
+   "FirstCry",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.firstcry.com/careers\", waiting until \"commit\"\n"
   ],
   [
    "SBI Card",
@@ -107,10 +99,6 @@
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.ab-inbev.com/\nCall log:\n  - navigating to \"https://careers.ab-inbev.com/\", waiting until \"commit\"\n"
   ],
   [
-   "Marks & Spencer India (Bengaluru)",
-   "RuntimeError: Page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at https://jobs.marksandspencer.com/\nCall log:\n  - navigating to \"https://jobs.marksandspencer.com/\", waiting un"
-  ],
-  [
    "GEP Worldwide",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobsindia-apac-gep.icims.com/jobs/search?ss=1\nCall log:\n  - navigating to \"https://jobsindia-apac-gep.icims.com"
   ],
@@ -140,7 +128,6 @@
   "Fitch Group",
   "Bank of America",
   "BNP Paribas",
-  "NatWest Group",
   "KPMG India",
   "LatentView Analytics",
   "ZS Associates",
@@ -151,18 +138,18 @@
   "Flipkart",
   "Zerodha",
   "Swiggy",
-  "Dream11 (Dream Sports)",
   "Navi",
   "Ola",
+  "Dream11 (Dream Sports)",
   "Cars24",
   "Delhivery",
   "Tata 1mg",
+  "PhysicsWallah",
   "Nestle India",
   "Grant Thornton Bharat",
   "Bajaj Finserv",
   "Sattva Consulting",
   "Cartesian Consulting",
-  "Everest Group",
   "Accordion (Merilytics)",
   "MathCo",
   "Hexaware",
@@ -170,13 +157,12 @@
   "Reliance Industries",
   "Tata Motors",
   "Marico",
-  "TVS Motor",
   "Godrej Consumer Products",
+  "TVS Motor",
   "Dabur",
   "Emami",
   "Britannia",
   "Schneider Electric India",
-  "Philips India",
   "Levi Strauss India",
   "Credit Agricole CIB",
   "FactSet",
@@ -186,10 +172,11 @@
   "Slice",
   "INDmoney",
   "Acko",
+  "Go Digit Insurance",
   "BigBasket",
   "Pepperfry",
-  "Rapido",
   "Porter",
+  "Rapido",
   "XpressBees",
   "ixigo",
   "Games24x7",
@@ -202,12 +189,12 @@
   "Moglix",
   "OfBusiness",
   "Infra.Market",
-  "Ather Energy",
   "Unacademy",
+  "Ather Energy",
   "RBL Bank",
-  "AU Small Finance Bank",
   "IndusInd Bank",
   "Federal Bank",
+  "AU Small Finance Bank",
   "L&T Finance",
   "Poonawalla Fincorp",
   "Cholamandalam Investment & Finance",
@@ -216,24 +203,25 @@
   "SBI Life",
   "Tata AIA Life",
   "Bajaj Allianz (Bajaj General / Bajaj Life)",
-  "HDFC ERGO",
   "ICICI Lombard",
+  "HDFC ERGO",
   "Axis Max Life Insurance",
   "Niva Bupa",
   "Care Health Insurance",
-  "Star Health",
-  "HDFC AMC",
   "Tata Asset Management",
+  "HDFC AMC",
+  "Star Health",
   "SBI Funds Management",
   "Nippon Life India Asset Management",
-  "ICICI Prudential AMC",
   "Kotak Mahindra AMC",
+  "ICICI Prudential AMC",
   "IIFL Finance",
-  "ICICI Securities",
   "Mirae Asset India",
+  "ICICI Securities",
   "BSE",
   "CDSL",
   "BharatPe",
+  "NPCI",
   "Dhan (Raise Securities)",
   "smallcase",
   "Uni Cards",
@@ -242,19 +230,20 @@
   "M2P Fintech",
   "IDfy",
   "CleverTap",
+  "Darwinbox",
   "WebEngage",
   "LeadSquared",
   "Unicommerce",
   "Zluri",
   "Capillary Technologies",
-  "Hasura",
   "Rocketlane",
+  "Hasura",
   "Atlan",
   "Haptik",
   "Spinny",
+  "CarDekho (GirnarSoft)",
   "CarTrade Tech",
   "Info Edge (Naukri/99acres)",
-  "CarDekho (GirnarSoft)",
   "Square Yards",
   "Nazara Technologies",
   "OLX India",
@@ -263,18 +252,19 @@
   "Simple Energy",
   "ChargeZone",
   "Jumbotail",
-  "Battery Smart",
   "Log9 Materials",
+  "Battery Smart",
+  "Ninjacart",
   "Shadowfax",
   "Fleetx",
-  "Pando",
   "Locus",
+  "Pando",
   "Loadshare",
   "Snapdeal",
   "DeHaat",
   "FreshToHome",
-  "Testbook",
   "Eruditus",
+  "Testbook",
   "Bread Financial India",
   "Simplilearn",
   "Principal Global Services",
@@ -284,41 +274,34 @@
   "Mordor Intelligence",
   "MarketsandMarkets",
   "GlobalData India",
-  "Infogain",
   "HGS (Hinduja Global Solutions)",
+  "Infogain",
   "Gallagher India (GCC)",
   "Kroll India",
   "Nexdigm",
   "Lumenore",
   "Cognitio Analytics",
   "Decathlon India",
-  "Wakefit",
+  "Haldiram's",
   "The Souled Store",
   "Pernod Ricard India",
-  "Haldiram's",
+  "Wakefit",
   "Jubilant FoodWorks",
   "Zydus Wellness",
   "Pidilite",
   "Voltas",
   "LG Electronics India",
   "Godrej & Boyce (Godrej Enterprises)",
+  "MG Motor India",
   "Escorts Kubota",
   "Ashok Leyland",
-  "MG Motor India",
   "Vedanta",
-  "JSW Group",
-  "Allcargo"
+  "Allcargo",
+  "JSW Group"
  ],
- "relevant_open": 1073,
+ "relevant_open": 1057,
  "new": [],
- "dropped_after_reading": [
-  {
-   "company": "HSBC",
-   "title": "CA Industrial Trainee",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612933221",
-   "why": "requires CA"
-  }
- ],
+ "dropped_after_reading": [],
  "rejected_sample": [
   {
    "company": "HSBC",
@@ -1618,12 +1601,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Test Engineer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
    "title": ".Net Developer",
    "location": "Pune, India",
    "why": "excluded keyword"
@@ -1643,12 +1620,6 @@
   {
    "company": "Barclays",
    "title": "Network Engineering CORE",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "AI & Automation Engineer",
    "location": "Pune, India",
    "why": "excluded keyword"
   },
@@ -1978,12 +1949,6 @@
   },
   {
    "company": "Barclays",
-   "title": "AVP - PC Prime Equities",
-   "location": "Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
    "title": "Head of Cash & Liquidity PBWM EME",
    "location": "Geneva, Switzerland",
    "why": "location 'Geneva, Switzerland' not India"
@@ -2149,12 +2114,6 @@
    "title": "Transaction Execution Analyst",
    "location": "London, United Kingdom",
    "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Assistant Vice President - Treasury Hedge Accounting",
-   "location": "Chennai, India; Noida, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -2368,12 +2327,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Financial Institutions - Cash Sales Manager - Amsterdam",
-   "location": "Amsterdam, Netherlands",
-   "why": "location 'Amsterdam, Netherlands' not India"
-  },
-  {
-   "company": "Barclays",
    "title": "Relationship Director - Fiduciaries",
    "location": "St Peter Port, Guernsey",
    "why": "location 'St Peter Port, Guernsey' not India"
@@ -2389,12 +2342,6 @@
    "title": "Director - Private Banker",
    "location": "Singapore, Singapore",
    "why": "location 'Singapore, Singapore' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Financial Institutions - Cash Sales Manager - Paris",
-   "location": "Paris, France",
-   "why": "location 'Paris, France' not India"
   },
   {
    "company": "Barclays",
@@ -2437,18 +2384,6 @@
    "title": "Technical Product Owner",
    "location": "Bournemouth, United Kingdom",
    "why": "location 'Bournemouth, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Financial Institutions - Cash Sales Manager",
-   "location": "Frankfurt am Main, Germany",
-   "why": "location 'Frankfurt am Main, Germany' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Relationship Director- International Corporates",
-   "location": "Frankfurt am Main, Germany",
-   "why": "location 'Frankfurt am Main, Germany' not India"
   },
   {
    "company": "Barclays",
@@ -2527,12 +2462,6 @@
    "title": "Workday Specialist VP",
    "location": "Whippany, United States",
    "why": "location 'Whippany, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Cash Management Sales DACH and Nordics",
-   "location": "Frankfurt am Main, Germany",
-   "why": "location 'Frankfurt am Main, Germany' not India"
   },
   {
    "company": "Barclays",
@@ -2649,76 +2578,130 @@
    "why": "location 'United Arab Emirates' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Macquarie Group Home Page",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Quantitative Analytics Analyst Graduate Programme 2027 Singapore",
+   "location": "Singapore, Singapore",
+   "why": "location 'Singapore, Singapore' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Find out more",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Payroll Delivery Specialist",
+   "location": "Prague, Czechia",
+   "why": "location 'Prague, Czechia' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Featured jobs",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Reliability Service Engineer - Wholesale Lending",
+   "location": "Whippany, United States",
+   "why": "location 'Whippany, United States' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Set up a job alert",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Senior Risk Analytics Software Engineer - AVP",
+   "location": "Whippany, United States",
+   "why": "location 'Whippany, United States' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Off-cycle Real Assets Intern - MKIF",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Software Engineer VP",
+   "location": "Pune, India",
+   "why": "excluded keyword"
   },
   {
-   "company": "Macquarie",
-   "title": "Senior Change Manager",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Market Risk - Senior Support Lead - VP",
+   "location": "Whippany, United States",
+   "why": "location 'Whippany, United States' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Principal Software Engineer - Client Fulfilment",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Japan Securities Settlement AVP",
+   "location": "Tokyo, Japan",
+   "why": "location 'Tokyo, Japan' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Director, Product Specialist - Credit Product Development",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "US Product Development VP - Strategic Transactions Group",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Senior Full Stack Software Engineer - Data Services",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Mexico Settlement CTB",
+   "location": "Mexico City, Mexico",
+   "why": "location 'Mexico City, Mexico' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Java Engineer - Software builder experience",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Relationship Director - Coverage Officer Italy",
+   "location": "Milan, Italy",
+   "why": "location 'Milan, Italy' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "2027 People and Culture Summer Internship Program",
-   "location": "",
-   "why": "location '' not India"
+   "company": "JPMorgan Chase",
+   "title": "DO NOT APPLY - Business Validation Only",
+   "location": "San Diego, CA, United States",
+   "why": "location 'San Diego, CA, United States' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Expression of Interest | Banking and Financial Services Risk",
-   "location": "",
-   "why": "location '' not India"
+   "company": "JPMorgan Chase",
+   "title": "Full-Stack React Software Engineer III",
+   "location": "Jersey City, NJ, United States",
+   "why": "location 'Jersey City, NJ, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "DevOps Software Engineer III - CI/CD Release Automation",
+   "location": "Palo Alto, CA, United States",
+   "why": "location 'Palo Alto, CA, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Associate Banker, 30 Hours, Denton, TX Area - Multiple Locations",
+   "location": "Denton, TX, United States",
+   "why": "location 'Denton, TX, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Lead Software Engineer - Full Stack/Java/ React",
+   "location": "Palo Alto, CA, United States",
+   "why": "location 'Palo Alto, CA, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Lead Software Engineer- Java Lead",
+   "location": "Houston, TX, United States",
+   "why": "location 'Houston, TX, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Branch Operations Lead - Garland Rockwall Market - Garland, TX.",
+   "location": "Garland, TX, United States",
+   "why": "location 'Garland, TX, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Senior Product Delivery Associate - AI Foundations",
+   "location": "Columbus, OH, United States",
+   "why": "location 'Columbus, OH, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Associate Relationship Banker - Greater Baltimore Market -",
+   "location": "Dundalk, MD, United States",
+   "why": "location 'Dundalk, MD, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Experience Design - Small Business Branded Card, Executive Director",
+   "location": "New York, NY, United States",
+   "why": "location 'New York, NY, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Vice President, Corporate Travel Sales, Chase Travel",
+   "location": "United States",
+   "why": "location 'United States' not India"
   }
  ]
 }
