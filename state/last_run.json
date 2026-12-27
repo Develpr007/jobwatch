@@ -1,22 +1,26 @@
 {
- "when": "2026-12-27 18:53 IST",
+ "when": "2026-12-28 03:49 IST",
  "sources_ok": 497,
  "sources_failed": [
+  [
+   "JPMorgan Chase",
+   "RuntimeError: oracle 302"
+  ],
   [
    "Northern Trust",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
-   "Accenture India",
-   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
+   "Alvarez & Marsal India",
+   "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
   ],
   [
    "PwC India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
-   "Alvarez & Marsal India",
-   "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
+   "Accenture India",
+   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
    "Ameriprise Financial India",
@@ -61,10 +65,6 @@
   [
    "Yes Bank",
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.yes.bank.in/about-us/careers\", waiting until \"commit\"\n"
-  ],
-  [
-   "Motilal Oswal",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.motilaloswalgroup.com/careers\", waiting until \"commit\"\n"
   ],
   [
    "NSDL",
@@ -143,36 +143,40 @@
   "Dream11 (Dream Sports)",
   "Ola",
   "Cars24",
+  "Delhivery",
   "Tata 1mg",
   "PhysicsWallah",
   "Nestle India",
-  "Grant Thornton Bharat",
   "Bajaj Finserv",
+  "Grant Thornton Bharat",
   "Sattva Consulting",
   "Cartesian Consulting",
   "Accordion (Merilytics)",
   "MathCo",
   "Hexaware",
   "Infosys",
-  "Sutherland Global",
   "Reliance Industries",
   "Tata Motors",
   "Marico",
-  "Godrej Consumer Products",
   "TVS Motor",
-  "Dabur",
+  "Godrej Consumer Products",
   "Emami",
+  "Dabur",
   "Britannia",
   "Schneider Electric India",
   "Credit Agricole CIB",
   "Levi Strauss India",
   "FactSet",
+  "Acuity Analytics (Acuity Knowledge Partners)",
   "Pine Labs",
   "Setu",
   "Slice",
-  "INDmoney",
   "Acko",
+  "INDmoney",
+  "Go Digit Insurance",
   "Pepperfry",
+  "Rapido",
+  "BigBasket",
   "Porter",
   "XpressBees",
   "ixigo",
@@ -180,11 +184,14 @@
   "MPL",
   "Dailyhunt (VerSe)",
   "Practo",
+  "PharmEasy",
   "Housing.com",
+  "HealthifyMe",
   "Moglix",
-  "Infra.Market",
   "OfBusiness",
+  "Infra.Market",
   "Ather Energy",
+  "Unacademy",
   "RBL Bank",
   "AU Small Finance Bank",
   "IndusInd Bank",
@@ -192,8 +199,8 @@
   "L&T Finance",
   "Poonawalla Fincorp",
   "Cholamandalam Investment & Finance",
-  "ICICI Prudential Life",
   "HDFC Life",
+  "ICICI Prudential Life",
   "SBI Life",
   "Tata AIA Life",
   "Bajaj Allianz (Bajaj General / Bajaj Life)",
@@ -207,25 +214,33 @@
   "HDFC AMC",
   "SBI Funds Management",
   "Nippon Life India Asset Management",
-  "Kotak Mahindra AMC",
   "ICICI Prudential AMC",
+  "Kotak Mahindra AMC",
   "Mirae Asset India",
   "ICICI Securities",
+  "IIFL Finance",
   "BSE",
   "CDSL",
-  "Dhan (Raise Securities)",
+  "BharatPe",
   "smallcase",
+  "Dhan (Raise Securities)",
   "Uni Cards",
   "Kissht",
+  "Money View",
   "IDfy",
   "CleverTap",
+  "Darwinbox",
   "WebEngage",
   "Unicommerce",
+  "LeadSquared",
   "Zluri",
+  "Capillary Technologies",
   "Hasura",
   "Atlan",
   "Rocketlane",
   "Haptik",
+  "CarDekho (GirnarSoft)",
+  "Spinny",
   "CarTrade Tech",
   "Info Edge (Naukri/99acres)",
   "Square Yards",
@@ -236,11 +251,13 @@
   "Simple Energy",
   "ChargeZone",
   "Battery Smart",
-  "Jumbotail",
   "Log9 Materials",
+  "Jumbotail",
+  "Ninjacart",
   "Shadowfax",
   "Fleetx",
   "Pando",
+  "Locus",
   "Loadshare",
   "Snapdeal",
   "DeHaat",
@@ -253,6 +270,7 @@
   "Daimler Truck Innovation Center India",
   "Mercedes-Benz Research & Development India",
   "Affine",
+  "Mordor Intelligence",
   "MarketsandMarkets",
   "GlobalData India",
   "HGS (Hinduja Global Solutions)",
@@ -263,30 +281,58 @@
   "Lumenore",
   "Cognitio Analytics",
   "Decathlon India",
+  "Wakefit",
   "Haldiram's",
   "The Souled Store",
   "Pernod Ricard India",
-  "Wakefit",
   "Jubilant FoodWorks",
   "Zydus Wellness",
   "Pidilite",
   "Voltas",
-  "Godrej & Boyce (Godrej Enterprises)",
   "LG Electronics India",
+  "Godrej & Boyce (Godrej Enterprises)",
   "Escorts Kubota",
+  "Ashok Leyland",
+  "MG Motor India",
   "Vedanta",
-  "JSW Group"
+  "JSW Group",
+  "Allcargo"
  ],
- "relevant_open": 1077,
- "new": [],
- "dropped_after_reading": [
+ "relevant_open": 1067,
+ "new": [
   {
-   "company": "Carrier India",
-   "title": "HVAC Total Line Sales for (AP & TS States ) for Strategic Account",
-   "url": "https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/IND2191-No-7-1-617-A-615-and-616-in-Sy-No-238-p-and-Sy-No-242-p-Ameerpet-Village-Hyderabad-TS-500032-India/HVAC-Total-Line-Sales-for--AP---TS-States---for-Strategic-Account_30218289",
-   "why": "asks 3+ years"
+   "company": "Commonwealth Bank of Australia",
+   "title": "Associate Analyst",
+   "url": "https://cba.wd3.myworkdayjobs.com/en-US/CommBank_Careers/job/Bangalore---Manyata-Tech-Park-Road/Associate-Analyst_REQ270712",
+   "location": "Bangalore - Manyata Tech Park Road",
+   "posted": "Posted 11 Days Ago",
+   "source": "workday",
+   "extra": {
+    "externalPath": "/job/Bangalore---Manyata-Tech-Park-Road/Associate-Analyst_REQ270712",
+    "category": "Finance, Insurance & Research",
+    "found": "2026-12-28",
+    "posted": "2026-12-17",
+    "verdict": ""
+   },
+   "key": "f2512df95ee9f09e"
+  },
+  {
+   "company": "ADP India",
+   "title": "Analyst - Service Delivery",
+   "url": "https://jobs.adp.com/en/jobs/6013252712042026/analyst-service-delivery/",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted": "",
+   "source": "browser",
+   "extra": {
+    "category": "Global Capability Centres",
+    "found": "2026-12-28",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "3465ea85d93d686b"
   }
  ],
+ "dropped_after_reading": [],
  "rejected_sample": [
   {
    "company": "HSBC",
@@ -341,6 +387,12 @@
    "title": "Assistant Vice President Premier Relationship Manager",
    "location": "Mumbai, Maharashtra, India",
    "why": "manager-level"
+  },
+  {
+   "company": "Citi",
+   "title": "Banking - Business Analytics Sr Analyst - Assistant Vice President",
+   "location": "Mumbai, Maharashtra, India",
+   "why": "excluded keyword"
   },
   {
    "company": "Citi",
@@ -1483,12 +1535,6 @@
    "why": "location 'Mississauga, Ontario, Canada' not India"
   },
   {
-   "company": "Citi",
-   "title": "Applications Support/ DevOps Engineer - Assistant Vice President",
-   "location": "New Castle, Delaware, United States",
-   "why": "location 'New Castle, Delaware, United States' not India"
-  },
-  {
    "company": "Barclays",
    "title": "VP, Technology & Operations Executive Recruiter, India",
    "location": "Pune, India",
@@ -2623,70 +2669,70 @@
    "why": "excluded keyword"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "DO NOT APPLY - Business Validation Only",
-   "location": "San Diego, CA, United States",
-   "why": "location 'San Diego, CA, United States' not India"
+   "company": "Barclays",
+   "title": "Post Trade Core Services Support Engineer",
+   "location": "Whippany, United States",
+   "why": "location 'Whippany, United States' not India"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "Full-Stack React Software Engineer III",
-   "location": "Jersey City, NJ, United States",
-   "why": "location 'Jersey City, NJ, United States' not India"
+   "company": "Macquarie",
+   "title": "Macquarie Group Home Page",
+   "location": "",
+   "why": "location '' not India"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "DevOps Software Engineer III - CI/CD Release Automation",
-   "location": "Palo Alto, CA, United States",
-   "why": "location 'Palo Alto, CA, United States' not India"
+   "company": "Macquarie",
+   "title": "Find out more",
+   "location": "",
+   "why": "location '' not India"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "Associate Banker, 30 Hours, Denton, TX Area - Multiple Locations",
-   "location": "Denton, TX, United States",
-   "why": "location 'Denton, TX, United States' not India"
+   "company": "Macquarie",
+   "title": "Featured jobs",
+   "location": "",
+   "why": "location '' not India"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "Lead Software Engineer - Full Stack/Java/ React",
-   "location": "Palo Alto, CA, United States",
-   "why": "location 'Palo Alto, CA, United States' not India"
+   "company": "Macquarie",
+   "title": "Set up a job alert",
+   "location": "",
+   "why": "location '' not India"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "Lead Software Engineer- Java Lead",
-   "location": "Houston, TX, United States",
-   "why": "location 'Houston, TX, United States' not India"
+   "company": "Macquarie",
+   "title": "Off-cycle Real Assets Intern - MKIF",
+   "location": "",
+   "why": "location '' not India"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "Branch Operations Lead - Garland Rockwall Market - Garland, TX.",
-   "location": "Garland, TX, United States",
-   "why": "location 'Garland, TX, United States' not India"
+   "company": "Macquarie",
+   "title": "Senior Change Manager",
+   "location": "",
+   "why": "location '' not India"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "Senior Product Delivery Associate - AI Foundations",
-   "location": "Columbus, OH, United States",
-   "why": "location 'Columbus, OH, United States' not India"
+   "company": "Macquarie",
+   "title": "Principal Software Engineer - Client Fulfilment",
+   "location": "",
+   "why": "location '' not India"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "Associate Relationship Banker - Greater Baltimore Market -",
-   "location": "Dundalk, MD, United States",
-   "why": "location 'Dundalk, MD, United States' not India"
+   "company": "Macquarie",
+   "title": "Director, Product Specialist - Credit Product Development",
+   "location": "",
+   "why": "location '' not India"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "Experience Design - Small Business Branded Card, Executive Director",
-   "location": "New York, NY, United States",
-   "why": "location 'New York, NY, United States' not India"
+   "company": "Macquarie",
+   "title": "Senior Full Stack Software Engineer - Data Services",
+   "location": "",
+   "why": "location '' not India"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "Vice President, Corporate Travel Sales, Chase Travel",
-   "location": "United States",
-   "why": "location 'United States' not India"
+   "company": "Macquarie",
+   "title": "Java Engineer - Software builder experience",
+   "location": "",
+   "why": "location '' not India"
   }
  ]
 }
