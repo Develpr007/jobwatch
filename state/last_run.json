@@ -1,18 +1,10 @@
 {
- "when": "2026-12-28 03:49 IST",
+ "when": "2026-12-28 12:12 IST",
  "sources_ok": 497,
  "sources_failed": [
   [
-   "JPMorgan Chase",
-   "RuntimeError: oracle 302"
-  ],
-  [
    "Northern Trust",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
-  ],
-  [
-   "Alvarez & Marsal India",
-   "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
   ],
   [
    "PwC India",
@@ -59,6 +51,10 @@
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://ecomexpress.in/career\nCall log:\n  - navigating to \"https://ecomexpress.in/career\", waiting until \"commit\"\n"
   ],
   [
+   "FirstCry",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.firstcry.com/careers\", waiting until \"commit\"\n"
+  ],
+  [
    "SBI Card",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://sbicards.thetalentpool.co.in/web/#/home/open-positions/list\nCall log:\n  - navigating to \"https://sbicards.theta"
   ],
@@ -89,6 +85,10 @@
   [
    "FarEye",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://fareye.darwinbox.in/ms/candidate/careers\nCall log:\n  - navigating to \"https://fareye.darwinbox.in/ms/candidate/"
+  ],
+  [
+   "Rivigo",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://rivigo.com/careers\", waiting until \"commit\"\n"
   ],
   [
    "Country Delight",
@@ -129,12 +129,12 @@
   "Bank of America",
   "BNP Paribas",
   "NatWest Group",
-  "KPMG India",
   "LatentView Analytics",
+  "KPMG India",
   "ZS Associates",
   "Myntra",
-  "Zepto",
   "Zomato / Blinkit / Hyperpure / District (Eternal)",
+  "Zepto",
   "Nykaa",
   "Flipkart",
   "Swiggy",
@@ -150,55 +150,54 @@
   "Bajaj Finserv",
   "Grant Thornton Bharat",
   "Sattva Consulting",
-  "Cartesian Consulting",
   "Accordion (Merilytics)",
+  "Cartesian Consulting",
   "MathCo",
   "Hexaware",
   "Infosys",
   "Reliance Industries",
   "Tata Motors",
   "Marico",
-  "TVS Motor",
   "Godrej Consumer Products",
-  "Emami",
+  "TVS Motor",
   "Dabur",
+  "Emami",
   "Britannia",
   "Schneider Electric India",
-  "Credit Agricole CIB",
   "Levi Strauss India",
+  "Credit Agricole CIB",
   "FactSet",
   "Acuity Analytics (Acuity Knowledge Partners)",
   "Pine Labs",
   "Setu",
   "Slice",
-  "Acko",
   "INDmoney",
-  "Go Digit Insurance",
-  "Pepperfry",
-  "Rapido",
+  "Acko",
   "BigBasket",
+  "Pepperfry",
+  "Go Digit Insurance",
   "Porter",
   "XpressBees",
   "ixigo",
+  "Rapido",
   "Games24x7",
   "MPL",
   "Dailyhunt (VerSe)",
   "Practo",
-  "PharmEasy",
   "Housing.com",
   "HealthifyMe",
+  "PharmEasy",
   "Moglix",
-  "OfBusiness",
   "Infra.Market",
-  "Ather Energy",
+  "OfBusiness",
   "Unacademy",
+  "Ather Energy",
+  "IndusInd Bank",
   "RBL Bank",
   "AU Small Finance Bank",
-  "IndusInd Bank",
-  "Federal Bank",
   "L&T Finance",
-  "Poonawalla Fincorp",
   "Cholamandalam Investment & Finance",
+  "Poonawalla Fincorp",
   "HDFC Life",
   "ICICI Prudential Life",
   "SBI Life",
@@ -209,8 +208,8 @@
   "Axis Max Life Insurance",
   "Niva Bupa",
   "Care Health Insurance",
-  "Tata Asset Management",
   "Star Health",
+  "Tata Asset Management",
   "HDFC AMC",
   "SBI Funds Management",
   "Nippon Life India Asset Management",
@@ -221,27 +220,27 @@
   "IIFL Finance",
   "BSE",
   "CDSL",
-  "BharatPe",
   "smallcase",
+  "BharatPe",
   "Dhan (Raise Securities)",
   "Uni Cards",
-  "Kissht",
   "Money View",
+  "Kissht",
+  "M2P Fintech",
   "IDfy",
   "CleverTap",
-  "Darwinbox",
   "WebEngage",
+  "Darwinbox",
   "Unicommerce",
-  "LeadSquared",
   "Zluri",
-  "Capillary Technologies",
+  "LeadSquared",
+  "Rocketlane",
   "Hasura",
   "Atlan",
-  "Rocketlane",
   "Haptik",
-  "CarDekho (GirnarSoft)",
   "Spinny",
   "CarTrade Tech",
+  "CarDekho (GirnarSoft)",
   "Info Edge (Naukri/99acres)",
   "Square Yards",
   "Nazara Technologies",
@@ -250,23 +249,24 @@
   "Yulu",
   "Simple Energy",
   "ChargeZone",
-  "Battery Smart",
-  "Log9 Materials",
   "Jumbotail",
-  "Ninjacart",
+  "Log9 Materials",
+  "Battery Smart",
   "Shadowfax",
+  "Ninjacart",
   "Fleetx",
   "Pando",
-  "Locus",
   "Loadshare",
   "Snapdeal",
+  "Locus",
   "DeHaat",
   "FreshToHome",
-  "Eruditus",
   "Testbook",
+  "Eruditus",
   "Simplilearn",
   "Bread Financial India",
   "Principal Global Services",
+  "Maersk India (GSC)",
   "Daimler Truck Innovation Center India",
   "Mercedes-Benz Research & Development India",
   "Affine",
@@ -274,6 +274,7 @@
   "MarketsandMarkets",
   "GlobalData India",
   "HGS (Hinduja Global Solutions)",
+  "Kanerika",
   "Infogain",
   "Gallagher India (GCC)",
   "Kroll India",
@@ -282,54 +283,173 @@
   "Cognitio Analytics",
   "Decathlon India",
   "Wakefit",
-  "Haldiram's",
   "The Souled Store",
-  "Pernod Ricard India",
+  "Haldiram's",
   "Jubilant FoodWorks",
+  "Pernod Ricard India",
   "Zydus Wellness",
   "Pidilite",
   "Voltas",
-  "LG Electronics India",
   "Godrej & Boyce (Godrej Enterprises)",
+  "LG Electronics India",
   "Escorts Kubota",
-  "Ashok Leyland",
   "MG Motor India",
+  "Ashok Leyland",
   "Vedanta",
   "JSW Group",
   "Allcargo"
  ],
- "relevant_open": 1067,
+ "relevant_open": 1050,
  "new": [
   {
-   "company": "Commonwealth Bank of Australia",
-   "title": "Associate Analyst",
-   "url": "https://cba.wd3.myworkdayjobs.com/en-US/CommBank_Careers/job/Bangalore---Manyata-Tech-Park-Road/Associate-Analyst_REQ270712",
-   "location": "Bangalore - Manyata Tech Park Road",
-   "posted": "Posted 11 Days Ago",
-   "source": "workday",
+   "company": "Razorpay",
+   "title": "Analyst, Financial Operations",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764211005",
+   "location": "Bengaluru",
+   "posted": "2026-12-28T01:37:10-05:00",
+   "source": "greenhouse",
    "extra": {
-    "externalPath": "/job/Bangalore---Manyata-Tech-Park-Road/Associate-Analyst_REQ270712",
-    "category": "Finance, Insurance & Research",
+    "category": "Indian Startups",
     "found": "2026-12-28",
-    "posted": "2026-12-17",
-    "verdict": ""
+    "posted": "2026-12-28",
+    "verdict": "fresher-friendly"
    },
-   "key": "f2512df95ee9f09e"
+   "key": "2ad178bd3fbd355f"
   },
   {
-   "company": "ADP India",
-   "title": "Analyst - Service Delivery",
-   "url": "https://jobs.adp.com/en/jobs/6013252712042026/analyst-service-delivery/",
-   "location": "Chennai, Tamil Nadu, India",
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Tehri-Garhwal-Apprentice-NAPS-Utta-249192/54656480/",
+   "location": "",
    "posted": "",
-   "source": "browser",
+   "source": "successfactors",
    "extra": {
-    "category": "Global Capability Centres",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
     "found": "2026-12-28",
     "posted": "",
-    "verdict": "no experience stated"
+    "verdict": "fresher-friendly"
    },
-   "key": "3465ea85d93d686b"
+   "key": "4ffac31e569ab112"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Tehri-Garhwal-Apprentice-NAPS-Utta-249192/54656480/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-28",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "4ffac31e569ab112"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Tehri-Garhwal-Apprentice-NAPS-Utta-249192/54656480/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-28",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "4ffac31e569ab112"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Jamshedpur-Apprentice-NAPS-JH-831003/54657180/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-28",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "b8370a061af55b5a"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Jamshedpur-Apprentice-NAPS-JH-831003/54657180/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-28",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "b8370a061af55b5a"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Jamshedpur-Apprentice-NAPS-JH-831003/54657180/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-28",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "b8370a061af55b5a"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Bangalore-Apprentice-NAPS-KA-560001/54657380/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-28",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "37c4f6d98462bb4a"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Bangalore-Apprentice-NAPS-KA-560001/54657380/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-28",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "37c4f6d98462bb4a"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Bangalore-Apprentice-NAPS-KA-560001/54657380/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2026-12-28",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "37c4f6d98462bb4a"
   }
  ],
  "dropped_after_reading": [],
@@ -1554,12 +1674,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Fraud Operations - Team Manager",
-   "location": "Pune, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
    "title": "Senior Native iOS Engineer",
    "location": "Northampton, United Kingdom; Knutsford, United Kingdom",
    "why": "location 'Northampton, United Kingdom; Knutsford, United Kingdom' not India"
@@ -1764,12 +1878,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
    "title": "Software Engineer – Mainframe BA4",
    "location": "Pune, India",
    "why": "excluded keyword"
@@ -1809,12 +1917,6 @@
    "title": "Specialist Customer Care",
    "location": "Knutsford, United Kingdom",
    "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Wholesale Credit Risk Sanctioning - LevFin - AVP",
-   "location": "Mumbai, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -2010,12 +2112,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Assistant Manager Fraud Analytics",
-   "location": "Gurugram, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "Barclays",
    "title": "End User Device Product Owner",
    "location": "Knutsford, United Kingdom; Glasgow, United Kingdom",
    "why": "location 'Knutsford, United Kingdom; Glasgow, United Kingdom' not India"
@@ -2043,12 +2139,6 @@
    "title": "Banking Off Cycle Internship Programme 2027 Paris",
    "location": "Paris, France",
    "why": "location 'Paris, France' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Full Stack Engineer",
-   "location": "Pune, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -2148,12 +2238,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Senior Application Support Analyst",
-   "location": "Pune, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
    "title": "Global Head of Macro Markets Legal - MD",
    "location": "London, United Kingdom",
    "why": "location 'London, United Kingdom' not India"
@@ -2175,12 +2259,6 @@
    "title": "Resilience Programme Manager",
    "location": "Glasgow, United Kingdom; Knutsford, United Kingdom",
    "why": "location 'Glasgow, United Kingdom; Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Engineering Manager",
-   "location": "Pune, India",
-   "why": "manager-level"
   },
   {
    "company": "Barclays",
@@ -2289,12 +2367,6 @@
    "title": "Acquiring Platform Delivery Lead, Barclaycard Payments, BPL",
    "location": "London, United Kingdom",
    "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Lead Corporate Regression Service",
-   "location": "Pune, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -2436,12 +2508,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Head of Architecture for Acquiring",
-   "location": "Northampton, United Kingdom",
-   "why": "location 'Northampton, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
    "title": "Cash Equities VP - Business Oversight Compliance",
    "location": "New York, United States",
    "why": "location 'New York, United States' not India"
@@ -2457,12 +2523,6 @@
    "title": "Architect - Barclaycard Payments, BPL",
    "location": "London, United Kingdom",
    "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Cash Sales Manager Financial Institutions - 12 months contract",
-   "location": "Dublin, Ireland",
-   "why": "location 'Dublin, Ireland' not India"
   },
   {
    "company": "Barclays",
@@ -2517,12 +2577,6 @@
    "title": "Business Banking Product and BUK Fraud & Scams VP",
    "location": "Glasgow, United Kingdom; Greater Manchester, United Kingdom",
    "why": "location 'Glasgow, United Kingdom; Greater Manchester, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "System Designer - Corporate MEGA",
-   "location": "Northampton, United Kingdom",
-   "why": "location 'Northampton, United Kingdom' not India"
   },
   {
    "company": "Barclays",
@@ -2675,64 +2729,130 @@
    "why": "location 'Whippany, United States' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Macquarie Group Home Page",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Reliability Service Engineer – Securities Settlements & Asset Servicing",
+   "location": "Whippany, United States",
+   "why": "location 'Whippany, United States' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Find out more",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Client Support Specialist - Part time 20h/Week",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Featured jobs",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Agile Coach",
+   "location": "Greater Manchester, United Kingdom; Knutsford, United Kingdom; Northampton, Unit",
+   "why": "location 'Greater Manchester, United Kingdom; Knutsford, United Kingdom; Northampton, Unit' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Set up a job alert",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Senior Data Engineer with Snowflake - Market Data Platform",
+   "location": "Prague, Czechia",
+   "why": "location 'Prague, Czechia' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Off-cycle Real Assets Intern - MKIF",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Business Development Director - Travel",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Senior Change Manager",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "2027 Customer and Digital - Data Science Summer Internship Programme Glasgow",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Principal Software Engineer - Client Fulfilment",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Senior Product Manager - APAC",
+   "location": "Mumbai, India",
+   "why": "manager-level"
   },
   {
-   "company": "Macquarie",
-   "title": "Director, Product Specialist - Credit Product Development",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Assistant Vice President – Corporate Banking Business Oversight Compliance, Barclays Bank India",
+   "location": "Mumbai, India",
+   "why": "excluded keyword"
   },
   {
-   "company": "Macquarie",
-   "title": "Senior Full Stack Software Engineer - Data Services",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "Application Support - Service Engineer",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
   },
   {
-   "company": "Macquarie",
-   "title": "Java Engineer - Software builder experience",
-   "location": "",
-   "why": "location '' not India"
+   "company": "Barclays",
+   "title": "AI Software Engineer",
+   "location": "Knutsford, United Kingdom; Glasgow, United Kingdom; Greater Manchester, United K",
+   "why": "location 'Knutsford, United Kingdom; Glasgow, United Kingdom; Greater Manchester, United K' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Engineering Manager - VP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Engineering Lead -VP",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Fusion Intelligence Analyst",
+   "location": "Henderson, United States",
+   "why": "location 'Henderson, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "2028 Global Investment Banking Sophomore Analyst Program - Latin America Advisory",
+   "location": "New York, NY, United States",
+   "why": "location 'New York, NY, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "2028 Global Investment Banking Summer Analyst Program",
+   "location": "New York, NY, United States",
+   "why": "location 'New York, NY, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Associate Relationship Banker - Ohio City - Cleveland, OH",
+   "location": "Cleveland, OH, United States",
+   "why": "location 'Cleveland, OH, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Associate Relationship Banker - Cedar Fairmount - Cleveland Heights, OH",
+   "location": "Cleveland Heights, OH, United States",
+   "why": "location 'Cleveland Heights, OH, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Applied AI/ML, Python, Cloud- Software Engineer II",
+   "location": "Jersey City, NJ, United States",
+   "why": "location 'Jersey City, NJ, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Cybersecurity AI/ML Lead - Data Scientist",
+   "location": "Mc Lean, VA, United States",
+   "why": "location 'Mc Lean, VA, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Part Time (20 Hours) Associate Banker, Amherst, NY - North Amherst Branch",
+   "location": "Amherst, NY, United States",
+   "why": "location 'Amherst, NY, United States' not India"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Part Time (30 Hours) Associate Banker, Irvine, CA - Woodbridge Village, Bilingual Mandarin Required",
+   "location": "Irvine, CA, United States",
+   "why": "location 'Irvine, CA, United States' not India"
   }
  ]
 }
