@@ -1,13 +1,13 @@
 {
- "when": "2026-12-31 11:57 IST",
- "sources_ok": 498,
+ "when": "2027-01-01 01:23 IST",
+ "sources_ok": 495,
  "sources_failed": [
   [
-   "PwC India",
+   "Northern Trust",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
-   "Accenture India",
+   "PwC India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
@@ -15,7 +15,15 @@
    "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
   ],
   [
-   "Northern Trust",
+   "Expedia Group",
+   "RuntimeError: html 403 for https://careers.expediagroup.com/jobs/?location=India"
+  ],
+  [
+   "Accenture India",
+   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
+  ],
+  [
+   "Pfizer India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
@@ -55,10 +63,6 @@
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://ecomexpress.in/career\nCall log:\n  - navigating to \"https://ecomexpress.in/career\", waiting until \"commit\"\n"
   ],
   [
-   "FirstCry",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.firstcry.com/careers\", waiting until \"commit\"\n"
-  ],
-  [
    "SBI Card",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://sbicards.thetalentpool.co.in/web/#/home/open-positions/list\nCall log:\n  - navigating to \"https://sbicards.theta"
   ],
@@ -67,12 +71,20 @@
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.yes.bank.in/about-us/careers\", waiting until \"commit\"\n"
   ],
   [
+   "Motilal Oswal",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.motilaloswalgroup.com/careers\", waiting until \"commit\"\n"
+  ],
+  [
    "NSDL",
    "RuntimeError: Page.goto: net::ERR_CONNECTION_RESET at https://nsdl.co.in/about/careers.php\nCall log:\n  - navigating to \"https://nsdl.co.in/about/careers.php\", waiting until \""
   ],
   [
    "NSE (National Stock Exchange)",
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.nseindia.com/careers-at-nse/jobs\", waiting until \"commit\"\n"
+  ],
+  [
+   "HyperVerge",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hyperverge.co/careers/#jobOpenings\", waiting until \"commit\"\n"
   ],
   [
    "Bounce",
@@ -125,14 +137,14 @@
   "Bank of America",
   "BNP Paribas",
   "NatWest Group",
-  "KPMG India",
   "LatentView Analytics",
+  "KPMG India",
   "Tredence",
   "ZS Associates",
   "Myntra",
   "Zomato / Blinkit / Hyperpure / District (Eternal)",
-  "Nykaa",
   "Zepto",
+  "Nykaa",
   "Flipkart",
   "Swiggy",
   "Zerodha",
@@ -144,25 +156,24 @@
   "Tata 1mg",
   "PhysicsWallah",
   "Nestle India",
+  "Bajaj Finserv",
   "Grant Thornton Bharat",
   "Sattva Consulting",
-  "Bajaj Finserv",
-  "Cartesian Consulting",
   "Accordion (Merilytics)",
+  "Cartesian Consulting",
   "MathCo",
-  "Hexaware",
   "Infosys",
   "Reliance Industries",
   "Tata Motors",
   "Marico",
-  "Dabur",
   "Godrej Consumer Products",
   "TVS Motor",
+  "Dabur",
   "Emami",
   "Britannia",
   "Schneider Electric India",
-  "Levi Strauss India",
   "Credit Agricole CIB",
+  "Levi Strauss India",
   "FactSet",
   "Acuity Analytics (Acuity Knowledge Partners)",
   "Pine Labs",
@@ -170,14 +181,15 @@
   "Slice",
   "INDmoney",
   "Acko",
+  "FirstCry",
   "Pepperfry",
   "Go Digit Insurance",
   "BigBasket",
   "Porter",
   "Rapido",
+  "XpressBees",
   "ixigo",
   "Games24x7",
-  "XpressBees",
   "MPL",
   "Dailyhunt (VerSe)",
   "Practo",
@@ -185,60 +197,59 @@
   "Housing.com",
   "HealthifyMe",
   "Moglix",
-  "OfBusiness",
   "Infra.Market",
-  "Ather Energy",
+  "OfBusiness",
   "Unacademy",
+  "Ather Energy",
   "RBL Bank",
-  "AU Small Finance Bank",
   "IndusInd Bank",
+  "AU Small Finance Bank",
+  "Bandhan Bank",
   "L&T Finance",
   "Cholamandalam Investment & Finance",
   "Poonawalla Fincorp",
-  "HDFC Life",
   "ICICI Prudential Life",
+  "HDFC Life",
   "SBI Life",
   "Tata AIA Life",
   "Bajaj Allianz (Bajaj General / Bajaj Life)",
-  "HDFC ERGO",
   "ICICI Lombard",
   "Axis Max Life Insurance",
   "Niva Bupa",
+  "HDFC ERGO",
   "Care Health Insurance",
   "Star Health",
   "Tata Asset Management",
   "HDFC AMC",
   "SBI Funds Management",
   "Nippon Life India Asset Management",
-  "Kotak Mahindra AMC",
   "ICICI Prudential AMC",
-  "ICICI Securities",
-  "Mirae Asset India",
+  "Kotak Mahindra AMC",
   "IIFL Finance",
+  "Mirae Asset India",
+  "ICICI Securities",
   "BSE",
   "CDSL",
-  "NPCI",
   "BharatPe",
+  "NPCI",
   "smallcase",
   "Dhan (Raise Securities)",
   "Uni Cards",
   "Kissht",
   "Money View",
-  "M2P Fintech",
   "IDfy",
-  "WebEngage",
   "Darwinbox",
   "CleverTap",
   "LeadSquared",
   "Unicommerce",
   "Zluri",
-  "Capillary Technologies",
   "Rocketlane",
+  "Capillary Technologies",
   "Atlan",
   "Haptik",
-  "Spinny",
   "CarTrade Tech",
   "CarDekho (GirnarSoft)",
+  "Spinny",
   "Info Edge (Naukri/99acres)",
   "Square Yards",
   "Nazara Technologies",
@@ -247,470 +258,514 @@
   "Yulu",
   "Simple Energy",
   "ChargeZone",
-  "Log9 Materials",
-  "Battery Smart",
   "Jumbotail",
-  "Ninjacart",
+  "Battery Smart",
+  "Log9 Materials",
   "Shadowfax",
+  "Ninjacart",
   "Fleetx",
   "Pando",
-  "Loadshare",
   "Locus",
+  "Loadshare",
   "Snapdeal",
   "DeHaat",
   "FreshToHome",
-  "Eruditus",
   "Testbook",
+  "Eruditus",
+  "Bread Financial India",
   "Simplilearn",
   "Principal Global Services",
-  "Bread Financial India",
   "Daimler Truck Innovation Center India",
   "Mercedes-Benz Research & Development India",
   "Affine",
   "Mordor Intelligence",
-  "MarketsandMarkets",
   "GlobalData India",
+  "MarketsandMarkets",
   "HGS (Hinduja Global Solutions)",
   "Infogain",
-  "Gallagher India (GCC)",
   "Kroll India",
+  "Gallagher India (GCC)",
   "Nexdigm",
   "Lumenore",
   "Cognitio Analytics",
+  "Landmark Group India (Lifestyle/Max)",
   "Decathlon India",
-  "Wakefit",
-  "Haldiram's",
   "The Souled Store",
+  "Haldiram's",
+  "Wakefit",
   "Pernod Ricard India",
   "Jubilant FoodWorks",
-  "Zydus Wellness",
   "Pidilite",
+  "Zydus Wellness",
   "Voltas",
   "Godrej & Boyce (Godrej Enterprises)",
   "LG Electronics India",
   "Escorts Kubota",
-  "Tata Steel",
-  "Ashok Leyland",
   "MG Motor India",
+  "Ashok Leyland",
+  "Tata Steel",
   "Vedanta",
-  "JSW Group",
-  "Allcargo"
+  "Allcargo",
+  "JSW Group"
  ],
- "relevant_open": 900,
+ "relevant_open": 938,
  "new": [
   {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462775333/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
+   "company": "KPMG Global Services (KGS)",
+   "title": "Analyst-FTE",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30053007",
+   "location": "Bangalore, Karnataka, India",
+   "posted": "2026-12-31",
+   "source": "oracle",
    "extra": {
+    "id": "30053007",
     "category": "Consulting & Analytics",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "found": "2027-01-01",
+    "posted": "2026-12-31",
+    "verdict": ""
    },
-   "key": "e7903dea55cd57e8"
+   "key": "1cca74e1505c308c"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462775333/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
+   "company": "KPMG Global Services (KGS)",
+   "title": "Analyst-FTE",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30053008",
+   "location": "Bangalore, Karnataka, India",
+   "posted": "2026-12-31",
+   "source": "oracle",
    "extra": {
+    "id": "30053008",
     "category": "Consulting & Analytics",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "found": "2027-01-01",
+    "posted": "2026-12-31",
+    "verdict": ""
    },
-   "key": "e7903dea55cd57e8"
+   "key": "2641919350507678"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462774133/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
+   "company": "KPMG Global Services (KGS)",
+   "title": "Analyst-FTE",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30053004",
+   "location": "Bangalore, Karnataka, India",
+   "posted": "2026-12-31",
+   "source": "oracle",
    "extra": {
+    "id": "30053004",
     "category": "Consulting & Analytics",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "found": "2027-01-01",
+    "posted": "2026-12-31",
+    "verdict": ""
    },
-   "key": "a5f7a67fa911aacd"
+   "key": "69e74acb894e7e52"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462774133/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
+   "company": "KPMG Global Services (KGS)",
+   "title": "Analyst-FTE",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30053006",
+   "location": "Bangalore, Karnataka, India",
+   "posted": "2026-12-31",
+   "source": "oracle",
    "extra": {
+    "id": "30053006",
     "category": "Consulting & Analytics",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "found": "2027-01-01",
+    "posted": "2026-12-31",
+    "verdict": ""
    },
-   "key": "a5f7a67fa911aacd"
+   "key": "c5bc0733f686cc15"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462785133/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
+   "company": "KPMG Global Services (KGS)",
+   "title": "Analyst-FTE",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30053005",
+   "location": "Bangalore, Karnataka, India",
+   "posted": "2026-12-31",
+   "source": "oracle",
    "extra": {
+    "id": "30053005",
     "category": "Consulting & Analytics",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "found": "2027-01-01",
+    "posted": "2026-12-31",
+    "verdict": ""
    },
-   "key": "3de882fe43f2fa94"
+   "key": "751a9cabd3d6fcf1"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462785133/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
+   "company": "KPMG Global Services (KGS)",
+   "title": "Analyst-FTE",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30053009",
+   "location": "Bangalore, Karnataka, India",
+   "posted": "2026-12-31",
+   "source": "oracle",
    "extra": {
+    "id": "30053009",
     "category": "Consulting & Analytics",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "found": "2027-01-01",
+    "posted": "2026-12-31",
+    "verdict": ""
    },
-   "key": "3de882fe43f2fa94"
+   "key": "250a0d00341b8c81"
   },
   {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462772733/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
+   "company": "EXL Service",
+   "title": "Business Analyst",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/24178",
+   "location": "Haryana, India",
+   "posted": "2026-12-31",
+   "source": "oracle",
    "extra": {
+    "id": "24178",
     "category": "Consulting & Analytics",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "found": "2027-01-01",
+    "posted": "2026-12-31",
+    "verdict": "no experience stated"
    },
-   "key": "e53bf8cb66e74862"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462772733/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e53bf8cb66e74862"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Noida-UP-201301/1462494833/",
-   "location": "Noida, UP, IN, 201301",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "97f02534f1ed32fc"
-  },
-  {
-   "company": "EY India",
-   "title": "Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Noida-UP-201301/1462494833/",
-   "location": "Noida, UP, IN, 201301",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting & Analytics",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "97f02534f1ed32fc"
+   "key": "27f17bd93613aecf"
   },
   {
    "company": "Amazon",
-   "title": "FinOps Analyst- AP",
-   "url": "https://www.amazon.jobs/en/jobs/10639824/finops-analyst-ap",
-   "location": "Hyderabad, Telangana, IND",
+   "title": "Risk Analyst, Relay Product Excellence",
+   "url": "https://www.amazon.jobs/en/jobs/10636719/risk-analyst-relay-product-excellence",
+   "location": "Bengaluru, Karnataka, IND",
    "posted": "December 31, 2026",
    "source": "amazon",
    "extra": {
     "category": "Global Tech & FMCG",
-    "found": "2026-12-31",
+    "found": "2027-01-01",
+    "posted": "2026-12-31",
+    "verdict": ""
+   },
+   "key": "123cce1f6387a3fc"
+  },
+  {
+   "company": "NielsenIQ India",
+   "title": "Sales Business Analyst",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169542729",
+   "location": "Pune, MH, in",
+   "posted": "2026-12-31T19:17:47.539Z",
+   "source": "smartrecruiters",
+   "extra": {
+    "id": "744000169542729",
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2027-01-01",
     "posted": "2026-12-31",
     "verdict": "no experience stated"
    },
-   "key": "f14279af789caffa"
+   "key": "b11d51fb7601a723"
   },
   {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462775333/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
+   "company": "NielsenIQ India",
+   "title": "Product Analyst",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169518318",
+   "location": "Chennai, TN, in",
+   "posted": "2026-12-31T12:39:32.098Z",
+   "source": "smartrecruiters",
    "extra": {
+    "id": "744000169518318",
     "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
+    "found": "2027-01-01",
+    "posted": "2026-12-31",
+    "verdict": "no experience stated"
    },
-   "key": "e7903dea55cd57e8"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462775333/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e7903dea55cd57e8"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462774133/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "a5f7a67fa911aacd"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462774133/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "a5f7a67fa911aacd"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462785133/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3de882fe43f2fa94"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462785133/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "3de882fe43f2fa94"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462772733/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e53bf8cb66e74862"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore",
-   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1462772733/",
-   "location": "Bengaluru, KA, IN, 560001",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "e53bf8cb66e74862"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Noida-UP-201301/1462494833/",
-   "location": "Noida, UP, IN, 201301",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "97f02534f1ed32fc"
-  },
-  {
-   "company": "EY GDS",
-   "title": "Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Noida",
-   "url": "https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Noida-UP-201301/1462494833/",
-   "location": "Noida, UP, IN, 201301",
-   "posted": "",
-   "source": "successfactors",
-   "extra": {
-    "category": "Consulting, IT & Knowledge Services",
-    "found": "2026-12-31",
-    "posted": "",
-    "verdict": "fresher-friendly"
-   },
-   "key": "97f02534f1ed32fc"
+   "key": "6403fb445659345b"
   },
   {
    "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/job/Nashik-Apprentice-MH-422010/3196080/",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54675880/",
    "location": "",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-31",
+    "found": "2027-01-01",
     "posted": "",
-    "verdict": "fresher-friendly"
+    "verdict": "no experience stated"
    },
-   "key": "a8e82a9c34626084"
+   "key": "f02ab0a98af4a9c0"
   },
   {
    "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/job/Nashik-Apprentice-MH-422010/3196080/",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54675880/",
    "location": "",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-31",
+    "found": "2027-01-01",
     "posted": "",
-    "verdict": "fresher-friendly"
+    "verdict": "no experience stated"
    },
-   "key": "a8e82a9c34626084"
+   "key": "f02ab0a98af4a9c0"
   },
   {
    "company": "IHCL (Taj)",
-   "title": "Apprentice",
-   "url": "https://careers.ihcltata.com/job/Nashik-Apprentice-MH-422010/3196080/",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54675880/",
    "location": "",
    "posted": "",
    "source": "successfactors",
    "extra": {
     "category": "Corporates, FMCG, Pharma & Global Tech",
-    "found": "2026-12-31",
+    "found": "2027-01-01",
     "posted": "",
-    "verdict": "fresher-friendly"
+    "verdict": "no experience stated"
    },
-   "key": "a8e82a9c34626084"
+   "key": "f02ab0a98af4a9c0"
   },
   {
-   "company": "PayU India",
-   "title": "Consultant",
-   "url": "https://careers.payu.in/PayU/job/Bengaluru-Consultant/54675480/",
-   "location": "Bengaluru, IN",
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54675980/",
+   "location": "",
    "posted": "",
    "source": "successfactors",
    "extra": {
-    "category": "Fintech & SaaS",
-    "found": "2026-12-31",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
     "posted": "",
     "verdict": "no experience stated"
    },
-   "key": "722773f9e7d33296"
+   "key": "408abf500434e4b3"
   },
   {
-   "company": "PayU India",
-   "title": "Consultant",
-   "url": "https://careers.payu.in/PayU/job/Bengaluru-Consultant/54675480/",
-   "location": "Bengaluru, IN",
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54675980/",
+   "location": "",
    "posted": "",
    "source": "successfactors",
    "extra": {
-    "category": "Fintech & SaaS",
-    "found": "2026-12-31",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
     "posted": "",
     "verdict": "no experience stated"
    },
-   "key": "722773f9e7d33296"
+   "key": "408abf500434e4b3"
   },
   {
-   "company": "Marsh McLennan India",
-   "title": "Oliver Wyman - Consultant (Energy Trading and Risk Management) - Bengaluru",
-   "url": "https://careers.marsh.com/global/en/job/R_364807/Oliver-Wyman-Consultant-Energy-Trading-and-Risk-Management-Bengaluru",
-   "location": "Location Prestige Shantiniketan, Tower B, ITPL Main Road, Bengaluru- 560048, Ind",
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54675980/",
+   "location": "",
    "posted": "",
-   "source": "browser",
+   "source": "successfactors",
    "extra": {
-    "category": "Finance, Insurance & Research",
-    "found": "2026-12-31",
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
     "posted": "",
     "verdict": "no experience stated"
    },
-   "key": "f88c9709d2b005bd"
+   "key": "408abf500434e4b3"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54676080/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "fd60e9106c01a09f"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54676080/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "fd60e9106c01a09f"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54676080/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "fd60e9106c01a09f"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54676280/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "b791b2ad02eee0e7"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54676280/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "b791b2ad02eee0e7"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54676280/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "b791b2ad02eee0e7"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54676680/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "5050034babf1e011"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54676680/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "5050034babf1e011"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54676680/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "5050034babf1e011"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54676980/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "a58d618144e8fe47"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54676980/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "a58d618144e8fe47"
+  },
+  {
+   "company": "IHCL (Taj)",
+   "title": "Trainee Flight Supervisor",
+   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54676980/",
+   "location": "",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Corporates, FMCG, Pharma & Global Tech",
+    "found": "2027-01-01",
+    "posted": "",
+    "verdict": "no experience stated"
+   },
+   "key": "a58d618144e8fe47"
   }
  ],
- "dropped_after_reading": [],
+ "dropped_after_reading": [
+  {
+   "company": "NielsenIQ India",
+   "title": "Research Analyst",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169543159",
+   "why": "requires POST GRADUATE"
+  },
+  {
+   "company": "NielsenIQ India",
+   "title": "AI Analyst, BI",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169500299",
+   "why": "asks 6+ years"
+  }
+ ],
  "rejected_sample": [
   {
    "company": "HSBC",
-   "title": "Customer Service Executive",
-   "location": "Bangalore, Karnataka, India",
-   "why": "excluded keyword"
+   "title": "Lead engineering manager / Associate Director, Software Engineering Specialist",
+   "location": "Pune, Maharashtra, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "HSBC",
+   "title": "Senior Premier Relationship Manager - Jalandhar",
+   "location": "Noida, Uttar Pradesh, India",
+   "why": "manager-level"
   },
   {
    "company": "HSBC",
@@ -732,32 +787,194 @@
   },
   {
    "company": "HSBC",
+   "title": "Universal Banker",
+   "location": "Pune, Maharashtra, India",
+   "why": "no role phrase"
+  },
+  {
+   "company": "HSBC",
+   "title": "OBKYC Tech Lead / Senior Associate Director, Software Engineering",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "HSBC",
+   "title": "Senior Associate, Employee Workplace Solutions, MSF",
+   "location": "Bangalore, Karnataka, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "HSBC",
    "title": "Principal Data Development Lead",
    "location": "Bangalore, Karnataka, India",
    "why": "excluded keyword"
   },
   {
-   "company": "HSBC",
-   "title": "Head - Sales Network Management",
-   "location": "Mumbai, Maharashtra, India",
+   "company": "Citi",
+   "title": "Banamex AVP Ventas Institucionales- Ciudad de México",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Applications Support Intermediate Analyst",
+   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
+   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Part-Time Teller (20 Hours), Las Vegas, Tropicana Branch",
+   "location": "Las Vegas, Nevada, United States",
+   "why": "location 'Las Vegas, Nevada, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Citi Commercial Bank Commercial Associate, Assistant Vice President",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex Op. Cajero 4392 CD Administrativa",
+   "location": "Chilpancingo, Guerrero, Mexico",
+   "why": "location 'Chilpancingo, Guerrero, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex Op Cajero 418 Arcelia",
+   "location": "Arcelia, Guerrero, Mexico",
+   "why": "location 'Arcelia, Guerrero, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex Op. Cajero 480 Huetamo",
+   "location": "Huetamo de Núñez, Michoacán, Mexico",
+   "why": "location 'Huetamo de Núñez, Michoacán, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Java/AI Developer - Vice President",
+   "location": "Tampa, Florida, United States",
+   "why": "location 'Tampa, Florida, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Front Office Credit Quantitative Analyst, VP",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Applications Support Manager",
+   "location": "Tampa, Florida, United States",
+   "why": "location 'Tampa, Florida, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Low Latency Java Developer, Vice President",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Lead Java Developer, Vice President",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Java Applications Development Lead, Vice President",
+   "location": "Mississauga, Ontario, Canada",
+   "why": "location 'Mississauga, Ontario, Canada' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Communications, Assistant Vice President",
+   "location": "Singapore, Singapore, Singapore",
+   "why": "location 'Singapore, Singapore, Singapore' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Vice President, Card Payments Partnership",
+   "location": "Wilmington, Delaware, United States",
+   "why": "location 'Wilmington, Delaware, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Applications Development Group Manager - Senior Vice President",
+   "location": "Tampa, Florida, United States",
+   "why": "location 'Tampa, Florida, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Solutions Architect - Vice President",
+   "location": "London, England, United Kingdom",
+   "why": "location 'London, England, United Kingdom' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Fund Accounting Sr Analyst - C12 - PUNE",
+   "location": "Pune, Maharashtra, India",
    "why": "excluded keyword"
   },
   {
-   "company": "HSBC",
-   "title": "Product Delivery Manager - Custody / Asset Servicing",
-   "location": "Bangalore, Karnataka, India",
-   "why": "manager-level"
-  },
-  {
-   "company": "HSBC",
-   "title": "Vice President and Area Head Mumbai-\t Mobile Sales Force",
-   "location": "Mumbai, Maharashtra, India",
+   "company": "Citi",
+   "title": "Fund Accounting Sr Analyst - C12 - PUNE",
+   "location": "Pune, Maharashtra, India",
    "why": "excluded keyword"
   },
   {
-   "company": "HSBC",
-   "title": "Senior Associate - Employee Workplace Solutions",
-   "location": "Chennai, Tamil Nadu, India",
+   "company": "Citi",
+   "title": "Custody Client Onboarding Intermediate Analyst",
+   "location": "Warsaw, Mazovia, Poland",
+   "why": "location 'Warsaw, Mazovia, Poland' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Fund Accounting Sr Analyst - C12 - PUNE",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Citi",
+   "title": "Branch Operations Manager - (UAE National Only) - DUBAI",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "why": "location 'Dubai, Dubai, United Arab Emirates' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Auditor I - US Consumer Cards Operations",
+   "location": "Buenos Aires, Buenos Aires F.D., Argentina",
+   "why": "location 'Buenos Aires, Buenos Aires F.D., Argentina' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Customer Service Specialist - Train On-Site Home Office Program - Salary up to $21/hour",
+   "location": "Florence, Kentucky, United States",
+   "why": "location 'Florence, Kentucky, United States' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Banamex // Distrito San Luis Potosi y Zacatecas // Cajero(s)",
+   "location": "San Luis Potosí City, San Luis Potosí, Mexico",
+   "why": "location 'San Luis Potosí City, San Luis Potosí, Mexico' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Risk Reporting 2LOD Lead Analyst, Vice President",
+   "location": "Multiple Locations",
+   "why": "location 'Multiple Locations' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Transaction Banking - Business Development (Director/ SVP) – China/ North Asia Coverage",
+   "location": "Singapore, Singapore, Singapore",
+   "why": "location 'Singapore, Singapore, Singapore' not India"
+  },
+  {
+   "company": "Citi",
+   "title": "Applications Support Senior Analyst - Assistant Vice President",
+   "location": "Pune, Maharashtra, India",
    "why": "excluded keyword"
   },
   {
@@ -1452,21 +1669,9 @@
   },
   {
    "company": "Citi",
-   "title": "Banamex MD Financiamiento Estructurado",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
    "title": "Banamex - Analista de apoyo Empresarial - Zapopan",
    "location": "Zapopan, Jalisco, Mexico",
    "why": "location 'Zapopan, Jalisco, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Abogado Corporativo- Sucursales",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
   },
   {
    "company": "Citi",
@@ -1781,160 +1986,88 @@
    "why": "excluded keyword"
   },
   {
-   "company": "Citi",
-   "title": "Wholesale Credit Risk Support Senior Analyst - Assistant Vice President",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
+   "company": "Barclays",
+   "title": "Agentic Engineering Manager",
+   "location": "Whippany, United States",
+   "why": "location 'Whippany, United States' not India"
   },
   {
-   "company": "Citi",
-   "title": "シティグループ証券 FXミドルオフィス Assistant Vice President Operations",
-   "location": "Chiyoda, Tokyo, Japan",
-   "why": "location 'Chiyoda, Tokyo, Japan' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Java React Developer",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Securities & Derivatives Intermediate Analyst, Markets Operations",
-   "location": "Chiyoda, Tokyo, Japan",
-   "why": "location 'Chiyoda, Tokyo, Japan' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Java Developer - Vice President",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "FP&A Lending Analyst, Assistant Vice President",
-   "location": "Singapore, Singapore, Singapore",
-   "why": "location 'Singapore, Singapore, Singapore' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banking - Business Analytics Sr Analyst - Assistant Vice President",
-   "location": "Mumbai, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Data Quality Analyst 1, Officer",
-   "location": "City of Taguig, Metro Manila, Philippines",
-   "why": "location 'City of Taguig, Metro Manila, Philippines' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "金利・債券 ミドルオフィス アナリスト / Fixed Income Middle Office Analyst",
-   "location": "Chiyoda, Tokyo, Japan",
-   "why": "location 'Chiyoda, Tokyo, Japan' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Corporate Banking Analyst - C11 - DUBAI",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "why": "location 'Dubai, Dubai, United Arab Emirates' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex - Sales Performance & Business Intelligence Manager CIB",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "BANAMEX Analista de Validación y Actualización de Clientes KYC",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Analyst, Project Management & Operations- Assistant Vice President",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Reference Data Services Analyst",
-   "location": "Buenos Aires, Buenos Aires F.D., Argentina",
-   "why": "location 'Buenos Aires, Buenos Aires F.D., Argentina' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex Norte Cajero Volante Distrito Monterrey Oriente Sucursales Guadalupe-Apodaca",
-   "location": "Apodaca, Nuevo León, Mexico",
-   "why": "location 'Apodaca, Nuevo León, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "BANAMEX IT Project Intmd Analyst - C11 - CIUDAD DE MEXICO",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Citi Security Investigative Services - Lead Security Officer",
-   "location": "New Castle, Delaware, United States",
-   "why": "location 'New Castle, Delaware, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Head Universal Banker - Southern Branch",
-   "location": "New York, New York, United States",
-   "why": "location 'New York, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Citi Community Capital - Client Onboarding Specialist",
-   "location": "Tampa, Florida, United States",
-   "why": "location 'Tampa, Florida, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Banamex Asistente Ejecutivo(a) Senior | Consejo de Administración",
-   "location": "Ciudad De Mexico, Ciudad De Mexico, Mexico",
-   "why": "location 'Ciudad De Mexico, Ciudad De Mexico, Mexico' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Operations Core Project Lead Analyst",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Java Microservices Development Lead",
-   "location": "Multiple Locations",
-   "why": "location 'Multiple Locations' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Universal Banker Part-Time (20 Hours) - Madison/79th Branch",
-   "location": "New York, New York, United States",
-   "why": "location 'New York, New York, United States' not India"
-  },
-  {
-   "company": "Citi",
-   "title": "Application Development Intermediate Programmer Analyst_ Linux/ Unix, Spark, AWS",
-   "location": "Chennai, Tamil Nadu, India",
+   "company": "Barclays",
+   "title": "KYC High Risk Refresh",
+   "location": "Gurugram, India",
    "why": "no role phrase"
   },
   {
-   "company": "Citi",
-   "title": "Senior Vice President - Securities Settlements",
-   "location": "Pune, Maharashtra, India",
+   "company": "Barclays",
+   "title": "Business Manager",
+   "location": "Pune, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "Equities Middle Office Analyst",
+   "location": "Hong Kong, Hong Kong China",
+   "why": "location 'Hong Kong, Hong Kong China' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Desktop Support Analyst",
+   "location": "Taipei, Taiwan",
+   "why": "location 'Taipei, Taiwan' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Joint Operations Centre (JOC) - Incident Handler",
+   "location": "London, United Kingdom",
+   "why": "location 'London, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, India",
    "why": "excluded keyword"
   },
   {
-   "company": "Citi",
-   "title": "Java Lead Engineer - Vice President",
-   "location": "Jersey City, New Jersey, United States",
-   "why": "location 'Jersey City, New Jersey, United States' not India"
+   "company": "Barclays",
+   "title": "Senior Business Analyst",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "VP - Post Trade Technology BA/PM",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "Portfolio Analyst",
+   "location": "United Arab Emirates",
+   "why": "location 'United Arab Emirates' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Customer Service Advisor",
+   "location": "Glasgow, United Kingdom",
+   "why": "location 'Glasgow, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Assistant Manager Fraud Analytics",
+   "location": "Gurugram, India",
+   "why": "manager-level"
+  },
+  {
+   "company": "Barclays",
+   "title": "Resilience Recovery Engineer - Software",
+   "location": "Pune, India",
+   "why": "excluded keyword"
+  },
+  {
+   "company": "Barclays",
+   "title": "AVP - Tax",
+   "location": "Mumbai, India",
+   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -2037,12 +2170,6 @@
    "title": "Senior Native iOS Engineer",
    "location": "Northampton, United Kingdom; Knutsford, United Kingdom",
    "why": "location 'Northampton, United Kingdom; Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Software Engineer (AI)",
-   "location": "Pune, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -2154,12 +2281,6 @@
   },
   {
    "company": "Barclays",
-   "title": "AVP – Operations Lead",
-   "location": "Gurugram, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
    "title": "Core Strats - FO Platform VP",
    "location": "London, United Kingdom",
    "why": "location 'London, United Kingdom' not India"
@@ -2259,12 +2380,6 @@
    "title": "Experience Lead Designer - Barclaycard Payments – BPL",
    "location": "London, United Kingdom",
    "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Equity Research Biopharmaceuticals VP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
   },
   {
    "company": "Barclays",
@@ -2394,12 +2509,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Equity Research Biotech, AVP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
    "title": "MI Engineering Lead",
    "location": "Glasgow, United Kingdom",
    "why": "location 'Glasgow, United Kingdom' not India"
@@ -2421,12 +2530,6 @@
    "title": "EDP Strategy and Governance Project Lead",
    "location": "Whippany, United States",
    "why": "location 'Whippany, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "JOC - Incident Handler",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
   },
   {
    "company": "Barclays",
@@ -2481,12 +2584,6 @@
    "title": "Payment Gateway Integration Engineer, Barclaycard Payments - BPL",
    "location": "London, United Kingdom",
    "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "US Credit Client Strategy, VP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
   },
   {
    "company": "Barclays",
@@ -2586,12 +2683,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Transaction Execution Analyst",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
    "title": "Global Head of Macro Markets Legal - MD",
    "location": "London, United Kingdom",
    "why": "location 'London, United Kingdom' not India"
@@ -2688,12 +2779,6 @@
   },
   {
    "company": "Barclays",
-   "title": "High Yield Credit Research, VP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
    "title": "Mortgage Advisor",
    "location": "Saint Helier, Jersey",
    "why": "location 'Saint Helier, Jersey' not India"
@@ -2751,12 +2836,6 @@
    "title": "Relationship Director - Fiduciaries",
    "location": "St Peter Port, Guernsey",
    "why": "location 'St Peter Port, Guernsey' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Investment Banking Leveraged Finance Healthcare VP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
   },
   {
    "company": "Barclays",
@@ -3048,12 +3127,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Securitized Product Business Oversight Compliance - VP",
-   "location": "New York, United States",
-   "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
    "title": "Wealth Planner – Wealth Management",
    "location": "Leeds, United Kingdom",
    "why": "location 'Leeds, United Kingdom' not India"
@@ -3065,46 +3138,22 @@
    "why": "location 'London, United Kingdom' not India"
   },
   {
-   "company": "Barclays",
-   "title": "Lead Platform Engineer",
-   "location": "London, United Kingdom",
-   "why": "location 'London, United Kingdom' not India"
+   "company": "Macquarie",
+   "title": "Macquarie Group Home Page",
+   "location": "",
+   "why": "location '' not India"
   },
   {
-   "company": "Barclays",
-   "title": "Quantitative Developer",
-   "location": "Prague, Czechia",
-   "why": "location 'Prague, Czechia' not India"
+   "company": "Macquarie",
+   "title": "Find out more",
+   "location": "",
+   "why": "location '' not India"
   },
   {
-   "company": "Barclays",
-   "title": "Senior Quantitative Developer - Library Strategy",
-   "location": "Prague, Czechia",
-   "why": "location 'Prague, Czechia' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "J.P. Morgan Wealth Management - Executive Director, Business Transformation Project Manager",
-   "location": "New York, NY, United States",
-   "why": "location 'New York, NY, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Digital Marketing Business Analyst",
-   "location": "Wilmington, DE, United States",
-   "why": "location 'Wilmington, DE, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Customer Engagement Marketing Strategy Lead - Vice President",
-   "location": "OH, United States",
-   "why": "location 'OH, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Senior Associate, Customer Engagement Marketing",
-   "location": "Wilmington, DE, United States",
-   "why": "location 'Wilmington, DE, United States' not India"
+   "company": "Macquarie",
+   "title": "Featured jobs",
+   "location": "",
+   "why": "location '' not India"
   }
  ]
 }
