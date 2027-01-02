@@ -1,13 +1,13 @@
 {
- "when": "2027-01-02 01:24 IST",
- "sources_ok": 497,
+ "when": "2027-01-02 11:55 IST",
+ "sources_ok": 495,
  "sources_failed": [
   [
-   "Northern Trust",
+   "PwC India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
-   "PwC India",
+   "Accenture India",
    "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
   ],
   [
@@ -15,8 +15,12 @@
    "RuntimeError: html 403 for https://careers.alvarezandmarsal.com/search/jobs?location=India"
   ],
   [
-   "Accenture India",
-   "RuntimeError: workday 429: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n            height: 100%;\n        "
+   "MetLife",
+   "ConnectTimeout: HTTPSConnectionPool(host='jobs.metlife.com', port=443): Max retries exceeded with url: /search/?q=&locationsearch=India&startrow=0&sortColumn=referencedate&sort"
+  ],
+  [
+   "eClerx",
+   "RuntimeError: oracle 302"
   ],
   [
    "Ameriprise Financial India",
@@ -55,6 +59,10 @@
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://ecomexpress.in/career\nCall log:\n  - navigating to \"https://ecomexpress.in/career\", waiting until \"commit\"\n"
   ],
   [
+   "FirstCry",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.firstcry.com/careers\", waiting until \"commit\"\n"
+  ],
+  [
    "SBI Card",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://sbicards.thetalentpool.co.in/web/#/home/open-positions/list\nCall log:\n  - navigating to \"https://sbicards.theta"
   ],
@@ -65,10 +73,6 @@
   [
    "Bandhan Bank",
    "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://bandhanbank.com/careers\", waiting until \"commit\"\n"
-  ],
-  [
-   "Motilal Oswal",
-   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.motilaloswalgroup.com/careers\", waiting until \"commit\"\n"
   ],
   [
    "NSDL",
@@ -93,6 +97,10 @@
   [
    "Country Delight",
    "RuntimeError: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.countrydelight.in/\nCall log:\n  - navigating to \"https://careers.countrydelight.in/\", waiting until \"com"
+  ],
+  [
+   "Rivigo",
+   "RuntimeError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://rivigo.com/careers\", waiting until \"commit\"\n"
   ],
   [
    "AB InBev GCC Bengaluru",
@@ -128,13 +136,14 @@
   "Fitch Group",
   "Bank of America",
   "BNP Paribas",
+  "NatWest Group",
+  "LatentView Analytics",
   "KPMG India",
   "Tredence",
   "ZS Associates",
-  "LatentView Analytics",
   "Myntra",
-  "Zepto",
   "Zomato / Blinkit / Hyperpure / District (Eternal)",
+  "Zepto",
   "Nykaa",
   "Flipkart",
   "Swiggy",
@@ -144,12 +153,13 @@
   "Dream11 (Dream Sports)",
   "Cars24",
   "Delhivery",
-  "Tata 1mg",
   "PhysicsWallah",
+  "Tata 1mg",
   "Nestle India",
   "Grant Thornton Bharat",
-  "Bajaj Finserv",
   "Sattva Consulting",
+  "Bajaj Finserv",
+  "Everest Group",
   "Cartesian Consulting",
   "Accordion (Merilytics)",
   "MathCo",
@@ -159,29 +169,30 @@
   "Tata Motors",
   "Marico",
   "Godrej Consumer Products",
-  "TVS Motor",
   "Dabur",
+  "TVS Motor",
   "Emami",
   "Britannia",
   "Schneider Electric India",
-  "Credit Agricole CIB",
+  "LinkedIn India",
   "Levi Strauss India",
+  "Credit Agricole CIB",
   "FactSet",
   "Acuity Analytics (Acuity Knowledge Partners)",
   "Pine Labs",
   "Setu",
   "Slice",
   "Acko",
-  "Go Digit Insurance",
   "INDmoney",
+  "Go Digit Insurance",
   "Pepperfry",
   "BigBasket",
   "Porter",
   "Rapido",
-  "ixigo",
-  "XpressBees",
   "Games24x7",
+  "ixigo",
   "MPL",
+  "XpressBees",
   "Dailyhunt (VerSe)",
   "Practo",
   "PharmEasy",
@@ -208,18 +219,19 @@
   "Axis Max Life Insurance",
   "Niva Bupa",
   "Care Health Insurance",
+  "Star Health",
   "Tata Asset Management",
   "HDFC AMC",
-  "Star Health",
   "SBI Funds Management",
   "Nippon Life India Asset Management",
   "Kotak Mahindra AMC",
   "ICICI Prudential AMC",
-  "IIFL Finance",
   "ICICI Securities",
+  "IIFL Finance",
   "Mirae Asset India",
   "BSE",
   "CDSL",
+  "NPCI",
   "BharatPe",
   "Dhan (Raise Securities)",
   "smallcase",
@@ -230,10 +242,10 @@
   "Khatabook",
   "IDfy",
   "CleverTap",
-  "Darwinbox",
   "WebEngage",
-  "LeadSquared",
+  "Darwinbox",
   "Unicommerce",
+  "LeadSquared",
   "Zluri",
   "Capillary Technologies",
   "Rocketlane",
@@ -241,8 +253,8 @@
   "Haptik",
   "Spinny",
   "CarTrade Tech",
-  "CarDekho (GirnarSoft)",
   "Info Edge (Naukri/99acres)",
+  "CarDekho (GirnarSoft)",
   "Square Yards",
   "Nazara Technologies",
   "OLX India",
@@ -250,22 +262,22 @@
   "Yulu",
   "Simple Energy",
   "ChargeZone",
+  "Jumbotail",
   "Battery Smart",
   "Log9 Materials",
-  "Jumbotail",
   "Ninjacart",
   "Shadowfax",
   "Fleetx",
   "Locus",
   "Pando",
-  "Snapdeal",
   "Loadshare",
+  "Snapdeal",
   "DeHaat",
   "FreshToHome",
-  "Eruditus",
   "Testbook",
-  "Bread Financial India",
+  "Eruditus",
   "Simplilearn",
+  "Bread Financial India",
   "Principal Global Services",
   "Daimler Truck Innovation Center India",
   "Mercedes-Benz Research & Development India",
@@ -282,45 +294,389 @@
   "Cognitio Analytics",
   "Decathlon India",
   "Wakefit",
-  "The Souled Store",
   "Haldiram's",
+  "The Souled Store",
   "Pernod Ricard India",
   "Jubilant FoodWorks",
   "Zydus Wellness",
   "Pidilite",
-  "Voltas",
   "LG Electronics India",
   "Godrej & Boyce (Godrej Enterprises)",
+  "Voltas",
   "Escorts Kubota",
   "MG Motor India",
-  "Ashok Leyland",
   "Tata Steel",
+  "Ashok Leyland",
   "Vedanta",
   "Allcargo",
   "JSW Group"
  ],
- "relevant_open": 1139,
+ "relevant_open": 1108,
  "new": [
   {
-   "company": "EXL Service",
-   "title": "Business Analyst -",
-   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/19494",
-   "location": "Gurugram, Haryana, India",
-   "posted": "2027-01-01",
-   "source": "oracle",
+   "company": "EY India",
+   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1463330333/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
    "extra": {
-    "id": "19494",
     "category": "Consulting & Analytics",
     "found": "2027-01-02",
-    "posted": "2027-01-01",
-    "verdict": "no experience stated"
+    "posted": "",
+    "verdict": "fresher-friendly"
    },
-   "key": "c15d4fd2658b0e72"
+   "key": "1b37b555d5c135fe"
+  },
+  {
+   "company": "EY India",
+   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1463330333/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "1b37b555d5c135fe"
+  },
+  {
+   "company": "EY India",
+   "title": "Associate Consultant-Forensics-National-ASU-Forensics-Investigations & Compliance-Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1463432533/",
+   "location": "Gurugram, HR, IN, 122003",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "0bf605fe9932babf"
+  },
+  {
+   "company": "EY India",
+   "title": "Associate Consultant-Forensics-National-ASU-Forensics-Investigations & Compliance-Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1463432533/",
+   "location": "Gurugram, HR, IN, 122003",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "0bf605fe9932babf"
+  },
+  {
+   "company": "EY India",
+   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1463334833/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "581275048dd7825f"
+  },
+  {
+   "company": "EY India",
+   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1463334833/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "581275048dd7825f"
+  },
+  {
+   "company": "EY India",
+   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida",
+   "url": "https://careers.ey.com/ey/job/Noida-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1463225633/",
+   "location": "Noida, UP, IN, 201304",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "4b6c557e1611bb7f"
+  },
+  {
+   "company": "EY India",
+   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida",
+   "url": "https://careers.ey.com/ey/job/Noida-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1463225633/",
+   "location": "Noida, UP, IN, 201304",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "4b6c557e1611bb7f"
+  },
+  {
+   "company": "EY India",
+   "title": "Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1463231833/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "99f0e25baee2f006"
+  },
+  {
+   "company": "EY India",
+   "title": "Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1463231833/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "99f0e25baee2f006"
+  },
+  {
+   "company": "EY India",
+   "title": "Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Bangalore",
+   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Bangalore-KA-560001/1463226433/",
+   "location": "Bengaluru, KA, IN, 560001",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "dc569d65a3fcf2a5"
+  },
+  {
+   "company": "EY India",
+   "title": "Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Bangalore",
+   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Bangalore-KA-560001/1463226433/",
+   "location": "Bengaluru, KA, IN, 560001",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting & Analytics",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "dc569d65a3fcf2a5"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1463330333/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "1b37b555d5c135fe"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1463330333/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "1b37b555d5c135fe"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Associate Consultant-Forensics-National-ASU-Forensics-Investigations & Compliance-Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1463432533/",
+   "location": "Gurugram, HR, IN, 122003",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "0bf605fe9932babf"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Associate Consultant-Forensics-National-ASU-Forensics-Investigations & Compliance-Gurgaon",
+   "url": "https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1463432533/",
+   "location": "Gurugram, HR, IN, 122003",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "0bf605fe9932babf"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1463334833/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "581275048dd7825f"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Associate Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1463334833/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "581275048dd7825f"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida",
+   "url": "https://careers.ey.com/ey/job/Noida-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1463225633/",
+   "location": "Noida, UP, IN, 201304",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "4b6c557e1611bb7f"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Associate Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida",
+   "url": "https://careers.ey.com/ey/job/Noida-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1463225633/",
+   "location": "Noida, UP, IN, 201304",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "4b6c557e1611bb7f"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1463231833/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "99f0e25baee2f006"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai",
+   "url": "https://careers.ey.com/ey/job/Mumbai-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1463231833/",
+   "location": "Mumbai, MH, IN, 400028",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "99f0e25baee2f006"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Bangalore",
+   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Bangalore-KA-560001/1463226433/",
+   "location": "Bengaluru, KA, IN, 560001",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "dc569d65a3fcf2a5"
+  },
+  {
+   "company": "EY GDS",
+   "title": "Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Bangalore",
+   "url": "https://careers.ey.com/ey/job/Bengaluru-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Bangalore-KA-560001/1463226433/",
+   "location": "Bengaluru, KA, IN, 560001",
+   "posted": "",
+   "source": "successfactors",
+   "extra": {
+    "category": "Consulting, IT & Knowledge Services",
+    "found": "2027-01-02",
+    "posted": "",
+    "verdict": "fresher-friendly"
+   },
+   "key": "dc569d65a3fcf2a5"
   },
   {
    "company": "IHCL (Taj)",
-   "title": "Trainee Flight Supervisor",
-   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54679280/",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Coorg-Apprentice-NAPS-KA-571201/54683480/",
    "location": "",
    "posted": "",
    "source": "successfactors",
@@ -328,14 +684,14 @@
     "category": "Corporates, FMCG, Pharma & Global Tech",
     "found": "2027-01-02",
     "posted": "",
-    "verdict": "no experience stated"
+    "verdict": "fresher-friendly"
    },
-   "key": "f965c940541388a3"
+   "key": "0908b627261fa1ab"
   },
   {
    "company": "IHCL (Taj)",
-   "title": "Trainee Flight Supervisor",
-   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54679280/",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Coorg-Apprentice-NAPS-KA-571201/54683480/",
    "location": "",
    "posted": "",
    "source": "successfactors",
@@ -343,14 +699,14 @@
     "category": "Corporates, FMCG, Pharma & Global Tech",
     "found": "2027-01-02",
     "posted": "",
-    "verdict": "no experience stated"
+    "verdict": "fresher-friendly"
    },
-   "key": "f965c940541388a3"
+   "key": "0908b627261fa1ab"
   },
   {
    "company": "IHCL (Taj)",
-   "title": "Trainee Flight Supervisor",
-   "url": "https://careers.ihcltata.com/TajSATS/job/Bengaluru-Trainee-Flight-Supervisor-KA-560300/54679280/",
+   "title": "Apprentice - NAPS",
+   "url": "https://careers.ihcltata.com/IHCL/job/Coorg-Apprentice-NAPS-KA-571201/54683480/",
    "location": "",
    "posted": "",
    "source": "successfactors",
@@ -358,9 +714,9 @@
     "category": "Corporates, FMCG, Pharma & Global Tech",
     "found": "2027-01-02",
     "posted": "",
-    "verdict": "no experience stated"
+    "verdict": "fresher-friendly"
    },
-   "key": "f965c940541388a3"
+   "key": "0908b627261fa1ab"
   }
  ],
  "dropped_after_reading": [],
@@ -434,12 +790,6 @@
   {
    "company": "Citi",
    "title": "Senior Java Developer",
-   "location": "Pune, Maharashtra, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Citi",
-   "title": "Java Developer",
    "location": "Pune, Maharashtra, India",
    "why": "excluded keyword"
   },
@@ -1590,6 +1940,12 @@
    "why": "location 'Sydney, New South Wales, Australia' not India"
   },
   {
+   "company": "Citi",
+   "title": "Prime Finance Middle Office - Vice President",
+   "location": "Pune, Maharashtra, India",
+   "why": "excluded keyword"
+  },
+  {
    "company": "Barclays",
    "title": "CISO - BILIPL",
    "location": "Mumbai, India",
@@ -1765,12 +2121,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Treasury Hedge Accounting Analyst",
-   "location": "Noida, India; Chennai, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
    "title": "Associate, Project Finance",
    "location": "New York, United States",
    "why": "location 'New York, United States' not India"
@@ -1780,12 +2130,6 @@
    "title": "Executive Assistant to Chief AI Officer",
    "location": "London, United Kingdom",
    "why": "location 'London, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Legal Executive Assistant",
-   "location": "Pune, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -1810,18 +2154,6 @@
    "title": "Salesforce Tech Analyst",
    "location": "Knutsford, United Kingdom",
    "why": "location 'Knutsford, United Kingdom' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "Controls Assurance - AVP",
-   "location": "Chennai, India; Gurugram, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP - Impairment",
-   "location": "Noida, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -1867,12 +2199,6 @@
   },
   {
    "company": "Barclays",
-   "title": "VP Liquidity Methodology Implementation",
-   "location": "Gurugram, India",
-   "why": "excluded keyword"
-  },
-  {
-   "company": "Barclays",
    "title": "Personal Banker",
    "location": "Gurugram, India",
    "why": "no role phrase"
@@ -1888,12 +2214,6 @@
    "title": "Equity Research Aerospace & Defense/Defense Tech, AVP",
    "location": "New York, United States",
    "why": "location 'New York, United States' not India"
-  },
-  {
-   "company": "Barclays",
-   "title": "AVP - Information Technology Sourcing",
-   "location": "Noida, India",
-   "why": "excluded keyword"
   },
   {
    "company": "Barclays",
@@ -2748,22 +3068,58 @@
    "why": "location 'Prague, Czechia' not India"
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "Sr Lead Software Engineer",
-   "location": "Jersey City, NJ, United States",
-   "why": "location 'Jersey City, NJ, United States' not India"
+   "company": "Barclays",
+   "title": "Quantitative Developer - Library Strategy",
+   "location": "Prague, Czechia",
+   "why": "location 'Prague, Czechia' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Turkey Technology Support",
+   "location": "Istanbul, Turkey",
+   "why": "location 'Istanbul, Turkey' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Data Privacy Specialist",
+   "location": "New York, United States; Whippany, United States",
+   "why": "location 'New York, United States; Whippany, United States' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Director - Analytics Platform, Prague Lead",
+   "location": "Prague, Czechia",
+   "why": "location 'Prague, Czechia' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "2027 Operations Analyst Data Science Degree Apprenticeship Programme Knutsford",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "2027 Operations Analyst Degree Apprenticeship Programme Northampton",
+   "location": "Northampton, United Kingdom",
+   "why": "location 'Northampton, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "2027 Operations Analyst Summer Internship Programme Knutsford",
+   "location": "Knutsford, United Kingdom",
+   "why": "location 'Knutsford, United Kingdom' not India"
+  },
+  {
+   "company": "Barclays",
+   "title": "Employee Relations Specialist VP",
+   "location": "New York, United States",
+   "why": "location 'New York, United States' not India"
   },
   {
    "company": "JPMorgan Chase",
-   "title": "Full-Stack Java React Software Engineer III",
-   "location": "Jersey City, NJ, United States",
-   "why": "location 'Jersey City, NJ, United States' not India"
-  },
-  {
-   "company": "JPMorgan Chase",
-   "title": "Technical Support III - QA Automation",
-   "location": "Tampa, FL, United States",
-   "why": "location 'Tampa, FL, United States' not India"
+   "title": "Business Relationship Manager - Remote",
+   "location": "Columbus, OH, United States",
+   "why": "location 'Columbus, OH, United States' not India"
   }
  ]
 }
